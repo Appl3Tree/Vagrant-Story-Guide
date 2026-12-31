@@ -16,7 +16,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Complete Duke Bardorba’s Manor (Manor Courtyard Crimson Blades & Wyvern tutorial — keep Fandango as your early Edged base) to enter Leá Monde.',
       'Loot Worker’s Breakroom (Tovarisch + Save Circle), The Reckoning Room (Seventh Heaven Crossbow), and Blackmarket of Wines (Cure Potion + Save Circle) en route to The Gallows.',
       'Clear the 2-second timed lever door in The Rich Drown in Wine (smash 1 crate, place the top crate beside the NE ledge, pull lever, and dash straight through the north door).',
-      'Defeat Minotaur in The Gallows (target Head with Fandango — 2 hits disable Giga Rush!) for Chamomile Sigil, Grimoire Guerir (Heal), and Grimoire Debile (Degenerate), then open Gallows Chest #1.',
+      'Defeat Minotaur in The Gallows (target Head with Fandango — 2 hits disable Giga Rush!) for Chamomile Sigil, Grimoire Guerir (Heal), and Grimoire Debile (Degenerate), then open the unlocked Pelta Shield chest.',
       'Dummy Chain Trick: After unlocking Battle Abilities, chain the Human Training Dummy in Blackmarket of Wines until your Battle Abilities menu hits the unlock threshold, step south to Room of Rotten Grapes to kill a Bat (unlocks ability #1), and repeat once more for ability #2!',
       'Unlock the north door in Smokebarrel Stair with Chamomile Sigil, defeat Mandel in Room of Cheap Red Wine for his Bronze Rapier (charge its PP on undead immediately!), and defeat Dullahan in The Hero’s Winehall.',
     ],
@@ -45,12 +45,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'Worker’s Breakroom', lock: 'Unlocked', contents: 'Tovarisch (Hand Axe [B] + Wooden Grip [0]), Buckler [W|0], Leather Glove [L], Vera Bulb ×5, Cure Bulb ×5.' },
       { room: 'The Reckoning Room', lock: 'Unlocked', contents: 'Seventh Heaven (Gastraph Bow [B] + Simple Bolt [0]), Reinforced Glove [L], Vera Root ×3, Cure Root ×3.' },
       { room: 'Blackmarket of Wines', lock: 'Unlocked', contents: 'Cure Potion, Cure Bulb ×5.' },
-      { room: 'The Gallows (Chest #1)', lock: 'Unlocked', contents: 'Pelta Shield [W|1], Vera Bulb ×3, Yggdrasil’s Tears ×15.' },
+      { room: 'Wine Cellar — The Gallows (First Visit)', lock: 'Unlocked', contents: 'Pelta Shield [W|1], Vera Bulb ×3, Yggdrasil’s Tears ×15.' },
       { room: 'The Hero’s Winehall', lock: 'Unlocked', contents: 'Rusty Nail (Spear [B] + Spiculum Pole [1]), Braveheart Gem, Cure Bulb ×3.' },
     ],
     pickups: [
       { id: 'pk-01-chamomile', name: 'Chamomile Sigil, Grimoire Guerir (Heal) & Grimoire Debile (Degenerate)', location: 'Wine Cellar — The Gallows (1st visit)', category: 'grimoire' },
-      { id: 'pk-01-gallows-chest', name: 'Mandel’s Rapier [B], Rusty Nail + Braveheart Gem & Gallows Chest #1', location: 'Room of Cheap Red Wine, Hero’s Winehall & The Gallows', category: 'gear' },
+      { id: 'pk-01-gallows-chest', name: 'Mandel’s Rapier [B], Rusty Nail + Braveheart Gem & Pelta Shield Chest', location: 'Room of Cheap Red Wine, Hero’s Winehall & The Gallows', category: 'gear' },
     ],
     bosses: [
       {
@@ -388,7 +388,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     warningNote:
       'RAREST NON-BOSS GRIMOIRE: Grimoire Banish drops ONLY from the Harpy in Undercity East (Arms Against Invaders) at 13/255 (~5.10%)! Also defeat the Lich in Bazaar of the Bizarre to automatically learn Teleportation (no Grimoire exists!).',
     summary:
-      'Enter Undercity East via Town Center East (Shasras Hill Park, Bronze Key), claim Herakles, learn Teleportation from the Lich, grab Iron Key, Enlighten (Nightstalker), Leadbones & Stock Sigil, sweep Iron Key doors (Clematis Sigil!), farm Banish, and revisit Wine Cellar — The Gallows for Chest #2!',
+      'Enter Undercity East via Shasras Hill Park with the Bronze Key. Learn Teleportation, claim the Iron Key and Enlighten, and pick up the Stock Sigil for a later visit to The Gallows. Continue through the Iron Key doors for the Clematis Sigil and farm Banish if you want it now.',
     steps: [
       'Enter Undercity East from Shasras Hill Park (Bronze Key): farm Quicksilvers in Hall to a New World if you want extra Silver Daggers, then defeat Harpy in Place of Free Words for guaranteed Grimoire Intensite (Herakles — core STR buff!).',
       'Defeat the Lich in Bazaar of the Bizarre (keep Magic Ward up, rush Arms!) to automatically learn Teleportation (15 + 4 × Circles MP; fast-travel across all visited Save Circles!) + Eulelia Sigil & Agales’ Chain.',
@@ -396,20 +396,18 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Head south to Gemsword Blackmarket to defeat Nightstalker — the ONLY enchanted armor whose Abdomen is the sole chainable part (0 CEV; all other limbs = 255 CEV!) — for Melissa Sigil & Grimoire Eclairer (Enlighten!), then grab Stock Sigil & Grimoire Tardif (Leadbones!) in Sale of the Sword.',
       'Iron Key Sweep: Exit north via City Walls North (30-second Dark Elemental room in Destruction and Rebirth → From Boy to Hero → Kesch Bridge), warp to Undercity West — The Sunless Way → Remembering Days of Yore (west Iron Key door) → Larder for a Lean Winter for the Clematis Sigil!',
       'Use Clematis Sigil at City Walls North — From Boy to Hero → A Welcome Invasion → Undercity East (North): farm Harpy in Arms Against Invaders for Grimoire Banish (13/255, sole source!), hit Clear Trap along N wall of Catspaw Blackmarket for Aster Sigil + Stun Cloud, and beat Tieger & Neesa (focus Neesa!) on the return through Where Black Waters Ran.',
-      'Stock Sigil + Chest Key Revisit: Once you have Chest Key (Stop 8), teleport to Wine Cellar — Blackmarket of Wines, unlock N door with Stock Sigil, defeat Minotaur Zombie (680 HP) in The Gallows, and open Gallows Chest #2 (Damascus Circle Shield [D|1] + Titan Malachite!).',
+      'Keep the Stock Sigil, but wait until you get the Chest Key from Wyvern Knight before going back to The Gallows for the Damascus Circle Shield.',
     ],
     roomRoute: [
       'Undercity East (South Wing): Hall to a New World [2× Quicksilver] (S) → Place of Free Words [MINI-BOSS: Harpy → Herakles] (S) → Bazaar of the Bizarre [BOSS: Lich → Teleportation + Eulelia Sigil] (E) → Noble Gold and Silk [W detour: Weapons Not Allowed Chest #22 → Iron Key + Psychodrain; use Iron Key on E door] → A Knight Sells his Sword [S detour: Gemsword Blackmarket BOSS: Nightstalker → Melissa Sigil + Enlighten → The Pirate’s Son → W to Sale of the Sword Chest #23 → Stock Sigil + Leadbones] → back to A Knight Sells his Sword (N).',
       'City Walls North (6 rooms): Traces of Invasion Past [Dark Elemental; Iron Key door] (N) → From Squire to Knight (N) → Be for Battle Prepared (N) → Destruction and Rebirth [30s timed Dark Elemental!] (N) → From Boy to Hero [farm Blood Lizards BEFORE entering Quarry; W → Kesch Bridge Save Circle; N door needs Clematis Sigil].',
       'Clematis Detour: Teleport to Undercity West — The Sunless Way (W) → Remembering Days of Yore [W Iron Key door] → Larder for a Lean Winter [Lich + 2× Dark Skeleton; Chest #19 Clematis Sigil].',
       'Undercity East (North Wing): Return to City Walls North — From Boy to Hero → use Clematis Sigil on N door → A Welcome Invasion (down) → The Greengrocer’s Stair (N) → Where Black Waters Ran (N) → Arms Against Invaders [farm Harpy for 13/255 Grimoire Banish!] (W) → Catspaw Blackmarket [N wall Clear Trap; Chest #24 Aster Sigil + Stun Cloud] → backtrack S through Where Black Waters Ran [BOSS: Tieger & Neesa] → exit S.',
-      'Wine Cellar Revisit (with Stock Sigil + Chest Key): Teleport to Blackmarket of Wines → use Stock Sigil on N door → The Gallows [BOSS: Minotaur Zombie; Chest #25 Chest Key → Damascus Circle Shield!].',
     ],
     chests: [
       { room: 'Undercity East — Weapons Not Allowed', lock: 'Unlocked', contents: 'Mojito (Falchion [B] + Counter Guard [1]), Stone Bullet [1], Titan’s Ring, Grimoire Nuageux (Psychodrain), Iron Key.' },
       { room: 'Undercity East — Sale of the Sword', lock: 'Unlocked', contents: 'Ahlspies [1], Pushpaka, Grimoire Tardif (Leadbones), Stock Sigil.' },
       { room: 'Undercity East — Catspaw Blackmarket', lock: 'Unlocked', contents: 'Round Shield [H|2], Dark Queen Gem, Grimoire Paralysie (Stun Cloud), Aster Sigil.' },
-      { room: 'Wine Cellar — The Gallows (Chest #2, Stock Sigil Revisit)', lock: 'Chest Key', contents: 'Circle Shield [D|1] + Titan Malachite Gem, Cure Potion ×3, Vera Potion.' },
     ],
     pickups: [
       { id: 'pk-06-teleport', name: 'Teleportation Spell (Auto — No Grimoire!) & Eulelia Sigil', location: 'Undercity East — Bazaar of the Bizarre (Lich)', category: 'grimoire' },
@@ -441,15 +439,6 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
         strategy: [
           'Battle ends as soon as EITHER falls — focus Neesa (lower HP and lower CEV)!',
           'Equip Physical Edged/Piercing (Titan Malachite + Braveheart + Haeralis), Haeralis + Powerfist on shield, Absorb Damage + Ward Defense; buff Prostasia + Herakles and chain Neesa’s Body.',
-        ],
-      },
-      {
-        name: 'Minotaur Zombie (Stock Sigil Revisit)',
-        zoneAndClass: 'Wine Cellar — The Gallows · Undead · 680 HP / 0 MP',
-        threats: 'Giga Rush; high CEV on limbs.',
-        strategy: [
-          'Equip Edged Fire weapon (Ifrit Carnelian + Salamander Ruby + Braveheart), buff Prostasia + Herakles, cast Leadbones, and chain Body.',
-          'Drops Rune Earrings (and 13/255 chance at Iron Hand of Light on repeat kills!). Open Gallows Chest #2 afterward.',
         ],
       },
     ],
@@ -552,7 +541,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Iron Maiden B1 Entry Clarification: Reaching The Cauldron from The Keep — The Soldier’s Bedding requires NO key (1st visit Wraith drops Mandrake Sigil + guaranteed Exorcism). Unlock the south door in The Cauldron with the Tearose Sigil (from Mines B2 Sky Dragon) to enter deeper B1!',
       'In Iron Maiden B1: defeat Wraith + 2× Mummies in Starvation (Kalmia Sigil + Poison Mist), loot The Wheel (Unlock → Djinn Amber + Valens) & The Judas Cradle (Unlock → Ifrit Carnelian + Prudens), and defeat Wyvern Knight in Spanish Tickler (525 HP / 150 INT — immune to magic cheese; disc-verified Tail weak to Piercing `-25`, CEV 16!) for the Chest Key (Title #14 Hoard-Finder!).',
       'Continue down Bootikens to Burial (Iron Golem → Columbine Sigil) and The Ducking Stool (Marid Aquamarine + Virtus), then climb back out via Bootikens (7-step Magnetic puzzle), The Pear, The Branks (Chest Key → Dao Moonstone + Volare!), and Wooden Horse.',
-      'Pre-Cathedral Chest Key Sweep: Open The Keep — The Warrior’s Rest, Wine Cellar — The Gallows Chest #2 (Stock Sigil), and Mines B2 — Hidden Resources before heading to Temple of Kiltia!',
+      'Before Temple of Kiltia, use the new Chest Key in The Warrior’s Rest (The Keep), Hidden Resources (Mines B2), and on the locked Circle Shield chest in The Gallows. The earlier Pelta Shield chest is separate.',
       'Temple of Kiltia (8 rooms): Cross The Dark Coast (angled jump west, or warp across from Quarry — Way Down!), defeat Last Crusader in Hall of Prayer (Dulling Impact stops self-buffs → Clearance!), solve Those who Drink the Dark (14-step crate puzzle), and defeat Minotaur Lord in The Chapel of Meschaunce (Edged Light/Silver to Chest; repeat kills drop Hagane Hand of Light at 8/255!) for the Silver Key chest.',
       'Immediately use Silver Key on the east door of Those who Drink the Dark to sweep the 4-room Quarry Silver Key wing (Drowned in Fleeting Joy chest), then solve The Resentful Ones (2 puzzles; Faerie Wing skips Puzzle 1!), unlock the Silver Key door, defeat Kali (6-limb weakness table!), and emerge at Plateia Lumitar.',
     ],
@@ -560,6 +549,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Iron Maiden B1 (Enter from The Keep — The Soldier’s Bedding): The Cage (down) → The Cauldron [use Tearose Sigil on S door!] → Wooden Horse [drop S] → Starvation [MINI-BOSS: Wraith + 2× Mummy → Kalmia Sigil + Poison Mist] → The Breast Ripper [E → The Wheel Chest #36 Unlock; W → The Branks Chest #39 once you have Chest Key] (S) → The Pear [drop E → The Judas Cradle Chest #37 Unlock; Cloudstone momentum jump W].',
       'Iron Maiden B1 Lower Loop: The Whirlygig (N) → Spanish Tickler [BOSS: Wyvern Knight → Chest Key!] (E) → Heretic’s Fork (E) → The Chair of Spikes (E) → Blooding (S) → Bootikens [drop S] → Burial [BOSS: Iron Golem → Columbine Sigil] → Burning [Cloudstone; dodge Terra Thrust trap on landing!] → Cleansing the Soul [N → The Garotte → Hanging Steel Key door for NG+!] (W) → The Ducking Stool [Chest #38].',
       'Iron Maiden B1 Exit Climb: Backtrack to Bootikens [7-step Blue Magnetic climb] → The Pear [stack 2 crates at NE corner -1 tile S, leap to Cloudstone, climb Roll Stone to pier] → The Breast Ripper [W → The Branks Chest #39 w/ Chest Key!] (N) → Starvation (N) → Wooden Horse [Roll Stone + Crate climb] (N) → The Cauldron → The Cage → The Keep.',
+      'Wine Cellar return: Teleport to Blackmarket of Wines, use the Stock Sigil on the north door, then defeat Minotaur Zombie in The Gallows. Use the Chest Key on the locked Damascus Circle Shield chest.',
       'Temple of Kiltia (Enter from Limestone Quarry — Tunnel of the Heartless): The Dark Coast [Save & Container; angled W jump] (N) → Hall of Prayer [MINI-BOSS: Last Crusader → Clearance] (E) → Those who Drink the Dark [14-step crate puzzle; E Silver Key door ↔ Quarry 4-room wing] (N) → The Chapel of Meschaunce [MINI-BOSS: Minotaur Lord; Chest #35 Silver Key!].',
       'Temple of Kiltia Exit: Back to Hall of Prayer [now Water Elemental + Nightstalker] (W) → The Resentful Ones [2 puzzles; use Silver Key] → Those who Fear the Light [Air Elemental + 2× Gremlin; low-HP spawns Gremlins w/ Tabar [D]] (N) → Chamber of Reason [BOSS: Kali] (N) → Exit to City Center [Cloudstone to Town Center East — Plateia Lumitar!].',
     ],
@@ -583,12 +573,22 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'Iron Maiden B1 — The Judas Cradle', lock: 'Unlock Spell', contents: 'Sonora (Bastard Sword [H] + Power Palm [3]), Bullova [H], Ifrit Carnelian Gem, Prudens.' },
       { room: 'Iron Maiden B1 — The Ducking Stool', lock: 'Unlocked', contents: 'Red Viking (Khora [H] + Power Palm [3]), Pole Axe [H], Marid Aquamarine Gem, Virtus.' },
       { room: 'Iron Maiden B1 — The Branks', lock: 'Chest Key', contents: 'Balalaika (Double Blade [H] + Bhuj Type [3]), Bec de Corbin [H], Dao Moonstone Gem, Volare.' },
+      { room: 'Wine Cellar — The Gallows (Stock Sigil Return)', lock: 'Chest Key', contents: 'Circle Shield [D|1] + Titan Malachite Gem, Cure Potion ×3, Vera Potion.' },
     ],
     pickups: [
       { id: 'pk-08-chest-key', name: 'Chest Key (#14 Hoard-Finder) & Silver Key', location: 'Iron Maiden B1 Spanish Tickler & Kiltia Chapel of Meschaunce', category: 'key' },
       { id: 'pk-08-exorcism', name: 'Kalmia & Columbine Sigils, Clearance & 4 Stat Wines', location: 'Iron Maiden B1 & Temple of Kiltia', category: 'sigil' },
     ],
     bosses: [
+      {
+        name: 'Minotaur Zombie (Stock Sigil Return)',
+        zoneAndClass: 'Wine Cellar — The Gallows · Undead · 680 HP / 0 MP',
+        threats: 'Giga Rush; high CEV on limbs.',
+        strategy: [
+          'Equip an Edged weapon with Ifrit Carnelian and Salamander Ruby. Cast Prostasia and Herakles, slow the boss with Leadbones, and chain attacks on the body.',
+          'After the fight, use the Chest Key to claim the Damascus Circle Shield.',
+        ],
+      },
       {
         name: 'Wyvern Knight',
         zoneAndClass: 'Iron Maiden B1 — Spanish Tickler · Dragon · 525 HP / 0 MP · 150 INT',
@@ -1054,7 +1054,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
 
 export const TRICKY_MAP_ROOMS: TrickyRoomEntry[] = [
   { id: 'rm-01-maiden-b2', zone: 'Iron Maiden B2 (22 rooms)', roomOrCondition: 'Full Loop from The Strappado: W → W → S → E → N → N → W → S → W (plus Lead Sprinkler & Squassation off The Spider)', whyMissed: 'Map disabled until B3; quick route skips 6–9 warping rooms (Thumbscrews through Ordeal by Water) and side Hoplite chests!' },
-  { id: 'rm-02-gallows', zone: 'Wine Cellar (18 rooms)', roomOrCondition: 'The Gallows & Room of Rotten Grapes (Stock Sigil revisit)', whyMissed: 'Holds BOTH Chest #1 (initial) and Chest #2 (Minotaur Zombie revisit, Chest Key) out of 52 total chests!' },
+  { id: 'rm-02-gallows', zone: 'Wine Cellar (18 rooms)', roomOrCondition: 'The Gallows — first visit and Stock Sigil return', whyMissed: 'Open the Pelta Shield chest on your first visit. Return after earning the Chest Key in Iron Maiden B1 for the locked Circle Shield chest. Both count toward the 52.' },
   { id: 'rm-03-quarry', zone: 'Limestone Quarry (31 rooms)', roomOrCondition: 'Excavated Hollow, West Loop (Atone for Eternity–Rotten Core) & Auction Block 4-room Silver Key wing', whyMissed: 'Excavated Hollow sits physically hidden underneath another room on the 3D map, and many players only take the East fork from The Ore Road.' },
   { id: 'rm-04-cathedral', zone: 'Great Cathedral (34 rooms)', roomOrCondition: 'Convent Room (L2), Where Darkness Spreads (L1 Cloudstone), Flayed Confessional, Monk’s Leap', whyMissed: 'Where Darkness Spreads is reachable ONLY by riding the Cloudstone down from L2 An Arrow into Darkness; Convent Room requires Iron Crab’s lift in Into Holy Battle.' },
   { id: 'rm-05-mines-b2', zone: 'Abandoned Mines B2 (29 rooms) & Undercity West (28)', roomOrCondition: 'Corner of Prayers → Hope Obstructed → Work, Then Die → Bandits’ Hollow (+ Washing-Woman’s Way Silver Key loop)', whyMissed: 'Contains zero treasure chests, making both connectors invisible to chest-only sweeps.' },
