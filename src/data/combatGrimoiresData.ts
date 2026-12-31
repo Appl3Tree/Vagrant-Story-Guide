@@ -3,7 +3,7 @@ import type { BreakArtSetEntry, RareGrimoireEntry } from '../types/guide';
 export const COMBAT_FORMULAS = [
   {
     title: 'RISK System (0–100) — Accuracy, Defense & Chain Growth',
-    detail: 'As RISK climbs from 0 to 100, your accuracy scales down by RISK% (AGL × (100 − RISK) / 100, rounded down) and your Defense scales as Defense × 100 / (100 + floor(RISK / 2)) — 100% at 0 RISK, falling by one-third (to 2/3) at 100 RISK. Chaining raises RISK slowly at first, then spikes fast: Hits 1–8 add +1 each (total 8); Hit 9 adds +11 (19); Hit 10 +13 (32); Hit 11 +15 (47); Hit 12 +17 (64); Hit 13 +20 (84); Hit 14 +22 (max 100). The upside: high RISK boosts critical hits, healing strength, and Unlock/Analyze success rates! The Chain input window is about 3 frames (~0.1 s at 30 FPS) and gets tighter after hit 15 or 16 (reported; exact timing for each hit is not confirmed).',
+    detail: 'As RISK climbs from 0 to 100, your accuracy scales down by RISK% (AGL × (100 − RISK) / 100, rounded down) and your Defense scales as Defense × 100 / (100 + floor(RISK / 2)) — 100% at 0 RISK, falling by one-third (to 2/3) at 100 RISK. Chaining raises RISK slowly at first, then spikes fast: Hits 1–8 add +1 each (total 8); Hit 9 adds +11 (19); Hit 10 +13 (32); Hit 11 +15 (47); Hit 12 +17 (64); Hit 13 +20 (84); Hit 14 +22 (max 100), and RISK caps cleanly at 100 through 30+ chains so hitting 100 RISK on a Training Dummy will not break your streak. The upside: high RISK boosts critical hits, healing strength, and Unlock/Analyze success rates! The Chain input window is about 3 frames (~0.1 s at 30 FPS) and gets tighter after hit 15 or 16 (reported; exact per-weapon hit-by-hit frame windows are not confirmed).',
   },
   {
     title: 'Phantom Points (PP) & Damage Bonus',
