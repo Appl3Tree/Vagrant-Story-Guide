@@ -31,7 +31,7 @@ export function LeaMondeLoopSchematic({
       accent: 'var(--accent-brass)',
       tag: 'NG+ ROOD INVERSE',
       title: 'Godhands · Gold/Plat Keys',
-      sub1: '3 Rood Doors · Escapeway (8)',
+      sub1: '4 Rood Doors · Escapeway (8)',
       sub2: 'Snowfly East · Forgotten Path',
     },
     {
@@ -43,7 +43,7 @@ export function LeaMondeLoopSchematic({
       accent: 'var(--accent-steel)',
       tag: 'IRON MAIDEN B2–B3',
       title: '22-Room Maze & <=149 HP',
-      sub1: 'Holy Win (3/255) & Arturos',
+      sub1: 'Holy Win ~1.2% (3/255) & Arturos',
       sub2: spoilerSafe ? 'B3 999-HP Boss (Tigertail)' : 'B3 Asura (999 HP, Tigertail)',
     },
     {
@@ -53,7 +53,7 @@ export function LeaMondeLoopSchematic({
       w: 192,
       h: 112,
       accent: 'var(--accent-verdigris)',
-      tag: 'GMB · 361 & 52',
+      tag: '100% · 361 & 52',
       title: '8 Keep Trials & 100% Map',
       sub1: 'Atrium = 99% (359/361)',
       sub2: '100M Score + Titles #01–#16',
@@ -64,10 +64,10 @@ export function LeaMondeLoopSchematic({
     <div className="rounded-2xl vs-card p-4 space-y-2">
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="text-xs font-mono font-semibold uppercase tracking-wider text-[var(--accent-brass)]">
-          Verified Leá Monde Cycle 1 → NG+ Rood Inverse Roadmap · Click any stage to jump
+          Leá Monde First Playthrough → New Game+ Roadmap · Click any stage to jump
         </p>
         <span className="text-[11px] text-[var(--ink-muted)]">
-          Decompiled NA SLUS-01040: 361 Rooms · 52 Chests · 32 Titles
+          North American PS1 Edition: 361 Rooms · 52 Chests · 32 Titles
         </span>
       </div>
       <div className="w-full overflow-x-auto">
@@ -78,10 +78,10 @@ export function LeaMondeLoopSchematic({
           aria-label="Vagrant Story Cycle 1 to NG+ Rood Inverse, Iron Maiden B2-B3, and Grand Master Breaker Progression Schematic"
         >
           <text x="20" y="30" className="svg-title" fontSize="13" aria-hidden="true">
-            VAGRANT STORY — 100% LEÁ MONDE LOOP (CYCLE 1 → ROOD INVERSE → IRON MAIDEN B3 → GMB)
+            VAGRANT STORY — 100% LEÁ MONDE LOOP (FIRST RUN → ROOD INVERSE → IRON MAIDEN B3 → RANK 16)
           </text>
           <text x="20" y="49" className="svg-sub" fontSize="11" aria-hidden="true">
-            0 permanent save-file missables across NG+ cycles — WARN: ALL Misc. Items (Elixirs/Wines/Grimoires) wipe on NG+!
+            Every chest, room, and Title can be finished in New Game+ — WARNING: Misc. Items (Elixirs, Wines, Grimoires) wipe on NG+!
           </text>
 
           {[216, 432, 648].map((ax) => (
@@ -128,7 +128,7 @@ export function LeaMondeLoopSchematic({
 
           <rect x="20" y="194" width="840" height="30" rx="8" className="svg-node-bg" strokeWidth="1" aria-hidden="true" />
           <text x="34" y="213" fontSize="11" className="svg-sub" aria-hidden="true">
-            Iron Maiden B2 100% Loop from The Strappado: W → W → S → E → N → N → W → S → W (avoids skipping 7–9 rooms!)
+            Iron Maiden B2 100% Loop from The Strappado: W → W → S → E → N → N → W → S → W (avoids skipping 6 maze rooms!)
           </text>
         </svg>
       </div>

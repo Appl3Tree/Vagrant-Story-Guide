@@ -26,6 +26,13 @@ function telemetryKey(uid?: string | null): string {
   return uid ? `vagrantStoryGuide.telemetry.v1:uid:${uid}` : 'vagrantStoryGuide.telemetry.v1';
 }
 
+function humanizeBackupError(raw?: string): string {
+  if (!raw) return 'Could not load that backup file.';
+  if (raw.includes('512')) return 'That backup file is too large to load.';
+  if (raw.includes('belongs to guide')) return 'That backup file belongs to a different game guide, not Vagrant Story.';
+  return 'That file is not a valid Vagrant Story backup file.';
+}
+
 function sanitizeTelemetry(raw: unknown): TelemetryState {
   if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return { ...DEFAULT_TELEMETRY };
   const o = raw as Record<string, unknown>;
@@ -97,19 +104,19 @@ export function NotesView({
     a.download = `vagrant-story-guide-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    setFeedback({ kind: 'ok', text: 'Backup JSON exported (includes progress, notes & Riskbreaker telemetry).' });
+    setFeedback({ kind: 'ok', text: 'Backup file saved (includes your checklist, notes, and run tracker).' });
   };
 
   const handleImportFile = async (file: File) => {
     if (file.size > MAX_IMPORT_BYTES) {
-      setFeedback({ kind: 'err', text: 'Backup file exceeds the 512 KiB safety limit.' });
+      setFeedback({ kind: 'err', text: 'That backup file is too large to load.' });
       return;
     }
     try {
       const text = await file.text();
       const res = parseImportJson(text);
       if (!res.ok || !res.state) {
-        setFeedback({ kind: 'err', text: res.error ?? 'Failed to import JSON backup.' });
+        setFeedback({ kind: 'err', text: humanizeBackupError(res.error) });
         return;
       }
       onImportState(res.state);
@@ -122,9 +129,9 @@ export function NotesView({
           // Ignore storage error
         }
       }
-      setFeedback({ kind: 'ok', text: 'Backup imported and verified cleanly!' });
+      setFeedback({ kind: 'ok', text: 'Backup file loaded!' });
     } catch {
-      setFeedback({ kind: 'err', text: 'Unable to read or parse the selected backup file.' });
+      setFeedback({ kind: 'err', text: 'Could not read that backup file. Make sure you chose a Vagrant Story backup.' });
     }
   };
 
@@ -133,20 +140,20 @@ export function NotesView({
       <section className="rounded-2xl vs-card p-5 space-y-4">
         <div>
           <h2 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-            Riskbreaker Run Telemetry (Cycle #, Score/Rank, Map Rooms & Chests)
+            Riskbreaker Run Tracker (Playthrough, Rank & Score, Map Rooms & Chests)
           </h2>
           <p className="text-xs text-[var(--ink-secondary)]">
-            Stored per account locally and included in JSON Backup Export/Import.
+            Saved automatically on this device and included whenever you save or load a backup file.
           </p>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
           {(
             [
-              ['cycleNumber', 'Current NG+ Cycle', 'e.g. NG+ Cycle 2 (Rood Inverse)'],
+              ['cycleNumber', 'Current Playthrough', 'e.g. New Game+ Cycle 2'],
               ['currentRankScore', 'Riskbreaker Rank & Score', 'e.g. Grand Paladin · 78M pts'],
-              ['mapRooms', 'Current-Cycle Map Rooms', 'e.g. 359 / 361 (99% at Atrium)'],
-              ['chestsOpened', 'Current-Cycle Chests', 'e.g. 52 / 52'],
+              ['mapRooms', 'Map Rooms This Run', 'e.g. 359 / 361 (99% at Atrium)'],
+              ['chestsOpened', 'Chests Opened This Run', 'e.g. 52 / 52'],
             ] as const
           ).map(([field, label, placeholder]) => (
             <label key={field} className="block space-y-1">
@@ -166,17 +173,17 @@ export function NotesView({
       <section className="rounded-2xl vs-card p-5 space-y-3">
         <div className="flex items-center justify-between gap-2">
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-            Synced Riskbreaker’s Notes & Weapon/Container Log
+            Personal Notes & Equipment Log
           </h2>
           <span className="text-[11px] font-mono text-[var(--ink-muted)]">
-            {utf8ByteLength(state.notes).toLocaleString()} / {MAX_NOTES_UTF8_BYTES.toLocaleString()} bytes
+            {Math.min(100, Math.floor((utf8ByteLength(state.notes) / MAX_NOTES_UTF8_BYTES) * 100))}% of note space used
           </span>
         </div>
         <textarea
           rows={7}
           value={state.notes}
           onChange={(e) => onSetNotes(e.target.value)}
-          placeholder="Track your 6 Class weapons, Godhands Damascus crafting steps, remaining Keep Time Trial times, or weapon attack counts for Titles #22–#32…"
+          placeholder="Track your weapons for each enemy Class, Godhands Damascus forging plans, Keep Time Trial times, or weapon attack counts for Titles #22–#32…"
           aria-label="Personal Vagrant Story notes"
           className="w-full rounded-xl p-3.5 text-sm vs-input resize-y"
         />
@@ -184,18 +191,18 @@ export function NotesView({
 
       <section className="rounded-2xl vs-card p-5 space-y-4">
         <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-          JSON Backup Portability & Cloud Sync
+          Backup Files & Cloud Account
         </h2>
         <div className="flex flex-wrap gap-2">
           <button type="button" onClick={handleExport} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
-            Export JSON Backup
+            Save Backup File
           </button>
           <button
             type="button"
             onClick={() => fileRef.current?.click()}
             className="btn-secondary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold"
           >
-            Import JSON Backup
+            Load Backup File
           </button>
           <input
             ref={fileRef}
@@ -209,7 +216,7 @@ export function NotesView({
             }}
           />
           <button type="button" onClick={onOpenAuth} className="btn-secondary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
-            Open Cloud Sync
+            Open Cloud Account
           </button>
 
           {!confirmReset ? (
@@ -222,7 +229,7 @@ export function NotesView({
             </button>
           ) : (
             <div className="flex flex-wrap items-center gap-2 ml-auto">
-              <span className="text-xs text-[var(--accent-crimson)] font-semibold">Confirm wipe?</span>
+              <span className="text-xs text-[var(--accent-crimson)] font-semibold">Reset everything?</span>
               <button
                 type="button"
                 onClick={() => {
@@ -234,7 +241,7 @@ export function NotesView({
                     // Ignore storage error
                   }
                   setConfirmReset(false);
-                  setFeedback({ kind: 'ok', text: 'All Vagrant Story progress and local telemetry have been reset.' });
+                  setFeedback({ kind: 'ok', text: 'All Vagrant Story progress, notes, and run tracker fields have been reset.' });
                 }}
                 className="vs-btn-danger-solid min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold"
               >

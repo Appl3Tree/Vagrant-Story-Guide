@@ -130,7 +130,7 @@ export function CommandPalette({ open, onClose, docs, spoilerSafe, onNavigate }:
                 onClose();
               }
             }}
-            placeholder="Search 361 Rooms, 52 Chests, Godhands, Damascus, Holy Win, RISK, 40 Break Arts, 32 Titles, RA #11275…"
+            placeholder="Search 361 Rooms, 52 Chests, Godhands, Damascus, Holy Win, RISK, 40 Break Arts, 32 Titles, RetroAchievements…"
             className="flex-1 rounded-lg px-3 py-2 text-sm vs-input"
           />
           <button type="button" onClick={onClose} className="btn-secondary min-h-9 rounded-lg px-3 py-2 text-xs font-mono">

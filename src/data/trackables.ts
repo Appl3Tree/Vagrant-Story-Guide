@@ -19,11 +19,11 @@ const STATIC_WORKSHOP_IDS: TrackableItem[] = [
 ];
 
 const STATIC_GEAR_IDS: TrackableItem[] = [
-  { id: 'ug-01-holy-win', label: 'Gear: Excalibur — Damascus Holy Win (3/255, B2 <=149 HP)', category: 'gear', tab: 'workshops-gear' },
+  { id: 'ug-01-holy-win', label: 'Gear: Excalibur — Damascus Holy Win, ~1.2% (3/255) in B2 at 149 HP or less', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-02-rhomphaia', label: 'Gear: Damascus Rhomphaia ("Pinaka" / "Ascalon")', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-03-brandestoc', label: 'Gear: Damascus Brandestoc & Hagane Hand of Light', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-04-dread-hoplite', label: 'Gear: Dread Armor (D) & Hoplite (L)/(W) Magic-Def Set', category: 'gear', tab: 'workshops-gear' },
-  { id: 'ug-05-marlene-arturos', label: 'Gear: Arturos Gem & Marlene’s Ring (8/255)', category: 'gear', tab: 'workshops-gear' },
+  { id: 'ug-05-marlene-arturos', label: 'Gear: Arturos Gem & Marlene’s Ring — ~3.1% (8/255)', category: 'gear', tab: 'workshops-gear' },
 ];
 
 const STATIC_COMBAT_IDS: TrackableItem[] = [
@@ -37,11 +37,11 @@ const STATIC_COMBAT_IDS: TrackableItem[] = [
   { id: 'ba-08-staff', label: 'Break Arts (4/4): Staff (Riskbreak)', category: 'combat', tab: 'combat-magic' },
   { id: 'ba-09-crossbow', label: 'Break Arts (4/4): Crossbow', category: 'combat', tab: 'combat-magic' },
   { id: 'ba-10-unarmed', label: 'Break Arts (4/4): Bare Hands (10th Set)', category: 'combat', tab: 'combat-magic' },
-  { id: 'gr-01-banish', label: 'Grimoire: Banish (13/255 Harpy — Undercity East)', category: 'combat', tab: 'combat-magic' },
-  { id: 'gr-02-teleport', label: 'Spell: Teleportation (Lich Boss — Auto Learned)', category: 'combat', tab: 'combat-magic' },
+  { id: 'gr-01-banish', label: 'Grimoire: Banish — ~5.1% (13/255) from Harpy in Undercity East', category: 'combat', tab: 'combat-magic' },
+  { id: 'gr-02-teleport', label: 'Spell: Teleportation (Lich Boss — Learned Automatically)', category: 'combat', tab: 'combat-magic' },
   { id: 'gr-03-core-buffs', label: 'Grimoires: Degenerate, Prostasia, Analyze & Herakles', category: 'combat', tab: 'combat-magic' },
   { id: 'gr-04-exorcism-eureka-curse', label: 'Grimoires: Exorcism, Eureka & Curse', category: 'combat', tab: 'combat-magic' },
-  { id: 'gr-05-warlock-singles', label: 'All 50 Grimoire Spells (+ Single-Target 8/255 Warlock Drops)', category: 'combat', tab: 'combat-magic' },
+  { id: 'gr-05-warlock-singles', label: 'All 50 Grimoire Spells & Single-Target Warlock Drops — ~3.1% (8/255)', category: 'combat', tab: 'combat-magic' },
 ];
 
 const STATIC_TITLE_IDS: TrackableItem[] = [

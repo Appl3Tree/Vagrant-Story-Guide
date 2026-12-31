@@ -54,43 +54,43 @@ function loadCompanion(): CompanionState {
 const STATIC_SEARCH_DOCS: SearchDoc[] = [
   {
     id: 'search-bosses-versions',
-    title: 'NG+ Superbosses, NA/PAL/JP Balance & Memory Card Container Quirks',
-    subtitle: 'Wyvern Queen 15 INT, Iron Maiden B2–B3, Raging Ache 20% vs 10% JP nerf, Container forced-save trap',
+    title: 'New Game+ Superbosses, Regional Differences & Container Tips',
+    subtitle: 'Wyvern Queen 15 INT, Iron Maiden B2–B3, Japanese vs. North American balance, Container forced-save warning',
     category: 'BOSSES & VERSIONS',
     tab: 'bosses-versions',
     keywords: 'superboss wyvern queen dark dragon ravana death ogre zombie damascus crab golem jp pal 50hz container pocketstation',
   },
   {
     id: 'search-damascus-forge',
-    title: 'All 6 Workshops, 8 Blade + 4 Armor Damascus Recipes & Gems Fact-Check',
-    subtitle: 'Godhands (all 7 materials), NO lower-metal Damascus shield recipe, Arturos (+30 all), Hoplite +25 INT',
+    title: 'All 6 Workshops, Damascus Forging Recipes & Gem Facts',
+    subtitle: 'Godhands (all 7 materials), no lower-metal Damascus shield recipe, Arturos (+30 all), Hoplite +25 INT',
     category: 'WORKSHOPS',
     tab: 'workshops-gear',
     keywords: 'godhands metal works junction point keanes magic hammer work of art damascus holy win excalibur rhomphaia arturos marlboro behemoth',
   },
   {
     id: 'search-risk-magic',
-    title: 'RISK Formulas, Phantom Points, 28 Battle Abilities, 40 Break Arts & 50+1 Spells',
-    subtitle: 'Chain RISK escalation, Crossbow half PP, Riskbreak, Teleportation (Lich), Banish (13/255 Harpy)',
+    title: 'RISK Rules, Phantom Points, 28 Battle Abilities, 40 Break Arts & 51 Spells',
+    subtitle: 'Chain RISK growth, Crossbow half PP, Riskbreak, Teleportation (Lich), Banish ~5.1% (13/255) from Harpy',
     category: 'COMBAT & MAGIC',
     tab: 'combat-magic',
-    keywords: 'risk phantom points pp chain defense break arts grimoire banish teleportation herakles degenerate prostasia analyze',
+    keywords: 'risk phantom points pp chain defense break arts grimoire banish teleportation herakles degenerate prostasia analyze evasion',
   },
   {
     id: 'search-gmb-ra',
-    title: '32 Titles, Grand Master Breaker (100M + #01–#16) & RetroAchievements #11275',
-    subtitle: 'Conqueror of Time NA quirk, Attacks vs Kills, NA SLUS-01040 only, post-boss stat-wheel Rank skips!',
-    category: '32 TITLES & RA',
+    title: '32 Titles, Grand Master Breaker (100M + #01–#16) & RetroAchievements',
+    subtitle: 'Conqueror of Time North American quirk, Attacks vs. Kills, SLUS-01040 only, post-boss stat-wheel Rank skips',
+    category: '32 TITLES & ACHIEVEMENTS',
     tab: 'titles-ra',
-    keywords: 'grand master breaker gmb 100000000 11275 slus-01040 fresh wanderer wyrding conqueror of time blood-thirsty hunter master of arms',
+    keywords: 'grand master breaker gmb 100000000 retroachievements slus-01040 fresh wanderer wyrding conqueror of time blood-thirsty hunter master of arms',
   },
   {
     id: 'search-journal',
-    title: 'Riskbreaker’s Journal — Telemetry, Notes & JSON Backup Export/Import',
-    subtitle: 'Track Cycle #, Score/Rank, 361 Map Rooms, 52 Chests, synced notes & Cloud Sync',
+    title: 'Riskbreaker’s Journal — Run Tracker, Notes & Backup Files',
+    subtitle: 'Track playthroughs, Score and Rank, 361 map rooms, 52 chests, notes, backup files, and cloud sync',
     category: 'JOURNAL',
     tab: 'notes',
-    keywords: 'notes journal telemetry backup export import json cloud sync reset',
+    keywords: 'notes journal tracker backup save load export import cloud sync reset',
   },
 ];
 
@@ -301,7 +301,15 @@ export default function App() {
               onClick={openAuthModal}
               className="btn-primary min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold"
             >
-              {user ? `Synced (${syncStatus})` : 'Cloud Sync'}
+              {user
+                ? syncStatus === 'syncing'
+                  ? 'Syncing…'
+                  : syncStatus === 'conflict'
+                    ? 'Sync Conflict'
+                    : syncStatus === 'error'
+                      ? 'Sync Issue'
+                      : 'Cloud Account'
+                : 'Cloud Sync'}
             </button>
           </div>
         </div>

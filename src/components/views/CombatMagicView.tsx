@@ -49,7 +49,7 @@ export function CombatMagicView({ checked, onToggleItem }: CombatMagicViewProps)
   if (loadErr) {
     return (
       <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
-        <p className="text-[var(--accent-crimson)] font-semibold">Failed to load Combat & Grimoires data chunk.</p>
+        <p className="text-[var(--accent-crimson)] font-semibold">Could not load the Combat and Magic guide.</p>
         <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
           Retry Load
         </button>
@@ -60,7 +60,7 @@ export function CombatMagicView({ checked, onToggleItem }: CombatMagicViewProps)
   if (!data) {
     return (
       <div role="status" className="rounded-2xl vs-card p-8 text-center text-sm text-[var(--ink-muted)]">
-        Loading RISK Formulas, 40 Break Arts & 50+1 Magic Spells…
+        Loading Combat Rules, 40 Break Arts & 51 Magic Spells…
       </div>
     );
   }
@@ -74,7 +74,7 @@ export function CombatMagicView({ checked, onToggleItem }: CombatMagicViewProps)
 
       <section className="rounded-2xl vs-card p-5 space-y-3">
         <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-          Core Disc Combat Formulas (RISK · PP · 28 Battle Abilities · 6 Classes / 7 Affinities)
+          Core Combat Rules (RISK · Phantom Points · 28 Battle Abilities · Classes & Elements)
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
           {data.formulas.map((f) => (

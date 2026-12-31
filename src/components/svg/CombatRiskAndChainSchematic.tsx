@@ -2,7 +2,7 @@ export function CombatRiskAndChainSchematic() {
   return (
     <div className="rounded-2xl vs-card p-4 space-y-2">
       <p className="text-xs font-mono font-semibold uppercase tracking-wider text-[var(--accent-crimson)]">
-        Disc-Verified RISK Escalation, PP Scaling & 40 Break Arts Matrix
+        RISK Escalation, Phantom Points & 40 Break Arts Overview
       </p>
       <div className="w-full overflow-x-auto">
         <svg

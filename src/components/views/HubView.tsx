@@ -41,17 +41,17 @@ export function HubView({
                 361 ROOMS · 52 CHESTS · 32 TITLES
               </span>
               <span className="rounded-full px-2.5 py-0.5 font-semibold vs-badge-steel">
-                RA #11275 (200 / 1,290 PTS)
+                RETROACHIEVEMENTS (200 / 1,290 PTS)
               </span>
             </div>
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-[var(--ink-primary)] tracking-tight">
               Vagrant Story — 100% Riskbreaker’s Grimoire
             </h2>
             <p className="text-sm text-[var(--ink-secondary)] leading-relaxed">
-              Complete NA / PAL / JP 100% companion for Leá Monde: Playthrough 1 through NG+ Rood
-              Inverse, all 361 countable rooms & 52 chests, all 6 Workshops & Damascus synthesis, Iron Maiden B2–B3
-              (&lt;=149 HP Holy Win & Arturos), 40 Break Arts, 50+1 Spells, all 32 Titles, Grand Master Breaker (100M +
-              #01–#16), and RetroAchievements #11275.
+              Complete North American, PAL, and Japanese 100% guide for Leá Monde: your first playthrough through New
+              Game+, all 361 countable rooms and 52 chests, all 6 Workshops and Damascus forging, Iron Maiden B2–B3
+              (low-HP Holy Win and Arturos drops), 40 Break Arts, 51 Spells, all 32 Titles, Grand Master Breaker (100M
+              Score + Titles #01–#16), and RetroAchievements.
             </p>
           </div>
 
@@ -91,7 +91,7 @@ export function HubView({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2 border-t border-[var(--border-subtle)]">
           <div className="rounded-xl vs-card p-3.5 space-y-2">
             <p className="text-xs font-mono font-semibold uppercase text-[var(--accent-crimson)]">
-              Region & Version Lens
+              Game Version
             </p>
             <div className="flex flex-wrap gap-1.5">
               {(['na-ntsc', 'pal-jp'] as const).map((m) => (
@@ -118,8 +118,8 @@ export function HubView({
             <div className="flex flex-wrap gap-1.5">
               {(
                 [
-                  ['completionist', 'True 100% GMB & NG+'],
-                  ['story', 'Cycle 1 Story Route'],
+                  ['completionist', 'Full 100% & New Game+'],
+                  ['story', 'First Playthrough Story'],
                 ] as const
               ).map(([mode, label]) => (
                 <button
@@ -137,8 +137,8 @@ export function HubView({
             </div>
             <p className="text-xs text-[var(--ink-secondary)] leading-relaxed">
               {guideMode === 'completionist'
-                ? 'Covers Cycle 1 + NG+ Rood Inverse, Godhands Damascus crafting, Iron Maiden B2–B3, 361 rooms, 52 chests, 32 Titles, and RA #11275.'
-                : 'Focuses walkthrough stops on the 10 mandatory Cycle 1 zones from Bardorba’s Manor to the Great Cathedral Roof.'}
+                ? 'Covers your first playthrough plus New Game+ Rood Inverse, Godhands Damascus forging, Iron Maiden B2–B3, 361 rooms, 52 chests, 32 Titles, and RetroAchievements.'
+                : 'Focuses walkthrough stops on the 10 main-story zones from Bardorba’s Manor to the Great Cathedral Roof.'}
             </p>
           </div>
         </div>
@@ -204,7 +204,7 @@ export function HubView({
 
         <div className="rounded-2xl vs-card p-5 space-y-3">
           <h3 className="font-display text-base font-bold text-[var(--ink-primary)]">
-            5 Verified Phases of Leá Monde
+            5 Stages of Leá Monde
           </h3>
           <ul className="space-y-2 text-xs">
             {PHASE_META.map((p) => (

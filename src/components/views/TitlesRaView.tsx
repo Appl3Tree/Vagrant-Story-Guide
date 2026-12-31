@@ -46,7 +46,7 @@ export function TitlesRaView({ checked, spoilerSafe, onToggleItem }: TitlesRaVie
   if (loadErr) {
     return (
       <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
-        <p className="text-[var(--accent-crimson)] font-semibold">Failed to load 32 Titles & RA #11275 chunk.</p>
+        <p className="text-[var(--accent-crimson)] font-semibold">Could not load the 32 Titles and Achievements guide.</p>
         <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
           Retry Load
         </button>
@@ -57,7 +57,7 @@ export function TitlesRaView({ checked, spoilerSafe, onToggleItem }: TitlesRaVie
   if (!data) {
     return (
       <div role="status" className="rounded-2xl vs-card p-8 text-center text-sm text-[var(--ink-muted)]">
-        Loading All 32 Code-Verified Titles, Grand Master Breaker & RA #11275…
+        Loading All 32 Titles, Grand Master Breaker & RetroAchievements…
       </div>
     );
   }
@@ -70,14 +70,14 @@ export function TitlesRaView({ checked, spoilerSafe, onToggleItem }: TitlesRaVie
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              All 32 In-Game Titles (NA SLUS-01040 Decompiled), GMB & RA #11275
+              All 32 In-Game Titles, Grand Master Breaker & RetroAchievements
             </h2>
             <p className="text-xs text-[var(--ink-secondary)]">
-              Tracked: {doneCount} / {data.titles.length} groups · Grand Master Breaker = 100,000,000 Score + Titles #01–#16 ONLY!
+              Tracked: {doneCount} / {data.titles.length} groups · Grand Master Breaker requires 100,000,000 Score + Titles #01–#16 only.
             </p>
           </div>
           <span className="rounded-full px-3 py-1 font-mono text-xs font-bold vs-badge-crimson">
-            RA #11275 · NA SLUS-01040 ONLY
+            RetroAchievements · NA SLUS-01040 Only
           </span>
         </div>
 

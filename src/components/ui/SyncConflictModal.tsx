@@ -61,8 +61,8 @@ export function SyncConflictModal({ conflict, labelForId, onResolve }: SyncConfl
             Cloud Sync Conflict Detected
           </h2>
           <p id="vs-conflict-desc" className="text-xs text-[var(--ink-secondary)] mt-1">
-            This browser and your cloud save both have unique Vagrant Story completions or notes. Choose how to
-            reconcile them:
+            This device and your cloud account both have different Vagrant Story progress or notes. Choose how to
+            combine or keep them:
           </p>
         </div>
 

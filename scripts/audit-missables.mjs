@@ -15,7 +15,7 @@ const checks = [
   ['No lower-metal Damascus shield recipe documented', wg.includes('ZERO Lower-Metal Damascus Recipe Exists')],
   ['Fake Marlboro/Behemoth gems debunked', wg.includes('"Marlboro" and "Behemoth" gems DO NOT EXIST')],
   ['Grand Master Breaker = 100M + Titles #01–#16 ONLY verified', tr.includes('100,000,000 points + ALL 16 of Titles #01–#16')],
-  ['Conqueror of Time NA quirk vs RA <30.00s documented', tr.includes('NA CODE QUIRK: pops on ANY clear')],
+  ['Conqueror of Time NA quirk vs RA <30.00s documented', tr.includes('North American version quirk: unlocks on ANY clear')],
   ['Container forced-save trap for #17 No-Save documented', tr.includes('Using a Container forces a Memory Card save and VOIDS this title')],
   ['RA #11275 NA SLUS-01040 only & Rank-skip warning documented', tr.includes('SLUS-01040') && tr.includes('post-boss stat wheel')],
   ['JP Raging Ache 20% / Instill 10% Max HP delta & no PocketStation verified', en.includes('20% of missing HP') && en.includes('PocketStation is NOT supported')],

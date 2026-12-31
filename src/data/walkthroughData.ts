@@ -9,22 +9,39 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Duke Bardorba’s Manor → Wine Cellar (18 Rooms)',
     title: 'Prologue & Wine Cellar — Minotaur, Degenerate & Dullahan',
     warningNote:
-      '2 SEPARATE CHESTS IN THE GALLOWS: Wine Cellar — The Gallows holds an initial chest AND later spawns a second Chest-Key chest after obtaining the Stock Sigil (Minotaur Zombie revisit). Both count toward the 52-chest Treasure Hunter title!',
+      '2 SEPARATE CHESTS IN THE GALLOWS: Open the Pelta Shield chest here on your first visit. Later in the game, once you have a special sigil and key to return to this room, a second chest appears here too — both count toward the 52-chest Treasure Hunter title!',
+    newMechanics: [
+      {
+        name: 'Body-Part Targeting',
+        explanation:
+          'When you press Attack, time pauses and a wireframe dome shows your weapon’s reach. Aim at individual body parts — heads, arms, legs, and bodies each have their own defense and Evasion (how easily they dodge hits and follow-up Chains).',
+      },
+      {
+        name: 'RISK (0–100)',
+        explanation:
+          'Attacking and stringing Chains raises your RISK meter. Higher RISK lowers your accuracy and makes you take more damage, though it also boosts critical hits and healing — sheathe your weapon out of battle (Normal Mode) or use Vera items to bring RISK back down.',
+      },
+      {
+        name: 'Chain & Defense Abilities (after Minotaur)',
+        explanation:
+          'Beating the Minotaur unlocks timed button skills — starting with Heavy Shot, Gain Life, Ward, and Impact Guard. Chain Abilities let you tap right as your hit connects to string extra strikes together, while Defense Abilities let you tap right as an enemy hits you to cut or block incoming damage.',
+      },
+    ],
     summary:
-      'Clear the non-revisitable Manor tutorial (does NOT count toward the 361 Leá Monde rooms), loot all 5 initial Wine Cellar chests, grind your first 2 Battle Abilities on the Blackmarket Training Dummy, and defeat Minotaur (Chamomile Sigil + Degenerate/Heal) and Dullahan.',
+      'Clear the opening Manor tutorial (it does not count toward Leá Monde’s 361 map rooms), open all 5 initial Wine Cellar chests, learn your first two Battle Abilities on the Blackmarket Training Dummy, and defeat Minotaur and Dullahan.',
     steps: [
-      'Complete Duke Bardorba’s Manor (Manor Courtyard Crimson Blades & Wyvern tutorial — keep Fandango as your early Edged base) to enter Leá Monde.',
-      'Loot Worker’s Breakroom (Tovarisch + Save Circle), The Reckoning Room (Seventh Heaven Crossbow), and Blackmarket of Wines (Cure Potion + Save Circle) en route to The Gallows.',
-      'Clear the 2-second timed lever door in The Rich Drown in Wine (smash 1 crate, place the top crate beside the NE ledge, pull lever, and dash straight through the north door).',
-      'Defeat Minotaur in The Gallows (target Head with Fandango — 2 hits disable Giga Rush!) for Chamomile Sigil, Grimoire Guerir (Heal), and Grimoire Debile (Degenerate), then open the unlocked Pelta Shield chest.',
-      'Dummy Chain Trick: After unlocking Battle Abilities, chain the Human Training Dummy in Blackmarket of Wines until your Battle Abilities menu hits the unlock threshold, step south to Room of Rotten Grapes to kill a Bat (unlocks ability #1), and repeat once more for ability #2!',
-      'Unlock the north door in Smokebarrel Stair with Chamomile Sigil, defeat Mandel in Room of Cheap Red Wine for his Bronze Rapier (charge its PP on undead immediately!), and defeat Dullahan in The Hero’s Winehall.',
+      'Finish the opening tutorial in Duke Bardorba’s Manor (fighting the Crimson Blades in the courtyard and the Wyvern in the chapel) to enter Leá Monde. Hold onto your Fandango sword for the early rooms.',
+      'On your way to The Gallows, stop to open the chests in Worker’s Breakroom (Tovarisch axe and a Save Circle), The Reckoning Room (Seventh Heaven crossbow), and Blackmarket of Wines (Cure Potion and a Save Circle).',
+      'Clear the 2-second timed lever puzzle in The Rich Drown in Wine: smash one crate, place the top crate beside the northeast ledge, climb up, pull the lever, drop down immediately, and sprint through the north door.',
+      'Defeat the Minotaur in The Gallows by rushing close with Fandango and hitting its Head — two head hits disable Giga Rush. You earn the Chamomile Sigil, Grimoire Guerir (Heal), and Grimoire Debile (Degenerate); grab the Pelta Shield chest before leaving.',
+      'Dummy Chain Trick: After the Minotaur unlocks Battle Abilities, return south to Blackmarket of Wines and practice chaining hits on the Human Training Dummy until your Battle Abilities menu reaches the unlock mark. Step south to Room of Rotten Grapes to defeat a Bat (unlocks ability #1), then repeat once more for ability #2.',
+      'Backtrack to Smokebarrel Stair and open the north door with the Chamomile Sigil. Defeat Mandel in Room of Cheap Red Wine for his Bronze Rapier, equip it to build up its Phantom Points (PP) on the undead in the next room so it hits harder, and then defeat Dullahan in The Hero’s Winehall.',
     ],
     roomRoute: [
-      'Entrance to Darkness (N) → Worker’s Breakroom [Save, Chest #1; later Affinity Dummy] (N) → Hall of Struggle [Heal Trap on E wall; stack 2 crates] (N) → Smokebarrel Stair [N door needs Chamomile Sigil; go S].',
-      'Wine Guild Hall [Save & Container; defeat Goodwin & Sackheim; ride Cloudstone to SE exit] → Wine Magnate’s Chambers [jump Gust Trap 2 tiles before NE door] → Fine Vintage Vault [sheathe weapon to climb 3-crate stack, jump middle ridge, kill Arbalist] (N).',
+      'Entrance to Darkness (N) → Worker’s Breakroom [Save, Chest #1] (N) → Hall of Struggle [Heal Trap on E wall; stack 2 crates] (N) → Smokebarrel Stair [N door needs Chamomile Sigil; go S].',
+      'Wine Guild Hall [Save & Container; defeat Goodwin & Sackheim; ride Cloudstone to SE exit] → Wine Magnate’s Chambers [jump Gust Trap 2 tiles before NE door] → Fine Vintage Vault [sheathe weapon to climb 3-crate stack, jump middle ridge, defeat Arbalist] (N).',
       'Chamber of Fear [quake reshapes room] → detour W to The Reckoning Room [Chest #2] → back E to Chamber of Fear (N) → A Laborer’s Thirst [crate onto tower base] (N) → The Rich Drown in Wine [2-second lever] (N) → Room of Rotten Grapes [crate onto platform] (N).',
-      'Blackmarket of Wines [Save, Chest #3; Human Dummy spawns after Minotaur] (N) → The Gallows [BOSS: Minotaur → Chamomile Sigil + Heal + Degenerate; Chest #4].',
+      'Blackmarket of Wines [Save, Chest #3; Human Training Dummy appears after Minotaur] (N) → The Gallows [BOSS: Minotaur → Chamomile Sigil + Heal + Degenerate; Chest #4].',
       'Backtrack to Smokebarrel Stair → use Chamomile Sigil on N door → Room of Cheap Red Wine [defeat Mandel for Bronze Rapier] (N) → Room of Cheap White Wine [stay on ledge, hit heads] (N) → The Greedy One’s Den [2× Silver Wolves] (N) → The Hero’s Winehall [BOSS: Dullahan; Chest #5] (N to Catacombs).',
     ],
     puzzles: [
@@ -38,7 +55,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       },
       {
         room: 'Room of Rotten Grapes',
-        solution: 'Kill the Bats, smash one crate, carry the topmost crate to the raised platform, climb atop it, and exit north.',
+        solution: 'Defeat the Bats, smash one crate, carry the topmost crate to the raised platform, climb atop it, and exit north.',
       },
     ],
     chests: [
@@ -49,26 +66,26 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'The Hero’s Winehall', lock: 'Unlocked', contents: 'Rusty Nail (Spear [B] + Spiculum Pole [1]), Braveheart Gem, Cure Bulb ×3.' },
     ],
     pickups: [
-      { id: 'pk-01-chamomile', name: 'Chamomile Sigil, Grimoire Guerir (Heal) & Grimoire Debile (Degenerate)', location: 'Wine Cellar — The Gallows (1st visit)', category: 'grimoire' },
+      { id: 'pk-01-chamomile', name: 'Chamomile Sigil, Grimoire Guerir (Heal) & Grimoire Debile (Degenerate)', location: 'Wine Cellar — The Gallows (first visit)', category: 'grimoire' },
       { id: 'pk-01-gallows-chest', name: 'Mandel’s Rapier [B], Rusty Nail + Braveheart Gem & Pelta Shield Chest', location: 'Room of Cheap Red Wine, Hero’s Winehall & The Gallows', category: 'gear' },
     ],
     bosses: [
       {
         name: 'Minotaur',
         zoneAndClass: 'The Gallows · Beast · 278 HP / 5 MP',
-        threats: 'Giga Rush (long-reach club can hit the entry ledge!).',
+        threats: 'Giga Rush (its long-reach club can hit you even up on the entry ledge).',
         strategy: [
-          'Do NOT camp the ledge with Seventh Heaven — charge in close with Fandango (Edged) and strike the Head.',
-          '2 Head hits disable Giga Rush; 4–5 total hits finish the fight. Drops Chamomile Sigil, Heal, and Degenerate.',
+          'Do not stay on the entry ledge with Seventh Heaven — run in close with Fandango and target its Head.',
+          'Landing 2 hits on the Head disables Giga Rush, and 4–5 total hits win the fight. Drops Chamomile Sigil, Heal, and Degenerate.',
         ],
       },
       {
         name: 'Dullahan',
         zoneAndClass: 'The Hero’s Winehall · Evil · 185 HP / 25 MP',
-        threats: 'Drain Heart; Abdomen is a trap (48 EVA / 128 CEV)!',
+        threats: 'Drain Heart; the Abdomen is a trap with high Evasion (48 dodge and 128 Chain Evasion, meaning follow-up Chain hits miss often).',
         strategy: [
-          'Cast Degenerate, equip Mandel’s Rapier (Piercing, ideally PP-charged), and chain the Arms (0 Piercing DEF, low 48 CEV) instead of the Abdomen.',
-          'Defend sword swings with Impact Guard; one charged 8-hit Heavy Shot / Gain Life chain (or two uncharged chains) drops him. Drops Grimoire Lux (Spirit Surge) + Elixirs.',
+          'Cast Degenerate, equip Mandel’s Rapier, and chain hits on the Arms (low 48 Chain Evasion and weak to thrusting strikes) instead of the Abdomen.',
+          'Block sword swings with Impact Guard. One or two 8-hit Heavy Shot / Gain Life chains will finish him. Drops Grimoire Lux (Spirit Surge) and Elixirs.',
         ],
       },
     ],
@@ -81,18 +98,30 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     phaseLabel: 'Act I · Catacombs & Sanctum',
     zoneBadge: 'Catacombs (18) → Sanctum (13)',
     title: 'Catacombs (Work of Art) & Sanctum (Prostasia & Analyze)',
+    newMechanics: [
+      {
+        name: 'Weapon Types, Classes & Elements',
+        explanation:
+          'Every weapon hits as Blunt, Edged, or Piercing and grows stronger against the enemy Classes (like Beast, Undead, or Dragon) and Elements (Fire, Water, Air, Earth, Light, Dark) you strike with it. Matching the right weapon type and element turns tiny hits into big damage.',
+      },
+      {
+        name: 'Workshops & Forging (Work of Art)',
+        explanation:
+          'Inside a Workshop, you can repair worn gear, swap blades onto better grips, and combine two pieces of gear into a stronger one. You can attach gems, disassemble gear, and rename items anywhere from your menu.',
+      },
+    ],
     summary:
-      'Collect the Pink Squirrel Blunt starter and endgame-tier Soul Kiss Silver Dagger, beat the 30-second Ghost mini-boss, unlock Workshop #1 (Work of Art: Wood/Leather/Bronze), grab Fixate in Alchemists’ Laboratory, and defeat Golem (Prostasia) and Dragon (Analyze).',
+      'Grab the Pink Squirrel Blunt club and the strong Soul Kiss Silver Dagger, beat the 30-second Ghost mini-boss, unlock Workshop #1 (Work of Art: Wood, Leather, and Bronze), pick up Fixate in Alchemists’ Laboratory, and defeat Golem and Dragon.',
     steps: [
-      'In Catacombs — Persecution Hall, use a crate on the west wall to reach the elevated Rodent-Ridden Chamber doorway (Pink Squirrel Blunt club + Cross Guard [1] grip; notorious 100% Map miss!).',
-      'Defeat the Ghost mini-boss in The Lamenting Mother within its 30-second timer (Impact Guard blocks Spiral Shock; loot Shandy Gaff chest before leaving — returning to Shrine to the Martyrs triggers an earthquake that splits the floor!).',
-      'Climb the west Push Crate wall in Hall of Dying Hope for Bandits’ Hideout → loot Soul Kiss (Silver Scramasax — elite Piercing/Light weapon all the way to endgame!), then solve The Bloody Hallway’s 7-step crate/roll-stone puzzle.',
-      'Open Workshop #1: Work of Art (The Withered Spring — Wood, Leather, Bronze); reassemble Fandango’s Scimitar onto Cross Guard [1] + Braveheart Gem, then head south to The Beast’s Domain (2× Lizardmen → Lily Sigil + Antidote) to unlock the east Sanctum door.',
-      'In Sanctum, enter Alchemists’ Laboratory (from Priests’ Confinement SW bookshelf jump) for Bosom Cleaver, Dragonite Gem, and Grimoire Halte (Fixate — essential for Cathedral Cloudstones!).',
-      'Defeat Golem in Hall of Sacrilege (Blunt to Body → guaranteed Prostasia!) and Dragon in The Cleansing Chantry (stand directly under chest/head with Soul Kiss + Braveheart + Prostasia → guaranteed Analyze!).',
+      'In Catacombs — Persecution Hall, place a crate against the west wall to climb up to Rodent-Ridden Chamber. Open the chest inside for the Pink Squirrel Blunt club and Cross Guard [1] grip — this elevated room is easy to miss when going for 100% map.',
+      'Defeat the Ghost mini-boss in The Lamenting Mother within its 30-second timer, using Impact Guard to block Spiral Shock. Open the Shandy Gaff chest before leaving — walking back into Shrine to the Martyrs triggers an earthquake that opens the north door.',
+      'In Hall of Dying Hope, climb the west Push Crate to reach Bandits’ Hideout and loot Soul Kiss (a Silver Piercing/Light dagger that stays strong all the way through the game). Then solve the 7-step crate and roll-stone puzzle in The Bloody Hallway.',
+      'Open Workshop #1: Work of Art (in The Withered Spring, supporting Wood, Leather, and Bronze). Swap Fandango’s Scimitar onto your Cross Guard [1] grip and slot in the Braveheart Gem, then head south to The Beast’s Domain to defeat the two Lizardmen for the Lily Sigil and Antidote.',
+      'Enter the Sanctum through the east Lily Sigil door. In Priests’ Confinement, jump off the southwest bookshelf to reach Alchemists’ Laboratory for Bosom Cleaver, the Dragonite Gem, and Grimoire Halte (Fixate — needed for moving platform puzzles later in the game).',
+      'Defeat the Golem in Hall of Sacrilege with a Blunt weapon to its Body for a guaranteed Prostasia Grimoire, then defeat the Dragon in The Cleansing Chantry (equip Soul Kiss + Braveheart, cast Prostasia, and stand right under its Head) for a guaranteed Analyze Grimoire.',
     ],
     roomRoute: [
-      'Catacombs: Hall of Sworn Revenge [Save, Container, Heal Trap W of circle; later Undead Dummy] (N) → The Last Blessing [Hellhound AoE Fire Breath] (N) → The Weeping Corridor [skirt Freeze Trap] (N) → Persecution Hall [detour W elevated crate door → Rodent-Ridden Chamber Chest #6] → back E (N).',
+      'Catacombs: Hall of Sworn Revenge [Save, Container, Heal Trap W of circle] (N) → The Last Blessing [Hellhound AoE Fire Breath] (N) → The Weeping Corridor [skirt Freeze Trap] (N) → Persecution Hall [detour W elevated crate door → Rodent-Ridden Chamber Chest #6] → back E (N).',
       'Shrine to the Martyrs [N door rusted shut; go E] → The Lamenting Mother [30s MINI-BOSS: Ghost; Chest #7] → return W to Shrine to the Martyrs [earthquake unlocks N door] (N) → Hall of Dying Hope [detour W Push Crate → Bandits’ Hideout Chest #8 Soul Kiss] → back E (E).',
       'The Bloody Hallway [7-step puzzle] (E) → Faith Overcame Fear (E) → The Withered Spring [Save; E door needs Lily Sigil; N → Workshop #1 Work of Art] → go S to Repent, O ye Sinners [detour W → The Reaper’s Victims locked battle for fixed 3× Cure Bulbs] (S) → The Last Stab of Hope [W connects to far ledge of Lamenting Mother] (S) → Hallway of Heroes (S) → The Beast’s Domain [step on SE dais → 2× Lizardmen → Lily Sigil].',
       'Return N to The Withered Spring → use Lily Sigil on E door → Sanctum: Prisoners’ Niche [crate puzzle] (E) → Corridor of the Clerics (E) → Priests’ Confinement [Heal Trap on small table; jump SW bookshelf to S ledge] → Alchemists’ Laboratory [Chest #9 Fixate + Dragonite] (W).',
@@ -127,37 +156,37 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Ghost (30-Second Timer)',
         zoneAndClass: 'Catacombs — The Lamenting Mother · Phantom · 66 HP / 130 MP',
-        threats: 'Degenerate, Mind Blast, Spiral Shock; teleports between fixed spots (timer disappears Ghost if missed).',
+        threats: 'Degenerate, Mind Blast, and Spiral Shock; it warps between fixed spots and vanishes if the 30-second timer runs out.',
         strategy: [
-          'Light-affinity foe — skip Spirit Surge and ambush its fixed warp points with Fandango (Edged).',
-          'Impact Guard blocks Spiral Shock cleanly. Loot the chest before triggering the Shrine earthquake.',
+          'This enemy resists Light, so skip Spirit Surge and ambush its warp points with Fandango (Edged).',
+          'Use Impact Guard to block Spiral Shock, and open the chest before heading back to trigger the Shrine earthquake.',
         ],
       },
       {
         name: '2× Lizardmen',
         zoneAndClass: 'Catacombs — The Beast’s Domain · Dragon · 240 HP / 26 MP each',
-        threats: 'Long-reach polearms; fight starts midway into room (step onto SE dais for positioning).',
+        threats: 'Long-reach polearms; the fight begins halfway into the room (step onto the southeast dais for better footing).',
         strategy: [
-          'Equip Piercing Rapier and focus one Lizardman’s Arms/Body (0 CEV on Body!) at a time.',
+          'Equip your Piercing Rapier and focus one Lizardman’s Arms or Body (0 Chain Evasion on the Body!) at a time.',
           'Drops Lily Sigil, Iron Spear + Spiculum Pole [1], Glaive [B], and Grimoire Antidote.',
         ],
       },
       {
         name: 'Golem',
         zoneAndClass: 'Sanctum — Hall of Sacrilege · Evil · 240 HP / 15 MP',
-        threats: 'Granite Punch (blockable with Impact Guard).',
+        threats: 'Granite Punch (can be blocked with Impact Guard).',
         strategy: [
-          'Hug directly under its armpits (forces shuffle-back), cast Degenerate, and chain Body with Blunt (Pink Squirrel or Bosom Cleaver).',
-          'Guaranteed Grimoire Ameliorer (Prostasia) + Elixir of Dragoons.',
+          'Stand right beneath its armpits so it wastes turns shuffling back, cast Degenerate, and chain Blunt hits on its Body (with Pink Squirrel or Bosom Cleaver).',
+          'Guaranteed Grimoire Ameliorer (Prostasia) and Elixir of Dragoons.',
         ],
       },
       {
         name: 'Dragon',
         zoneAndClass: 'Sanctum — The Cleansing Chantry · Dragon · 480 HP / 0 MP',
-        threats: 'Thermal Breath (AoE), Tail Attack, Bite; immune to Degenerate! Tail is a high-evade trap.',
+        threats: 'Thermal Breath (AoE), Tail Attack, and Bite; immune to Degenerate, and its Tail has high Evasion.',
         strategy: [
-          'Equip Soul Kiss [S] + Braveheart Gem (Dragonite works too), cast Prostasia on Ashley, and hug right against its chest underneath its Head — this completely prevents Thermal Breath!',
-          'Chain Head and Impact Guard Bites/Tail Attacks. Guaranteed Grimoire Analyse.',
+          'Equip Soul Kiss [S] with the Braveheart Gem (or Dragonite), cast Prostasia on Ashley, and stand right up against its chest underneath its Head — this stops it from ever using Thermal Breath!',
+          'Chain hits on its Head and use Impact Guard on Bites and Tail Attacks. Guaranteed Grimoire Analyse.',
         ],
       },
     ],
@@ -170,23 +199,30 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     phaseLabel: 'Act II · Town Center West & Mines B1',
     zoneBadge: 'Town West (10) · Walls West (3) · Mines B1 (24)',
     title: 'Town Center West (Magic Hammer) & Abandoned Mines B1',
+    newMechanics: [
+      {
+        name: 'Phantom Points (PP) & Break Arts',
+        explanation:
+          'Attacking builds Phantom Points (PP) on your weapon, and taking hits builds PP on your shield — boosting attack power and defense when full (sheathe your weapon out of combat so PP stays charged). Defeating enough enemies with one weapon style also unlocks Break Arts — strong special moves that cost HP instead of raising RISK.',
+      },
+    ],
     summary:
-      'Unlock Workshop #2 (The Magic Hammer: Bronze/Iron), defeat Duane’s squad for Crimson Key + Magnolia Frau [S] + Unlock/Explosion, forge a Hagane Rapier, and sweep Abandoned Mines B1 (Wyvern, Fire Elemental, Ogre, and all 4 chests).',
+      'Unlock Workshop #2 (The Magic Hammer: Bronze and Iron), defeat Duane’s squad for the Crimson Key, Magnolia Frau [S], Unlock, and Explosion, forge a Hagane Rapier, and clear Abandoned Mines B1 (Wyvern, Fire Elemental, Ogre, and chests).',
     steps: [
-      'Open Workshop #2: The Magic Hammer (Town Center West — The Rene Coastroad: Bronze & Iron). Step east to Rue Mal Fallde to trigger the blocked-street cutscene, then head south from Rue Vermillion to Tircolas Flow.',
-      'Defeat Sarjik, Bejart, and Duane in Tircolas Flow for Crimson Key, guaranteed Magnolia Frau (Silver Wizard Staff + Sand Face [1]), Grimoire Demolir (Explosion), and Grimoire Clef (Unlock)!',
-      'Workshop Prep: Combine Mandel’s Rapier [B] + Sarjik’s Rapier [I] at The Magic Hammer to forge a Hagane Rapier [H] (crucial for Earth Dragon in Snowfly Forest!).',
-      'Unlock the west door on Rue Vermillion with Crimson Key → traverse City Walls West (3 rooms) → enter Abandoned Mines B1.',
-      'In Mines B1: defeat the Mimic & cast Unlock in Miners’ Resting Hall (Stinger + Salamander Ruby + Eureka!), clear Coal Mine Storage (Trap Clear behind chest → Undine Jasper + Fern Sigil), defeat Wyvern (Hyacinth Sigil + Pyro Guard), clear the 15-second run in The Passion of Lovers, loot Rust in Peace (Unlock → Salamander Ring + Frost Fusion!), and defeat Fire Elemental & Ogre.',
-      'Silver Key Revisit Reminder: Once you claim the Silver Key in Temple of Kiltia (Stop 8), teleport back to Mines B1 — The Dark Tunnel → north to Everwant Passage → Mining Regrets for White Cargo (Damascus Voulge [D] — KEEP it to slash Damascus Brandestoc forging steps!).',
+      'Open Workshop #2: The Magic Hammer off The Rene Coastroad (supports Bronze and Iron). Step west to Rue Mal Fallde to see the blocked-street scene, then go south from Rue Vermillion to Tircolas Flow.',
+      'Defeat Sarjik, Bejart, and Duane in Tircolas Flow to earn the Crimson Key, Magnolia Frau (a Silver Wizard Staff with Sand Face [1]), Grimoire Demolir (Explosion), and Grimoire Clef (Unlock).',
+      'Workshop Upgrade: Combine Mandel’s Bronze Rapier with Sarjik’s Iron Rapier at The Magic Hammer to forge a stronger Hagane Rapier [H] — it will carry you through the next dungeon’s dragon boss.',
+      'Use the Crimson Key on the west door at Rue Vermillion, fight across City Walls West (3 rooms), and descend into Abandoned Mines B1.',
+      'Sweep Abandoned Mines B1: defeat the Mimic and cast Unlock in Miners’ Resting Hall (Stinger, Salamander Ruby, and Eureka), clear Coal Mine Storage (step behind the chest to trigger Trap Clear, then grab Undine Jasper and the Fern Sigil), defeat the Wyvern (Hyacinth Sigil and Pyro Guard), sprint through the 15-second hall in The Passion of Lovers, open Rust in Peace with Unlock (Salamander Ring and Frost Fusion), and defeat Fire Elemental and Ogre.',
+      'Locked Side Door Note: Just north of The Dark Tunnel is a locked silver door leading to Mining Regrets. You cannot open it yet, so plan to come back once you earn its key later in the game — and hold onto the rare polearm you find inside rather than selling or discarding it!',
     ],
     roomRoute: [
       'Town Center West: Rue Vermillion [Save] (E) → The Rene Coastroad [S → Workshop #2 The Magic Hammer; E outcrop has Heal Trap] (W to Rue Mal Fallde cutscene) → back to Rue Vermillion (S) → Tircolas Flow [BOSS: Duane, Bejart & Sarjik → Crimson Key + Magnolia Frau + Unlock + Explosion].',
-      'Return to Rue Vermillion → use Crimson Key on W door → City Walls West: Students of Death (S) → The Gabled Hall [kill Zombie Knights to unlock] (S) → Where the Master Fell (S).',
-      'Abandoned Mines B1: Dreamer’s Entrance [Stirges] (S) → The Crossing [Save; later Beast Dummy] → W detour: Miners’ Resting Hall [Mimic + Chest #10 Unlock → Eureka] → back E → E detour: Conflict and Accord (S) → The End of the Line [locked room] (S) → The Earthquake’s Mark [skirt Eruption trap 2 tiles before E door] (E) → Coal Mine Storage [step behind chest for Trap Clear; Chest #11 Fern Sigil + Undine Jasper].',
+      'Return to Rue Vermillion → use Crimson Key on W door → City Walls West: Students of Death (S) → The Gabled Hall [defeat Zombie Knights to unlock] (S) → Where the Master Fell (S).',
+      'Abandoned Mines B1: Dreamer’s Entrance [Stirges] (S) → The Crossing [Save] → W detour: Miners’ Resting Hall [Mimic + Chest #10 Unlock → Eureka] → back E → E detour: Conflict and Accord (S) → The End of the Line [locked room] (S) → The Earthquake’s Mark [skirt Eruption trap 2 tiles before E door] (E) → Coal Mine Storage [step behind chest for Trap Clear; Chest #11 Fern Sigil + Undine Jasper].',
       'Back to The Crossing (S) → The Suicide King (S) → The Battle’s Beginning [BOSS: Wyvern → Hyacinth Sigil] (S) → What Lies Ahead? (S) → The Fruits of Friendship [Cloudstone + Push Crate] (N) → The Earthquake’s Mark (upper) → use Hyacinth Sigil on S door.',
-      'The Passion of Lovers [15-second sprint straight through] → The Hall of Hope [ignore Hellhound if not 1-chained] → The Dark Tunnel [Save] → N detour: Everwant Passage [Silver Key door → Mining Regrets Chest #13 White Cargo Voulge [D] once you have Silver Key!] → E detour: Rust in Peace [Mimic + Chest #12 Unlock → Salamander Ring + Frost Fusion].',
-      'From The Dark Tunnel (S) → The Smeltry [BOSS: Fire Elemental] (S) → Clash of Hyaenas [crates + Cloudstone] (S) → Greed Knows no Bounds (S) → Live Long and Prosper [use Fern Sigil] (S) → Pray to the Mineral Gods (S) → Traitor’s Parting [BOSS: Ogre → Terra Guard] (S) → Escapeway exit (emerges at Town Center West — Rue Bouquet).',
+      'The Passion of Lovers [15-second sprint straight through] → The Hall of Hope [run past Hellhound if you do not finish it in one chain] → The Dark Tunnel [Save] → N detour: Everwant Passage [locked silver door → Mining Regrets Chest #13 on a later return!] → E detour: Rust in Peace [Mimic + Chest #12 Unlock → Salamander Ring + Frost Fusion].',
+      'From The Dark Tunnel (S) → The Smeltry [BOSS: Fire Elemental] (S) → Clash of Hyaenas [crates + Cloudstone] (S) → Greed Knows no Bounds (S) → Live Long and Prosper [use Fern Sigil] (S) → Pray to the Mineral Gods (S) → Traitor’s Parting [BOSS: Ogre → Terra Guard] (S) → exit to Town Center West — Rue Bouquet.',
     ],
     puzzles: [
       {
@@ -202,47 +238,47 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'Abandoned Mines B1 — Miners’ Resting Hall', lock: 'Unlock Spell', contents: 'Stinger (Guisarme [B] + Sand Face [1]), Quad Shield [B|1] + Salamander Ruby, Ring Mail [B], Ring Leggings [B], White Queen Gem, Grimoire Visible (Eureka), Cure Bulb ×5.' },
       { room: 'Abandoned Mines B1 — Coal Mine Storage', lock: 'Unlocked', contents: 'Ring Sleeve [B], Chain Coif [B], Undine Jasper Gem, Fern Sigil.' },
       { room: 'Abandoned Mines B1 — Rust in Peace', lock: 'Unlock Spell', contents: 'Chain Sleeve [B], Salamander Ring, Manabreaker Gem, Elixir of Sages, Grimoire Undine (Frost Fusion).' },
-      { room: 'Abandoned Mines B1 — Mining Regrets (Silver Key Revisit)', lock: 'Unlocked', contents: 'White Cargo (Voulge [D] + Winged Pole [0]), Polaris Gem, Mana Potion ×3. KEEP Voulge [D] for NG+ Brandestoc [D]!' },
+      { room: 'Abandoned Mines B1 — Mining Regrets (Later Return)', lock: 'Unlocked', contents: 'White Cargo (rare Voulge + Winged Pole [0]), Polaris Gem, Mana Potion ×3. Keep this rare polearm — it saves hours of late-game weapon crafting!' },
     ],
     pickups: [
       { id: 'pk-03-magic-hammer', name: 'Workshop #2: The Magic Hammer (Bronze, Iron) & Magnolia Frau [S]', location: 'The Rene Coastroad & Tircolas Flow (Duane)', category: 'workshop' },
-      { id: 'pk-03-crimson-key', name: 'Crimson Key, Hyacinth/Fern Sigils, Unlock, Eureka & White Cargo [D]', location: 'Tircolas Flow & Abandoned Mines B1', category: 'key' },
+      { id: 'pk-03-crimson-key', name: 'Crimson Key, Hyacinth & Fern Sigils, Unlock, Explosion & Eureka', location: 'Tircolas Flow & Abandoned Mines B1', category: 'key' },
     ],
     bosses: [
       {
         name: 'Duane, Bejart & Sarjik',
         zoneAndClass: 'Town Center West — Tircolas Flow · Human · 265 / 190 / 180 HP',
-        threats: 'Duane casts Explosion Lv. 1 & Poison Mist from the upper slope; high 192 CEV across every limb; Silver staff hits Light affinity!',
+        threats: 'Duane casts Explosion Lv. 1 and Poison Mist from the upper slope; every limb has very high Chain Evasion (192); his Silver staff hits with Light affinity.',
         strategy: [
-          'Hold at the bottom of the slope: drop Sarjik (Edged) first, then Bejart (Piercing or Edged + Degenerate) when he descends.',
-          'Cast Prostasia, rush point-blank up the slope (blocks Explosion!), and land single Edged hits or Vile Scar to Duane’s Head (stops spells) then Legs (Shadow Guard blocks his Silver staff). Drops Crimson Key, Magnolia Frau [S], Rapier [I], Guisarme [B], Unlock & Explosion.',
+          'Wait at the bottom of the slope so you only fight one at a time: defeat Sarjik (Edged) first, then Bejart (Piercing or Edged with Degenerate) when he runs down.',
+          'Cast Prostasia, sprint right up to Duane (standing point-blank stops Explosion), and land single Edged hits or the Vile Scar Break Art on his Head (stops spells) and Legs (use Shadow Guard against his staff). Drops Crimson Key, Magnolia Frau [S], Rapier [I], Guisarme [B], Unlock, and Explosion.',
         ],
       },
       {
         name: 'Wyvern',
         zoneAndClass: 'Mines B1 — The Battle’s Beginning · Dragon · 340 HP / 0 MP',
-        threats: 'Fire Breath; agile flanking movement.',
+        threats: 'Fire Breath and quick flanking movement.',
         strategy: [
-          'Slot Dragonite on Edged weapon (or Blunt for Body), Salamander Ruby on shield, equip Fireproof, cast Prostasia + Degenerate.',
-          'Circle closely to hit the Tail (stays close enough to suppress Fire Breath). Drops Hyacinth Sigil + Pyro Guard.',
+          'Slot Dragonite into an Edged weapon (or use Blunt on its Body), put Salamander Ruby in your shield, set Fireproof on Defense, and cast Prostasia and Degenerate.',
+          'Stay close and circle around to hit its Tail (staying close suppresses Fire Breath). Drops Hyacinth Sigil and Pyro Guard.',
         ],
       },
       {
         name: 'Fire Elemental',
         zoneAndClass: 'Mines B1 — The Smeltry · Phantom · 320 HP / 140 MP',
-        threats: 'Fireball, Flame Sphere Lv. 1; Arms have high Chain Evade.',
+        threats: 'Fireball and Flame Sphere Lv. 1; its Arms have high Chain Evasion.',
         strategy: [
-          'Slot Undine Jasper into Blunt weapon, Salamander Ruby in shield, equip Salamander Ring, cast Frost Fusion + Degenerate.',
-          'Chain Body (avoid Arms) for a 1–2 chain kill. Drops Flame Sphere + Mana Tonic.',
+          'Slot Undine Jasper into a Blunt weapon, put Salamander Ruby in your shield, equip the Salamander Ring, and cast Frost Fusion and Degenerate.',
+          'Chain hits on its Body (avoid the Arms) to finish it in one or two chains. Drops Flame Sphere and Mana Tonic.',
         ],
       },
       {
         name: 'Ogre',
         zoneAndClass: 'Mines B1 — Traitor’s Parting · Beast · 540 HP / 35 MP',
-        threats: 'Heavy swings; high Chain Evade everywhere EXCEPT Chest.',
+        threats: 'Heavy club swings; every part except its Chest has high Chain Evasion.',
         strategy: [
-          'Equip Piercing weapon + Salamander Ruby, cast Prostasia + Degenerate, and chain Chest exclusively.',
-          'Use Impact Guard on swings. Drops Grimoire Rempart (Terra Guard) + Elixir of Kings.',
+          'Equip a Piercing weapon with Salamander Ruby, cast Prostasia and Degenerate, and chain hits on its Chest only.',
+          'Block its swings with Impact Guard. Drops Grimoire Rempart (Terra Guard) and Elixir of Kings.',
         ],
       },
     ],
@@ -256,21 +292,21 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Undercity West (28) · Snowfly Forest (26) · Walls South (5)',
     title: 'Undercity West, Full 26-Room Snowfly Forest Maze & Bronze Key',
     summary:
-      'Traverse southern Town Center West into Undercity West (Giant Crab → Luft Fusion), follow the verified 26-room Snowfly Forest sweep (Earth Dragon → Bronze Key; Grissom & Dark Crusader → Magic Ward!), and clear the 20-second City Walls South gate.',
+      'Head through southern Town Center West into Undercity West (Giant Crab for Luft Fusion), follow the full 26-room Snowfly Forest loop (Earth Dragon for Bronze Key, plus Grissom & Dark Crusader for Magic Ward), and beat the 20-second City Walls South gate.',
     steps: [
-      'From Rue Bouquet, visit Villeport Way (scene), loop north via Tircolas Flow Cloudstone → Rue Mal Fallde → Magic Hammer (forge Hagane blades/armor!) → Rue Sant D’alsa upper ledge → Dinas Walk → Villeport Way gate into Undercity West.',
-      'In Undercity West, check Sewer of Ravenous Rats (Silver Key door for later) before heading south to Underdark Fishmarket (Giant Crab → Luft Fusion), then follow The Sunless Way → Remembering Days of Yore → Where the Hunter Climbed into Snowfly Forest.',
-      'Snowfly Forest (26 countable rooms, Paling hides map): Follow the complete 100% loop in Room-by-Room Navigation below so you visit EVERY dead-end clearing (Traces of the Beast, The Birds and the Bees, The Giving Trees, The Woodcutter’s Run, The Wolves’ Choice, Howl of the Wolf King, The Hollow Hills, The Silent Hedges) AND farm Faerie Wings from Ichthious!',
-      'Defeat Earth Dragon in Return to the Land (Terra Ward + Terra Guard → Luft Fusion under Head with Hagane Rapier + Dragonite → Bronze Key & Aero Guard!).',
-      'Loot Forest River (Djinn Amber, Sylphid Ring, Knuckle Guard [2], Invigorate + Save/Container) and defeat Dark Crusader + Father Grissom in Hewn from Nature (DO NOT attack ally Sydney; drop Dark Crusader’s Legs first → use its dropped Tarnish on Grissom → guaranteed Magic Ward & Soil Fusion!).',
-      'Exit via The Wood Gate into City Walls South: beat the 20-second timed battle in Swords for the Land (2× Lizardman + Blood Lizard), unlatch the north shortcut in In Wait of the Foe back to Town Center West, and continue east to The Keep.',
+      'From Rue Bouquet, visit Villeport Way for a story scene, then loop north via the Tircolas Flow Cloudstone to Rue Mal Fallde and back to The Magic Hammer to forge Hagane upgrades. Return to the upper ledge of Rue Sant D’alsa, cross Dinas Walk, and drop through the Villeport Way gate into Undercity West.',
+      'In Undercity West, step briefly into Sewer of Ravenous Rats (to map it) before heading south to Underdark Fishmarket to defeat Giant Crab for Luft Fusion. Continue south into Snowfly Forest.',
+      'Snowfly Forest (26 countable rooms, map hidden by a Paling): Follow the full 26-room loop in Room-by-Room Directions below so you do not miss any dead-end clearings (Traces of the Beast, The Birds and the Bees, The Giving Trees, The Woodcutter’s Run, The Wolves’ Choice, Howl of the Wolf King, The Hollow Hills, and The Silent Hedges). Defeat Ichthious along the way for Faerie Wings.',
+      'Defeat the Earth Dragon in Return to the Land: equip Terra Ward, cast Terra Guard while sprinting under its Head, then cast Luft Fusion and chain its Head with your Hagane Rapier + Dragonite to earn the Bronze Key and Aero Guard.',
+      'Open the chest in Forest River (Djinn Amber, Sylphid Ring, Knuckle Guard [2], Invigorate, plus a Save Circle and Container). Then defeat Dark Crusader and Father Grissom in Hewn from Nature: do not hit your ally Sydney, take down Dark Crusader’s Legs first, and cast the Tarnish Grimoire it drops onto Grissom to claim Magic Ward and Soil Fusion.',
+      'Exit through The Wood Gate into City Walls South, beat the 20-second timed room in Swords for the Land (2 Lizardmen and a Blood Lizard), unlatch the north shortcut in In Wait of the Foe back to Town Center West, and continue east to The Keep.',
     ],
     roomRoute: [
       'Town West (South) & Undercity West I: Rue Bouquet [Save] (W) → Glacialdra Kirk Ruins [S → Rue Sant D’alsa → W Villeport Way scene; N → Tircolas Flow Cloudstone → NE Rue Mal Fallde → E The Rene Coastroad/Magic Hammer] → return to Rue Sant D’alsa upper ledge → Dinas Walk → Villeport Way gate down → The Bread Peddler’s Way (E) → Way of the Mother Lode [E detour: Sewer of Ravenous Rats] (S) → Underdark Fishmarket [BOSS: Giant Crab] (S) → The Sunless Way [Save; E dead-end Hall of Poverty / Washing-Woman’s Way] (W) → Remembering Days of Yore (S) → Where the Hunter Climbed (S to Snowfly Forest).',
       'Snowfly Forest 18-Room Quick Route (Story Only): Faerie Circle (S) → The Hunt Begins (S) → Which Way Home (E) → The Wounded Boar (E) → Golden Egg Way (E) → Fluttering Hope (S) → Return to the Land [Earth Dragon] (S) → The Spirit Trees (N) → They Also Feed (W) → The Yellow Wood (S) → Where Soft Rains Fell (S) → Forest River [Chest #14] (NE) → Lamenting to the Moon (N) → Running with the Wolves (E) → You Are the Prey (N) → The Secret Path (N) → Hewn from Nature [Grissom + Dark Crusader, Chest #15] (N) → The Wood Gate (N).',
       'Snowfly Forest 26-Room 100% Map Sweep (Part 1, Rooms 1–16): The Faerie Circle [Save] (S) → The Hunt Begins (S) → Which Way Home (E) → The Wounded Boar (E) → Golden Egg Way (E) → Fluttering Hope (S) → Return to the Land [Earth Dragon → Bronze Key] (N back to Fluttering Hope, then E) → Traces of the Beast (E) → The Yellow Wood (E) → They Also Feed (E) → The Birds and the Bees (E) → The Giving Trees (W) → The Spirit Trees (N) → They Also Feed (W) → The Yellow Wood (S) → Where Soft Rains Fell [Fire Elemental] (S) → Forest River [Save, Container, Chest #14] (NE).',
       'Snowfly Forest 26-Room 100% Map Sweep (Part 2, Rooms 17–26): Lamenting to the Moon (W) → The Wolves’ Choice (W) → The Woodcutter’s Run (E) → The Wolves’ Choice (E) → Lamenting to the Moon (E) → Howl of the Wolf King (S) → The Hollow Hills (E) → Running with the Wolves [Fire Elemental] (E) → You Are the Prey (E) → The Silent Hedges (E) → Lamenting to the Moon (N) → Running with the Wolves (E) → You Are the Prey (N) → The Secret Path (N) → Hewn from Nature [Grissom + Dark Crusader, Chest #15] (N) → The Wood Gate [Save] (N to City Walls South).',
-      'City Walls South: The Weeping Boy (E) → Swords for the Land [20-second timed room: 2× Lizardman + Blood Lizard] (E) → In Wait of the Foe [unlatch N shortcut, continue E] → Where Weary Riders Rest (E) → The Boy’s Training Room [later Dragon Dummy!] (E to The Keep).',
+      'City Walls South: The Weeping Boy (E) → Swords for the Land [20-second timed room: 2× Lizardman + Blood Lizard] (E) → In Wait of the Foe [unlatch N shortcut, continue E] → Where Weary Riders Rest (E) → The Boy’s Training Room (E to The Keep).',
     ],
     chests: [
       { room: 'Snowfly Forest — Forest River', lock: 'Unlocked', contents: 'Knuckle Guard [2], Circle Shield [H|1], Djinn Amber Gem, Chain Mail [I], Sylphid Ring, Nightkiller Gem, Acolyte’s Nostrum ×3, Grimoire Agilite (Invigorate).' },
@@ -283,28 +319,28 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Giant Crab',
         zoneAndClass: 'Undercity West — Underdark Fishmarket · Beast · 420 HP / 0 MP',
-        threats: 'Aqua Bubble, Tidal Rush; Mouth has high Chain Evade.',
+        threats: 'Aqua Bubble and Tidal Rush; its Mouth has high Chain Evasion.',
         strategy: [
-          'Unequip Salamander Ring! Slot Salamander Ruby on Blunt weapon, Undine Jasper on shield; equip Impact Guard, Aqua Ward & Numbing Claw.',
-          'Chain Arms (not Mouth) and finish with Numbing Claw to lock it down. Drops Grimoire Sylphe (Luft Fusion).',
+          'Take off the Salamander Ring first! Slot Salamander Ruby on a Blunt weapon and Undine Jasper on your shield, and set Impact Guard, Aqua Ward, and Numbing Claw.',
+          'Chain hits on its Arms (avoid the Mouth) and finish with Numbing Claw to lock it down. Drops Grimoire Sylphe (Luft Fusion).',
         ],
       },
       {
         name: 'Earth Dragon',
         zoneAndClass: 'Snowfly Forest — Return to the Land · Dragon · 510 HP / 0 MP',
-        threats: 'Acid Breath, Tail Attack.',
+        threats: 'Acid Breath and Tail Attack.',
         strategy: [
-          'Equip Hagane Rapier [H] + Dragonite Gem, White Queen on shield, Terra Ward on Defense, and cast Terra Guard while sprinting under its Head.',
-          'Once positioned under the Head, cast Luft Fusion and chain Head to melt it safely. Drops Bronze Key + Grimoire Parebrise (Aero Guard).',
+          'Equip your Hagane Rapier [H] with the Dragonite Gem, put White Queen on your shield, set Terra Ward on Defense, and cast Terra Guard while sprinting right under its Head.',
+          'Once underneath its Head, cast Luft Fusion and chain hits on its Head to finish it safely. Drops Bronze Key and Grimoire Parebrise (Aero Guard).',
         ],
       },
       {
         name: 'Father Grissom & Dark Crusader (with ally Sydney)',
         zoneAndClass: 'Snowfly Forest — Hewn from Nature · Human (280 HP) & Evil (380 HP)',
-        threats: 'Grissom’s Thunderburst Lv. 2 (deadly Air AoE), Drain Mind; Dark Crusader self-buffs.',
+        threats: 'Grissom’s Thunderburst Lv. 2 (heavy Air AoE) and Drain Mind; Dark Crusader buffs itself.',
         strategy: [
-          'Do NOT attack Sydney (he casts Heal & Prostasia if nearby). Equip Sylphid Ring + Windbreak; slot Djinn Amber on Piercing weapon, cast Luft Fusion + Invigorate + Degenerate on Dark Crusader, and chain its Legs (lowest CEV 32; Dulling Impact stops buffs).',
-          'Dark Crusader drops Angel Wing [H] + Grimoire Deteriorer (Tarnish). Swap Djinn Amber to shield, use an Edged weapon, read/cast Tarnish on Grissom, and hug close to chain his Legs. Grissom drops Shillelagh [H], Grimoire Annuler (Magic Ward!), and Soil Fusion.',
+          'Do not attack Sydney (he heals and casts Prostasia on you if nearby). Equip Sylphid Ring and Windbreak, slot Djinn Amber on a Piercing weapon, cast Luft Fusion, Invigorate, and Degenerate on Dark Crusader, and chain its Legs (lowest Chain Evasion at 32; Dulling Impact stops its buffs).',
+          'Dark Crusader drops Angel Wing [H] and Grimoire Deteriorer (Tarnish). Move Djinn Amber to your shield, switch to an Edged weapon, cast Tarnish on Grissom, and stand close to chain his Legs. Grissom drops Shillelagh [H], Grimoire Annuler (Magic Ward), and Soil Fusion.',
         ],
       },
     ],
@@ -317,22 +353,29 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     phaseLabel: 'Act II · The Keep, Town South & Town East',
     zoneBadge: 'The Keep (7) · Town South (8) · Walls East (5) · Town East (10)',
     title: 'The Keep (Keane’s Crafts), Mandrake/Cattleya Sigils & Town East Workshops',
+    newMechanics: [
+      {
+        name: 'Silver & Damascus Forging (Metal Works)',
+        explanation:
+          'Town Center East’s Metal Works is your first-playthrough workshop for precious Silver and Damascus gear. It cannot mix Silver or Damascus with lower metals yet, so keep any rare Damascus gear you find safe for later.',
+      },
+    ],
     summary:
-      'Make a quick detour into Iron Maiden B1 The Cauldron (NO Iron Key needed!) for Mandrake Sigil & Exorcism, unlock Keane’s Crafts (first Hagane forge!), beat Rosencrantz, grab Cattleya Sigil from Dark Elemental in Undercity West, and open Junction Point & Metal Works.',
+      'Make a quick detour into Iron Maiden B1 — The Cauldron (no Iron Key needed!) for the Mandrake Sigil and Exorcism, unlock Keane’s Crafts (your first Hagane forge), defeat Rosencrantz, grab the Cattleya Sigil from Dark Elemental in Undercity West, and open Junction Point and Metal Works.',
     steps: [
-      'From The Keep — The Soldier’s Bedding, take the unlocked south door into Iron Maiden B1 (The Cage → The Cauldron) RIGHT NOW to defeat the timed Wraith + 2× Gargoyles for Mandrake Sigil + guaranteed Grimoire Exsorcer (Exorcism)!',
-      'Walk east across the 4 Keep Time Trial halls (8 sealed sigil doors for later) to The Warrior’s Rest, unlock Workshop #3: Keane’s Crafts (Bronze, Iron, Hagane — attach Knuckle Guard [2] to your Piercing weapon!), save, and defeat Rosencrantz at the north exit.',
-      'In Town Center South: unlatch Valdiman Gates shortcut, use Mandrake Sigil at Rue Aliano → The House Khazabas (cast Unlock for Grimoire Muet / Silence) → Zebel Walk → Rue Valnac → enter City Walls East.',
-      'Descend City Walls East (5 rooms, unlatch Rue Valnac shortcut in The Invaders are Found) into Undercity West — Fear of the Fall: defeat Dark Elemental for Cattleya Sigil + Grimoire Meteore (Meteor), then loot The Children’s Hideout (Sweet Death Silver Shamshir + Grimoire Dissiper / Dispel) and step north via Corner of Prayers → Hope Obstructed → Work, Then Die (remember NOT to drop one-way into Bandits’ Hollow yet, or come back to finish Town South!).',
-      'Single-Cycle Spawn Alert (City Walls North — From Boy to Hero): Once you open City Walls North (with Iron Key in Stop 6), Blood Lizards drop top armor/weapons (the 2nd lizard spawns at >=220 HP) until you beat Tieger & Neesa AND enter Limestone Quarry from Undercity West — then the Phantom Dummy permanently replaces them for that cycle!',
-      'In Town Center East (reached after Mines B2 in Stop 6): open Workshop #4: Junction Point (Rue Crimnade, Cattleya Sigil — Wood through Hagane) and Workshop #5: Metal Works (Rue Fisserano — ONLY Cycle 1 Silver & Damascus forge!). After Temple of Kiltia (Stop 8), jump north from Plateia Lumitar to loot Gharmes Walk [Chest Key → Klondike + Angel Pearl] and The House Gilgitte [Ribsplitter + Dragonhead + 5× Faerie Wings].',
+      'From The Keep — The Soldier’s Bedding, take the unlocked south door down to Iron Maiden B1 (The Cage into The Cauldron) right away. Defeat the timed Wraith and two Gargoyles for the Mandrake Sigil and a guaranteed Grimoire Exsorcer (Exorcism).',
+      'Walk east across the four Keep Time Trial halls (leaving the eight sealed sigil doors for later) to The Warrior’s Rest. Unlock Workshop #3: Keane’s Crafts (Bronze, Iron, and Hagane — attach Knuckle Guard [2] to your Piercing weapon), save, and defeat Rosencrantz at the north exit.',
+      'In Town Center South, unlatch the Valdiman Gates shortcut, then use the Mandrake Sigil at Rue Aliano to enter The House Khazabas (cast Unlock on the chest for Grimoire Muet / Silence). Jump the gap at Zebel Walk, pass Rue Valnac, and enter City Walls East.',
+      'Head down City Walls East (5 rooms, unlatching the Rue Valnac shortcut in The Invaders are Found) into Undercity West — Fear of the Fall. Defeat Dark Elemental for the Cattleya Sigil and Grimoire Meteore (Meteor), loot The Children’s Hideout (Sweet Death Silver Shamshir and Dispel), and step north through Corner of Prayers, Hope Obstructed, and Work, Then Die for map completion (turn back south before the one-way drop into Bandits’ Hollow so you can finish Town South first).',
+      'Single-Playthrough Spawn Tip (City Walls North — From Boy to Hero): Once you open City Walls North in Stop 6, Blood Lizards appear there and drop great gear (a second lizard spawns if your HP is 220 or higher). They disappear for the rest of the run once you defeat Tieger & Neesa and enter Limestone Quarry from Undercity West, replaced by the Phantom Training Dummy.',
+      'In Town Center East (reached after passing through Abandoned Mines B2 in Stop 7), unlock Workshop #4: Junction Point (Rue Crimnade with the Cattleya Sigil — Wood through Hagane) and Workshop #5: Metal Works (Rue Fisserano — your only first-playthrough Silver and Damascus workshop). After Temple of Kiltia in Stop 8, jump north from Plateia Lumitar to loot Gharmes Walk (needs Chest Key) and The House Gilgitte.',
     ],
     roomRoute: [
       'The Keep & Cauldron Detour: The Soldier’s Bedding [detour S → Iron Maiden B1 The Cage → The Cauldron MINI-BOSS: Wraith + 2× Gargoyles → Mandrake Sigil + Exorcism; return N] → A Storm of Arrows (E) → Urge the Boy On (E) → A Taste of the Spoils (E) → Wiping Blood from Blades (E) → The Warrior’s Rest [Save; Chest #16 needs Chest Key later; E → Workshop #3 Keane’s Crafts] → N door [MINI-BOSS: Rosencrantz].',
-      'Town Center South & City Walls East: Forcas Rise [detour W → Valdiman Gates Save & unlatch shortcut] (SE) → Rue Aliano [use Mandrake Sigil] → The House Khazabas [Chest #17 Unlock] → Zebel Walk [jump gap] → Rue Valnac → City Walls East: Train and Grow Strong [NG+ Rood Inverse door S] (N) → The Squire’s Gathering (N) → The Invaders are Found [unlatch W shortcut to Rue Valnac] (N) → The Dream Weavers (N) → The Cornered Savage (down).',
-      'Undercity West (South Side): Fear of the Fall [BOSS: Dark Elemental → Cattleya Sigil + Meteor] → Sinner’s Corner [Save] → detour W to The Children’s Hideout [Chest #18 Sweet Death + Dispel] → detour E to Corner of Prayers [E door = NG+ Gold Key] → N to Hope Obstructed → Work, Then Die [Mines B2 room #25! Return S before one-way drop].',
-      'Return via City Walls East → Rue Valnac → Forcas Rise [climb rooftops, sheathe weapon, jump to NE roof] (E) → Rue Faltes → Rue Morgue [use Bronze Key to enter Abandoned Mines B2!].',
-      'Town Center East (entered from Undercity West — Tears from Empty Sockets after Mines B2): Rue Lejour [Save] (N) → Kesch Bridge [Save; E connects to City Walls North] (W) → Rue Crimnade [use Cattleya Sigil W → Workshop #4 Junction Point; lower N door] → Rue Fisserano [Workshop #5 Metal Works; climb ledge W] → Shasras Hill Park [use Bronze Key on gate down to Undercity East!].',
+      'Town Center South & City Walls East: Forcas Rise [detour W → Valdiman Gates Save & unlatch shortcut] (SE) → Rue Aliano [use Mandrake Sigil] → The House Khazabas [Chest #17 Unlock] → Zebel Walk [jump gap] → Rue Valnac → City Walls East: Train and Grow Strong [sealed door S for a future playthrough] (N) → The Squire’s Gathering (N) → The Invaders are Found [unlatch W shortcut to Rue Valnac] (N) → The Dream Weavers (N) → The Cornered Savage (down).',
+      'Undercity West (South Side): Fear of the Fall [BOSS: Dark Elemental → Cattleya Sigil + Meteor] → Sinner’s Corner [Save] → detour W to The Children’s Hideout [Chest #18 Sweet Death + Dispel] → detour E to Corner of Prayers [locked gold door E for a future playthrough] → N to Hope Obstructed → Work, Then Die [Mines B2 connector room! Return S before the one-way drop].',
+      'Return via City Walls East → Rue Valnac → Forcas Rise [climb rooftops, sheathe weapon, jump to NE roof] (E) → Rue Faltes → Rue Morgue [use Bronze Key to enter Abandoned Mines B2].',
+      'Town Center East (entered from Undercity West — Tears from Empty Sockets after Mines B2): Rue Lejour [Save] (N) → Kesch Bridge [Save; E connects to City Walls North] (W) → Rue Crimnade [use Cattleya Sigil W → Workshop #4 Junction Point; lower N door] → Rue Fisserano [Workshop #5 Metal Works; climb ledge W] → Shasras Hill Park [use Bronze Key on gate down to Undercity East].',
       'Town Center East North Wing (after exiting Temple of Kiltia at Plateia Lumitar): Plateia Lumitar [Save] (jump N) → Gharmes Walk [Evil Dummy; Chest #20 Chest Key] (E) → The House Gilgitte [Chest #21; unlatch E door back to Rue Crimnade].',
     ],
     chests: [
@@ -351,28 +394,28 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Wraith & 2× Gargoyles (Timed)',
         zoneAndClass: 'Iron Maiden B1 — The Cauldron · Phantom (120 HP) & Evil (120 HP ×2)',
-        threats: 'Wraith casts Silence, Mind Blast & Reaper’s Scythe under timer; Gargoyle Wings have 50% CEV.',
+        threats: 'Wraith casts Silence, Mind Blast, and Reaper’s Scythe under a timer; Gargoyle Wings have 50% Chain Evasion.',
         strategy: [
-          'Rush Wraith first with Edged/Light (ignore Silence if it lands); then switch to Piercing/Earth (or Fire) and target Gargoyle Arms (avoid Wings!).',
-          'Guaranteed Mandrake Sigil + Grimoire Exsorcer (Exorcism).',
+          'Rush the Wraith first with an Edged/Light weapon (keep swinging even if Silence lands). Then switch to Piercing with Earth or Fire and target the Gargoyles’ Arms instead of their Wings.',
+          'Guaranteed Mandrake Sigil and Grimoire Exsorcer (Exorcism).',
         ],
       },
       {
         name: 'Rosencrantz',
         zoneAndClass: 'The Keep — The Warrior’s Rest (N exit) · Human · 480 HP / 25 MP',
-        threats: 'Completely immune to ALL magic; high CEV (128); uses Sword Break Arts (Aqua Ward vs Cherry Ronde, Shadow Guard vs Papillon Reel).',
+        threats: 'Completely immune to all magic; high Chain Evasion (128); uses Sword Break Arts (use Aqua Ward against Cherry Ronde and Shadow Guard against Papillon Reel).',
         strategy: [
-          'Slot Djinn Amber + Sylphid Topaz on Piercing weapon (Knuckle Guard), cast Prostasia + Invigorate on Ashley, and target Right Arm (Air weak, 10).',
-          'Alternatively, Fire-aligned L2 Break Art (Vile Scar + Salamander Ruby) hits his Fire-weak Body.',
+          'Slot Djinn Amber and Sylphid Topaz into a Piercing weapon (with Knuckle Guard), cast Prostasia and Invigorate on Ashley, and target his Right Arm (weak to Air).',
+          'You can also hit his Fire-weak Body with a Fire-boosted Break Art (Vile Scar with Salamander Ruby).',
         ],
       },
       {
         name: 'Dark Elemental',
         zoneAndClass: 'Undercity West — Fear of the Fall · Phantom · 380 HP / 160 MP',
-        threats: 'Dark Chant, Meteor Lv. 1.',
+        threats: 'Dark Chant and Meteor Lv. 1.',
         strategy: [
-          'Equip Soul Kiss [S] (Light) + Braveheart, Manabreaker on shield, Demonscale Defense, cast Prostasia + Invigorate + Magic Ward + Degenerate.',
-          'Chain Body for rapid kill. Drops Cattleya Sigil (unlocks Junction Point!) + Grimoire Meteore (Meteor).',
+          'Equip Soul Kiss [S] (Light) with Braveheart, slot Manabreaker in your shield, set Demonscale on Defense, and cast Prostasia, Invigorate, Magic Ward, and Degenerate.',
+          'Chain hits on its Body for a quick win. Drops Cattleya Sigil (opens Junction Point) and Grimoire Meteore (Meteor).',
         ],
       },
     ],
@@ -386,23 +429,30 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Undercity East (13) · Walls North (6) · Gallows Revisit',
     title: 'Undercity East — Teleportation (Lich), Iron Key, Nightstalker & Banish',
     warningNote:
-      'RAREST NON-BOSS GRIMOIRE: Grimoire Banish drops ONLY from the Harpy in Undercity East (Arms Against Invaders) at 13/255 (~5.10%)! Also defeat the Lich in Bazaar of the Bizarre to automatically learn Teleportation (no Grimoire exists!).',
+      'RAREST NON-BOSS GRIMOIRE: Grimoire Banish drops ONLY from the Harpy in Undercity East (Arms Against Invaders) at ~5.1% (13/255)! Also defeat the Lich in Bazaar of the Bizarre to automatically learn Teleportation (there is no Grimoire for it).',
+    newMechanics: [
+      {
+        name: 'Teleportation',
+        explanation:
+          'Defeating the Lich in Bazaar of the Bizarre automatically teaches Teleportation. Stand inside any Magic Circle and cast it to fast-travel to any other circle you have already visited.',
+      },
+    ],
     summary:
-      'Enter Undercity East via Shasras Hill Park with the Bronze Key. Learn Teleportation, claim the Iron Key and Enlighten, and pick up the Stock Sigil for a later visit to The Gallows. Continue through the Iron Key doors for the Clematis Sigil and farm Banish if you want it now.',
+      'Enter Undercity East from Shasras Hill Park using the Bronze Key. Learn Teleportation, claim the Iron Key and Enlighten, and pick up the Stock Sigil for a later visit to The Gallows. Continue through the Iron Key doors for the Clematis Sigil and farm Banish if you want it now.',
     steps: [
-      'Enter Undercity East from Shasras Hill Park (Bronze Key): farm Quicksilvers in Hall to a New World if you want extra Silver Daggers, then defeat Harpy in Place of Free Words for guaranteed Grimoire Intensite (Herakles — core STR buff!).',
-      'Defeat the Lich in Bazaar of the Bizarre (keep Magic Ward up, rush Arms!) to automatically learn Teleportation (15 + 4 × Circles MP; fast-travel across all visited Save Circles!) + Eulelia Sigil & Agales’ Chain.',
-      'From Noble Gold and Silk, go west to Weapons Not Allowed (Magic Ward vs Lich) for the Iron Key + Grimoire Nuageux (Psychodrain), then unlock the east Iron Key door to A Knight Sells his Sword.',
-      'Head south to Gemsword Blackmarket to defeat Nightstalker — the ONLY enchanted armor whose Abdomen is the sole chainable part (0 CEV; all other limbs = 255 CEV!) — for Melissa Sigil & Grimoire Eclairer (Enlighten!), then grab Stock Sigil & Grimoire Tardif (Leadbones!) in Sale of the Sword.',
-      'Iron Key Sweep: Exit north via City Walls North (30-second Dark Elemental room in Destruction and Rebirth → From Boy to Hero → Kesch Bridge), warp to Undercity West — The Sunless Way → Remembering Days of Yore (west Iron Key door) → Larder for a Lean Winter for the Clematis Sigil!',
-      'Use Clematis Sigil at City Walls North — From Boy to Hero → A Welcome Invasion → Undercity East (North): farm Harpy in Arms Against Invaders for Grimoire Banish (13/255, sole source!), hit Clear Trap along N wall of Catspaw Blackmarket for Aster Sigil + Stun Cloud, and beat Tieger & Neesa (focus Neesa!) on the return through Where Black Waters Ran.',
-      'Keep the Stock Sigil, but wait until you get the Chest Key from Wyvern Knight before going back to The Gallows for the Damascus Circle Shield.',
+      'Enter Undercity East through Shasras Hill Park with the Bronze Key. You can farm Quicksilvers in Hall to a New World if you want extra Silver Daggers, then defeat the Harpy in Place of Free Words for a guaranteed Grimoire Intensite (Herakles — your go-to STR buff).',
+      'Defeat the Lich in Bazaar of the Bizarre (keep Magic Ward up and rush its Arms) to automatically learn Teleportation (costs 15 + 4 × Circles MP) and earn the Eulelia Sigil and Agales’ Chain.',
+      'From Noble Gold and Silk, detour west to Weapons Not Allowed (use Magic Ward against the Lich) for the Iron Key and Grimoire Nuageux (Psychodrain), then unlock the east Iron Key door to A Knight Sells his Sword.',
+      'Head south to Gemsword Blackmarket to defeat Nightstalker — the only enchanted armor where the Abdomen is the one safe part to chain (0 Chain Evasion, while every other body part has 255 Chain Evasion and dodges follow-ups). You earn the Melissa Sigil and Grimoire Eclairer (Enlighten), then grab the Stock Sigil and Grimoire Tardif (Leadbones) in Sale of the Sword.',
+      'Iron Key Sweep: Exit north through City Walls North (beating the 30-second Dark Elemental room in Destruction and Rebirth, passing From Boy to Hero, and reaching Kesch Bridge). Teleport to Undercity West — The Sunless Way, go west to Remembering Days of Yore, and open the west Iron Key door to Larder for a Lean Winter for the Clematis Sigil.',
+      'Return to City Walls North — From Boy to Hero, use the Clematis Sigil on the north door, and descend through A Welcome Invasion into northern Undercity East. Farm the Harpy in Arms Against Invaders for Grimoire Banish at ~5.1% (13/255) — the only place it drops — step on the Clear Trap along the north wall of Catspaw Blackmarket for the Aster Sigil and Stun Cloud, and defeat Tieger & Neesa (focus Neesa!) on your way back through Where Black Waters Ran.',
+      'Hold onto the Stock Sigil for now — wait until you win the Chest Key from Wyvern Knight in Stop 8 before returning to The Gallows for the Damascus Circle Shield.',
     ],
     roomRoute: [
       'Undercity East (South Wing): Hall to a New World [2× Quicksilver] (S) → Place of Free Words [MINI-BOSS: Harpy → Herakles] (S) → Bazaar of the Bizarre [BOSS: Lich → Teleportation + Eulelia Sigil] (E) → Noble Gold and Silk [W detour: Weapons Not Allowed Chest #22 → Iron Key + Psychodrain; use Iron Key on E door] → A Knight Sells his Sword [S detour: Gemsword Blackmarket BOSS: Nightstalker → Melissa Sigil + Enlighten → The Pirate’s Son → W to Sale of the Sword Chest #23 → Stock Sigil + Leadbones] → back to A Knight Sells his Sword (N).',
-      'City Walls North (6 rooms): Traces of Invasion Past [Dark Elemental; Iron Key door] (N) → From Squire to Knight (N) → Be for Battle Prepared (N) → Destruction and Rebirth [30s timed Dark Elemental!] (N) → From Boy to Hero [farm Blood Lizards BEFORE entering Quarry; W → Kesch Bridge Save Circle; N door needs Clematis Sigil].',
+      'City Walls North (6 rooms): Traces of Invasion Past [Dark Elemental; Iron Key door] (N) → From Squire to Knight (N) → Be for Battle Prepared (N) → Destruction and Rebirth [30s timed Dark Elemental] (N) → From Boy to Hero [farm Blood Lizards before entering Quarry; W → Kesch Bridge Save Circle; N door needs Clematis Sigil].',
       'Clematis Detour: Teleport to Undercity West — The Sunless Way (W) → Remembering Days of Yore [W Iron Key door] → Larder for a Lean Winter [Lich + 2× Dark Skeleton; Chest #19 Clematis Sigil].',
-      'Undercity East (North Wing): Return to City Walls North — From Boy to Hero → use Clematis Sigil on N door → A Welcome Invasion (down) → The Greengrocer’s Stair (N) → Where Black Waters Ran (N) → Arms Against Invaders [farm Harpy for 13/255 Grimoire Banish!] (W) → Catspaw Blackmarket [N wall Clear Trap; Chest #24 Aster Sigil + Stun Cloud] → backtrack S through Where Black Waters Ran [BOSS: Tieger & Neesa] → exit S.',
+      'Undercity East (North Wing): Return to City Walls North — From Boy to Hero → use Clematis Sigil on N door → A Welcome Invasion (down) → The Greengrocer’s Stair (N) → Where Black Waters Ran (N) → Arms Against Invaders [farm Harpy for Grimoire Banish at ~5.1% (13/255)] (W) → Catspaw Blackmarket [N wall Clear Trap; Chest #24 Aster Sigil + Stun Cloud] → backtrack S through Where Black Waters Ran [BOSS: Tieger & Neesa] → exit S.',
     ],
     chests: [
       { room: 'Undercity East — Weapons Not Allowed', lock: 'Unlocked', contents: 'Mojito (Falchion [B] + Counter Guard [1]), Stone Bullet [1], Titan’s Ring, Grimoire Nuageux (Psychodrain), Iron Key.' },
@@ -410,35 +460,35 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'Undercity East — Catspaw Blackmarket', lock: 'Unlocked', contents: 'Round Shield [H|2], Dark Queen Gem, Grimoire Paralysie (Stun Cloud), Aster Sigil.' },
     ],
     pickups: [
-      { id: 'pk-06-teleport', name: 'Teleportation Spell (Auto — No Grimoire!) & Eulelia Sigil', location: 'Undercity East — Bazaar of the Bizarre (Lich)', category: 'grimoire' },
-      { id: 'pk-06-herakles-banish', name: 'Iron Key, Herakles, Enlighten, Leadbones, Banish (13/255) & Melissa/Stock/Aster Sigils', location: 'Undercity East (All Rooms)', category: 'grimoire' },
+      { id: 'pk-06-teleport', name: 'Teleportation Spell (Learned Automatically) & Eulelia Sigil', location: 'Undercity East — Bazaar of the Bizarre (Lich)', category: 'grimoire' },
+      { id: 'pk-06-herakles-banish', name: 'Iron Key, Herakles, Enlighten, Leadbones, Banish ~5.1% (13/255) & Melissa/Stock/Aster Sigils', location: 'Undercity East (All Rooms)', category: 'grimoire' },
     ],
     bosses: [
       {
         name: 'Harpy & Lich',
         zoneAndClass: 'Place of Free Words (Beast, 210 HP) & Bazaar of the Bizarre (Evil, 120 HP)',
-        threats: 'Harpy casts Banish (instant KO!) & Blasphemous Howl; Lich warps and casts Radial Surge Lv. 1.',
+        threats: 'Harpy casts Banish (instant KO!) and Blasphemous Howl; Lich teleports and casts Radial Surge Lv. 1.',
         strategy: [
-          'Cast Magic Ward before engaging Harpy; chain Legs with Light/Piercing (Soul Kiss) for a 1-chain kill → guaranteed Herakles.',
-          'Keep Magic Ward active into Bazaar of the Bizarre; rush Lich and chain Arms for instant kill → automatic Teleportation + Eulelia Sigil + Agales’ Chain.',
+          'Cast Magic Ward before fighting the Harpy, then chain its Legs with a Light/Piercing weapon (Soul Kiss) for a quick kill and a guaranteed Herakles Grimoire.',
+          'Keep Magic Ward active as you enter Bazaar of the Bizarre, rush the Lich, and chain its Arms for a fast win — automatically teaching Teleportation and dropping Eulelia Sigil and Agales’ Chain.',
         ],
       },
       {
         name: 'Nightstalker',
         zoneAndClass: 'Undercity East — Gemsword Blackmarket · Evil · 260 HP / 110 MP',
-        threats: 'Degenerate, Tarnish; Arms, Chest & Legs all have 255 Chain Evade!',
+        threats: 'Degenerate and Tarnish; its Arms, Chest, and Legs all have 255 Chain Evasion and dodge follow-up Chain hits.',
         strategy: [
-          'ONLY enchanted armor whose Abdomen is the right target (0 CEV, 50 EVA)! Equip Piercing Light/Physical (Soul Kiss + Braveheart + Demonia).',
-          'Cast Prostasia + Invigorate on Ashley, Degenerate + Tarnish on Nightstalker, and end chains with Dulling Impact to force wasted Magic Cancel turns. Drops Melissa Sigil + Enlighten!',
+          'This is the ONLY enchanted armor where the Abdomen is the right target (0 Chain Evasion and 50 Evasion). Equip a Piercing Light/Physical weapon (Soul Kiss with Braveheart and Demonia).',
+          'Cast Prostasia and Invigorate on Ashley, cast Degenerate and Tarnish on Nightstalker, and end your chains with Dulling Impact so it wastes turns casting Magic Cancel. Drops Melissa Sigil and Enlighten.',
         ],
       },
       {
         name: 'Tieger & Neesa',
         zoneAndClass: 'Undercity East — Where Black Waters Ran · Human · 540 HP & 450 HP',
-        threats: 'Tieger uses Great Axe Break Arts, Degenerate & Silence; Neesa uses Heavy Mace Break Arts (Quickshock Numbs!) & Heal.',
+        threats: 'Tieger uses Great Axe Break Arts, Degenerate, and Silence; Neesa uses Heavy Mace Break Arts (Quickshock causes Numbness) and Heal.',
         strategy: [
-          'Battle ends as soon as EITHER falls — focus Neesa (lower HP and lower CEV)!',
-          'Equip Physical Edged/Piercing (Titan Malachite + Braveheart + Haeralis), Haeralis + Powerfist on shield, Absorb Damage + Ward Defense; buff Prostasia + Herakles and chain Neesa’s Body.',
+          'The fight ends the moment EITHER enemy falls — focus on Neesa, who has lower HP and lower Chain Evasion.',
+          'Equip a Physical Edged or Piercing weapon (Titan Malachite, Braveheart, and Haeralis), put Haeralis and Powerfist on your shield, set Absorb Damage and Ward on Defense, buff with Prostasia and Herakles, and chain Neesa’s Body.',
         ],
       },
     ],
@@ -452,21 +502,21 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Mines B2 (29) · Limestone Quarry (31)',
     title: 'Abandoned Mines B2 & Limestone Quarry (All 9 Chests & Hidden Rooms)',
     summary:
-      'Navigate Abandoned Mines B2’s 3-minute chase (Earth Elemental & Sky Dragon → Tearose Sigil!) and sweep ALL 31 Limestone Quarry rooms — including BOTH East and West branches from The Ore Road, hidden Excavated Hollow, the 4-room Silver Key wing, and NG+ Companions in Arms.',
+      'Clear the 3-minute chase in Abandoned Mines B2 (Earth Elemental and Sky Dragon for the Tearose Sigil) and sweep all 31 rooms of Limestone Quarry — including both East and West paths from The Ore Road, hidden Excavated Hollow, the 4-room Silver Key wing, and the late-game Gold Key chest.',
     steps: [
-      'Chronology Note: You actually traverse Abandoned Mines B2 right after Town Center South (via Rue Morgue Bronze Key door) to reach Undercity West — The Crumbling Market → Town Center East; then return with Iron Key (Delusions of Happiness) & Chest Key (Hidden Resources), and enter Limestone Quarry from Undercity West — The Sunless Way (Iron Key)!',
-      'Mines B2 3-Minute Chase (from Treaty Room): Grab BOTH side-room chests during a loot pass (Acolyte’s Burial Vault → Surging Balm; Suicidal Desires → Clear Trap on N wall → Barbut [S] + Gnome Bracelet) — let the timer reset you to Treaty Room if needed, then run the fast route (Treaty → Way of Lost Children E → Desire’s Passage E → Senses Lost N → Crossing of Blood E → Fool’s Gold, Fool’s Loss N → Tomb of the Reborn [Earth Elemental] → The Lunatic Veins E → Bandits’ Hollow)!',
-      'From Bandits’ Hollow: defeat Sky Dragon in Dining in Darkness for Tearose Sigil (unlocks deeper Iron Maiden B1!) + Drain Mind, exit via Subtellurian Horrors (Fixate Cloudstone) to The Crumbling Market, and later return with Iron Key (Delusions of Happiness → Kris [D] + Spark Fusion) & Chest Key (Way of Lost Children W → Hidden Resources → Kudi [S] + Restoration).',
-      'Limestone Quarry (31 rooms): Enter from Undercity West — The Sunless Way (Iron Key) → defeat Water Elemental in Dream of the Holy Land (Avalanche!) → unlock Aster Sigil door to The Ore Road.',
-      '100% Map Trap — Sweep BOTH Forks from The Ore Road: Take the West loop (Atone for Eternity → Stair to Sanctuary → The Fallen Hall [timed 2× Ogre/Dullahan] → The Rotten Core) AND the East loop (The Air Stirs → Bonds of Friendship [Chest] → Bacchus is Cheap → Screams of the Wounded [timed 2× Dullahan] → The Ore-Bearers) to meet at The Dreamer’s Climb (Eulelia Sigil)!',
-      'Map Traps #2 & #3: Check Excavated Hollow (east off Way Down — physically tucked underneath another room on the 3D map! Drops Elephant [3] top Axe/Mace/Staff grip + Flame Sphere!), defeat Snow Dragon (Edged Fire to Head → Aqua Guard), solve Tunnel of the Heartless (or Faerie Wing + Invigorate skip!), and after getting Silver Key in Temple of Kiltia sweep the 4-room Auction Block Silver Key wing (Ascension → Where the Serpent Hunts → Drowned in Fleeting Joy → Ants Prepare for Winter)!',
+      'Route Order Reminder: You first walk through Abandoned Mines B2 right after Town Center South (via the Bronze Key door at Rue Morgue) to reach Undercity West — The Crumbling Market and Town Center East. Later, come back with the Iron Key (Delusions of Happiness) and Chest Key (Hidden Resources), and enter Limestone Quarry through the Iron Key door at Undercity West — The Sunless Way.',
+      'Mines B2 3-Minute Chase (from Treaty Room): Make a loot pass first to open both side chests — Acolyte’s Burial Vault (Surging Balm) and Suicidal Desires (hit the Clear Trap on the north wall, then grab Barbut [S] and Gnome Bracelet). Let the timer reset you to Treaty Room if needed, then run the fast path east through Way of Lost Children, Desire’s Passage, Senses Lost, Crossing of Blood, Fool’s Gold, Fool’s Loss, Tomb of the Reborn (Earth Elemental), and The Lunatic Veins to Bandits’ Hollow.',
+      'From Bandits’ Hollow, defeat Sky Dragon in Dining in Darkness for the Tearose Sigil (opens deeper Iron Maiden B1) and Drain Mind. Exit through Subtellurian Horrors (use Fixate on the Cloudstone) to The Crumbling Market, and later return with the Iron Key (Delusions of Happiness for Kris [D] and Spark Fusion) and Chest Key (Hidden Resources for Kudi [S] and Restoration).',
+      'Limestone Quarry (31 rooms): Enter from Undercity West — The Sunless Way with the Iron Key, defeat Water Elemental in Dream of the Holy Land for Avalanche, and open the Aster Sigil door to The Ore Road.',
+      'Easy-to-Miss Map Split — Walk BOTH Forks from The Ore Road: Take the West loop (Atone for Eternity, Stair to Sanctuary, the timed fight in The Fallen Hall, and The Rotten Core) AND the East loop (The Air Stirs, Bonds of Friendship chest, Bacchus is Cheap, the timed fight in Screams of the Wounded, and The Ore-Bearers) so both sides meet at The Dreamer’s Climb (Eulelia Sigil).',
+      'More Hidden Rooms: Check Excavated Hollow east off Way Down — it sits tucked underneath another room on the 3D map and holds the Elephant [3] top grip plus Flame Sphere. Defeat Snow Dragon (Edged Fire to its Head for Aqua Guard), solve Tunnel of the Heartless (or skip it with a Faerie Wing and Invigorate), and after claiming the Silver Key in Temple of Kiltia sweep the 4-room Auction Block Silver Key wing (Ascension, Where the Serpent Hunts, Drowned in Fleeting Joy, and Ants Prepare for Winter).',
     ],
     roomRoute: [
       'Abandoned Mines B2 (Enter from Town South — Rue Morgue, Bronze Key): Corridor of Shade (E) → Revelation Shaft [Push/Carry Crate + Cloudstone] (S) → Gambler’s Passage (S) → The Miner’s End [BOSS: Air Elemental → Thunderburst] (S) → Treaty Room [Save].',
-      'Mines B2 Timed Loot Pass (3:00 timer): Way of Lost Children [W → Hidden Resources Chest #27 w/ Chest Key later; go E] → Desire’s Passage [Cure Trap near E exit] (E) → Senses Lost (N) → Crossing of Blood (N) → The Abandoned Catspaw (W) → Hall of Contemplation (N) → Hall of the Empty Sconce (E) → Acolyte’s Burial Vault [Chest #28] → back W → S ×2 → The Fallen Bricklayer (S) → Cry of the Beast (S) → The Ore of Legend [W → Suicidal Desires Clear Trap N wall, Chest #29] → E → Lambs to the Slaughter [Heal Trap S wall] (E) → A Wager of Noble Gold (N) → Kilroy Was Here (N) → Fool’s Gold, Fool’s Loss (N) → Tomb of the Reborn [BOSS: Earth Elemental] (N) → The Lunatic Veins (E) → Bandits’ Hollow [Save; E Iron Key → Delusions of Happiness Chest #26; NW → Dining in Darkness BOSS: Sky Dragon → Tearose Sigil → Subtellurian Horrors → Undercity West Crumbling Market]. (Note: Room #25 Work, Then Die is reached from Undercity West — Corner of Prayers → Hope Obstructed!)',
+      'Mines B2 Timed Loot Pass (3:00 timer): Way of Lost Children [W → Hidden Resources Chest #26 w/ Chest Key later; go E] → Desire’s Passage [Cure Trap near E exit] (E) → Senses Lost (N) → Crossing of Blood (N) → The Abandoned Catspaw (W) → Hall of Contemplation (N) → Hall of the Empty Sconce (E) → Acolyte’s Burial Vault [Chest #27] → back W → S ×2 → The Fallen Bricklayer (S) → Cry of the Beast (S) → The Ore of Legend [W → Suicidal Desires Clear Trap N wall, Chest #28] → E → Lambs to the Slaughter [Heal Trap S wall] (E) → A Wager of Noble Gold (N) → Kilroy Was Here (N) → Fool’s Gold, Fool’s Loss (N) → Tomb of the Reborn [BOSS: Earth Elemental] (N) → The Lunatic Veins (E) → Bandits’ Hollow [Save; E Iron Key → Delusions of Happiness Chest #25; NW → Dining in Darkness BOSS: Sky Dragon → Tearose Sigil → Subtellurian Horrors → Undercity West Crumbling Market]. (Note: Mines B2 room Work, Then Die is reached from Undercity West — Corner of Prayers → Hope Obstructed.)',
       'Limestone Quarry (Enter from Undercity West — The Sunless Way, Iron Key): Dark Abhors Light [Save] (S) → Dream of the Holy Land [BOSS: Water Elemental → Avalanche; use Aster Sigil S] → The Ore Road [Save].',
-      'Quarry West + East Loops (for 100% Map): Sweep W loop (Atone for Eternity → Stair to Sanctuary → The Fallen Hall → The Rotten Core → The Dreamer’s Climb) AND E loop (The Air Stirs [E → Bonds of Friendship Chest #30] → N Bacchus is Cheap → Screams of the Wounded → The Ore-Bearers → W The Dreamer’s Climb [Blue Magnetic stack; use Eulelia Sigil N]).',
-      'Quarry Deep Wing: Sinner’s Sustenance (N) → The Timely Dew of Sleep [E Gold Key NG+ → Companions in Arms Chest #34 Curse!] (W) → The Auction Block [Save; N Silver Key wing: Ascension → Where the Serpent Hunts → Drowned in Fleeting Joy Chest #33 & Ants Prepare for Winter ↔ Temple of Kiltia] (W) → The Laborer’s Bonfire [W → Stone and Sulfurous Fire Chest #31 Drain Heart; reset blocks, use Melissa Sigil S] → Torture Without End [BOSS: Ogre Lord] → Way Down [Save; E → Excavated Hollow Chest #32 Elephant [3]!] (S).',
+      'Quarry West + East Loops (for 100% Map): Sweep W loop (Atone for Eternity → Stair to Sanctuary → The Fallen Hall → The Rotten Core → The Dreamer’s Climb) AND E loop (The Air Stirs [E → Bonds of Friendship Chest #29] → N Bacchus is Cheap → Screams of the Wounded → The Ore-Bearers → W The Dreamer’s Climb [Blue Magnetic stack; use Eulelia Sigil N]).',
+      'Quarry Deep Wing: Sinner’s Sustenance (N) → The Timely Dew of Sleep [E Gold Key door after clearing the game → Companions in Arms Chest #33 Curse] (W) → The Auction Block [Save; N Silver Key wing: Ascension → Where the Serpent Hunts → Drowned in Fleeting Joy Chest #32 & Ants Prepare for Winter ↔ Temple of Kiltia] (W) → The Laborer’s Bonfire [W → Stone and Sulfurous Fire Chest #30 Drain Heart; reset blocks, use Melissa Sigil S] → Torture Without End [BOSS: Ogre Lord] → Way Down [Save; E → Excavated Hollow Chest #31 Elephant [3]] (S).',
       'Quarry Exit: Parting Regrets (S) → Corridor of Tales (W) → Dust Shall Eat the Days [Cloudstone momentum jump] (N) → Hall of the Wage-Paying [BOSS: Snow Dragon → Aqua Guard] (N) → Tunnel of the Heartless [7-step puzzle or Faerie Wing skip] (N to Temple of Kiltia).',
     ],
     puzzles: [
@@ -480,7 +530,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       },
       {
         room: 'Quarry — Tunnel of the Heartless (7 Steps or Faerie Wing Skip)',
-        solution: 'Faerie Wing Skip: pop Faerie Wing + cast Invigorate and jump straight across! Manual Solution: 1) Push lower Frictionless N. 2) Push upper Frictionless S onto it. 3) Push W Numbered Roll Stone E ×1. 4) Push other Numbered Roll Stone S ×2 past it. 5) Push Push Crate E ×1, N ×1, E ×5. 6) Stand on Frictionless stack; push Push Crate N ×3, W ×1 into gap. 7) Cast Invigorate and leap from just south of the Push Crate.',
+        solution: 'Faerie Wing Skip: use a Faerie Wing, cast Invigorate, and jump straight across! Manual Solution: 1) Push lower Frictionless N. 2) Push upper Frictionless S onto it. 3) Push W Numbered Roll Stone E ×1. 4) Push other Numbered Roll Stone S ×2 past it. 5) Push Push Crate E ×1, N ×1, E ×5. 6) Stand on Frictionless stack; push Push Crate N ×3, W ×1 into gap. 7) Cast Invigorate and leap from just south of the Push Crate.',
       },
     ],
     chests: [
@@ -492,37 +542,37 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       { room: 'Limestone Quarry — Stone and Sulfurous Fire', lock: 'Unlocked', contents: 'White Lady (Morning Star [H] + Runkasyle [2]), Balbriggan [B], Power Palm [3], Kite Shield [H|2], Silent Queen & Talos Feldspar Gems, Acolyte’s Nostrum ×3, Grimoire Egout (Drain Heart).' },
       { room: 'Limestone Quarry — Excavated Hollow', lock: 'Unlocked', contents: 'Angel Face (Balbriggan [H] + Heavy Grip [1]), Elephant [3] (best 3-slot Axe/Mace/Staff grip!), Casserole Shield [H|2], Missaglia [I], Beaded Anklet, Elixir of Queens, Grimoire Flamme (Flame Sphere).' },
       { room: 'Limestone Quarry — Drowned in Fleeting Joy (Silver Key Wing)', lock: 'Unlocked', contents: 'Falarica Bolt [1], Plate Glove [H], Elixir of Mages, Mana Potion ×5.' },
-      { room: 'Limestone Quarry — Companions in Arms (NG+ Gold Key)', lock: 'Unlock Spell', contents: 'Death Sentence (Executioner [D] + Side Ring [2] + Balvus & Beowulf Gems), Spiral Pole [3], Casserole Shield [D|2] + Orlandu & Ogmius Gems, Close Helm [D], Plate Mail [D], Edgar’s Earrings, Grimoire Fleau (Curse).' },
+      { room: 'Limestone Quarry — Companions in Arms (Gold Key Return)', lock: 'Unlock Spell', contents: 'Death Sentence (Executioner [D] + Side Ring [2] + Balvus & Beowulf Gems), Spiral Pole [3], Casserole Shield [D|2] + Orlandu & Ogmius Gems, Close Helm [D], Plate Mail [D], Edgar’s Earrings, Grimoire Fleau (Curse).' },
     ],
     pickups: [
-      { id: 'pk-07-quarry-rooms', name: 'Tearose Sigil, Spark Fusion, Surging Balm, Drain Heart, Elephant [3] & Curse (NG+)', location: 'Abandoned Mines B2 & Limestone Quarry', category: 'key' },
+      { id: 'pk-07-quarry-rooms', name: 'Tearose Sigil, Spark Fusion, Surging Balm, Drain Heart, Elephant [3] & Curse (Gold Key)', location: 'Abandoned Mines B2 & Limestone Quarry', category: 'key' },
     ],
     bosses: [
       {
         name: 'Air Elemental & Earth Elemental',
         zoneAndClass: 'Mines B2 — The Miner’s End & Tomb of the Reborn · Phantom · 380 HP / 160 MP each',
-        threats: 'Thunderburst Lv. 1 / Gaea Strike Lv. 1; Earth Elemental flees while the 3-minute clock ticks!',
+        threats: 'Thunderburst Lv. 1 and Gaea Strike Lv. 1; Earth Elemental keeps running away while the 3-minute clock ticks!',
         strategy: [
-          'Air Elemental: Shield w/ Djinn Amber + Sylphid Topaz + Sylphid Ring + Windbreak; Soil Fusion on Blunt weapon → chain Body. Drops Thunderburst.',
-          'Earth Elemental (fast timer kill!): Equip Staff + Djinn Amber + Gnome Bracelet + Terra Ward and cast Thunderburst Lv. 1 aiming high on chest to hit all 5 limbs simultaneously! Drops Gaea Strike.',
+          'Air Elemental: Put Djinn Amber and Sylphid Topaz in your shield, wear Sylphid Ring with Windbreak, cast Soil Fusion on a Blunt weapon, and chain its Body. Drops Thunderburst.',
+          'Earth Elemental (fast timer win): Equip a Staff with Djinn Amber, wear Gnome Bracelet and Terra Ward, and cast Thunderburst Lv. 1 aimed high on its chest to hit all 5 limbs at once! Drops Gaea Strike.',
         ],
       },
       {
         name: 'Sky Dragon & Water Elemental',
         zoneAndClass: 'Mines B2 Dining in Darkness (Dragon, 670 HP) & Quarry Dream of the Holy Land (Phantom, 400 HP)',
-        threats: 'Thunder Breath (Sky Dragon); Avalanche Lv. 1 (Water Elemental).',
+        threats: 'Thunder Breath (Sky Dragon) and Avalanche Lv. 1 (Water Elemental).',
         strategy: [
-          'Sky Dragon: Piercing + Dragonite + Soil Fusion + Invigorate; Sylphid Ring + Windbreak; hug under Head and chain! Drops Tearose Sigil + Drain Mind.',
-          'Water Elemental: Equip Staff + Ifrit Carnelian/Salamander Rubies, cast Enlighten + Spark Fusion, and aim Flame Sphere at armpits to hit all 5 limbs for a 1-cast kill! Drops Avalanche.',
+          'Sky Dragon: Equip a Piercing weapon with Dragonite, wear Sylphid Ring and Windbreak, cast Soil Fusion and Invigorate, stand right under its Head, and chain! Drops Tearose Sigil and Drain Mind.',
+          'Water Elemental: Equip a Staff with Ifrit Carnelian or Salamander Rubies, cast Enlighten and Spark Fusion, and aim Flame Sphere at its armpits to hit all 5 limbs for a 1-cast win! Drops Avalanche.',
         ],
       },
       {
         name: 'Ogre Lord & Snow Dragon',
         zoneAndClass: 'Quarry Torture Without End (Beast, 565 HP) & Hall of the Wage-Paying (Dragon, 720 HP)',
-        threats: 'Tornado, Clearance, Surging Balm (Ogre Lord); Frost Breath (Snow Dragon — Head is weak to EDGED, not Piercing!).',
+        threats: 'Tornado, Clearance, and Surging Balm (Ogre Lord); Frost Breath (Snow Dragon — its Head is weak to Edged, not Piercing).',
         strategy: [
-          'Ogre Lord: Piercing Fire (Ifrit Carnelian + Salamander Rubies), Spark Fusion + Herakles + Degenerate → chain Body. Drops Agales’ Chain.',
-          'Snow Dragon: EDGED Fire weapon + Spark Fusion + Herakles + Leadbones (Marid Aquamarine on shield); hug under Head and chain! Drops Aqua Guard.',
+          'Ogre Lord: Equip a Piercing Fire weapon (Ifrit Carnelian and Salamander Rubies), cast Spark Fusion, Herakles, and Degenerate, and chain its Body. Drops Agales’ Chain.',
+          'Snow Dragon: Use an Edged Fire weapon with Spark Fusion, Herakles, and Leadbones (put Marid Aquamarine in your shield), stand right under its Head, and chain! Drops Aqua Guard.',
         ],
       },
     ],
@@ -536,22 +586,22 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Iron Maiden B1 (23) · Temple of Kiltia (8)',
     title: 'Iron Maiden B1 (Chest Key, 2 Sigils) & Temple of Kiltia (Silver Key & Kali)',
     summary:
-      'Use the Tearose Sigil (from Mines B2 Sky Dragon — NOT the Iron Key!) in Iron Maiden B1 — The Cauldron to reach Spanish Tickler (Wyvern Knight → Chest Key #14!), Kalmia/Columbine Sigils, and all 4 B1 stat-wine chests; then clear Temple of Kiltia for the Silver Key and Kali.',
+      'Use the Tearose Sigil (from the Mines B2 Sky Dragon — not the Iron Key) in Iron Maiden B1 — The Cauldron to reach Spanish Tickler (Wyvern Knight for the Chest Key!), claim the Kalmia and Columbine Sigils plus all four B1 stat-wine chests, return to The Gallows for its second chest, and clear Temple of Kiltia for the Silver Key and Kali.',
     steps: [
-      'Iron Maiden B1 Entry Clarification: Reaching The Cauldron from The Keep — The Soldier’s Bedding requires NO key (1st visit Wraith drops Mandrake Sigil + guaranteed Exorcism). Unlock the south door in The Cauldron with the Tearose Sigil (from Mines B2 Sky Dragon) to enter deeper B1!',
-      'In Iron Maiden B1: defeat Wraith + 2× Mummies in Starvation (Kalmia Sigil + Poison Mist), loot The Wheel (Unlock → Djinn Amber + Valens) & The Judas Cradle (Unlock → Ifrit Carnelian + Prudens), and defeat Wyvern Knight in Spanish Tickler (525 HP / 150 INT — immune to magic cheese; disc-verified Tail weak to Piercing `-25`, CEV 16!) for the Chest Key (Title #14 Hoard-Finder!).',
-      'Continue down Bootikens to Burial (Iron Golem → Columbine Sigil) and The Ducking Stool (Marid Aquamarine + Virtus), then climb back out via Bootikens (7-step Magnetic puzzle), The Pear, The Branks (Chest Key → Dao Moonstone + Volare!), and Wooden Horse.',
-      'Before Temple of Kiltia, use the new Chest Key in The Warrior’s Rest (The Keep), Hidden Resources (Mines B2), and on the locked Circle Shield chest in The Gallows. The earlier Pelta Shield chest is separate.',
-      'Temple of Kiltia (8 rooms): Cross The Dark Coast (angled jump west, or warp across from Quarry — Way Down!), defeat Last Crusader in Hall of Prayer (Dulling Impact stops self-buffs → Clearance!), solve Those who Drink the Dark (14-step crate puzzle), and defeat Minotaur Lord in The Chapel of Meschaunce (Edged Light/Silver to Chest; repeat kills drop Hagane Hand of Light at 8/255!) for the Silver Key chest.',
-      'Immediately use Silver Key on the east door of Those who Drink the Dark to sweep the 4-room Quarry Silver Key wing (Drowned in Fleeting Joy chest), then solve The Resentful Ones (2 puzzles; Faerie Wing skips Puzzle 1!), unlock the Silver Key door, defeat Kali (6-limb weakness table!), and emerge at Plateia Lumitar.',
+      'Iron Maiden B1 Entry Tip: Entering The Cauldron from The Keep — The Soldier’s Bedding takes no key at all (the first-visit Wraith drops Mandrake Sigil and Exorcism). Unlock the south door inside The Cauldron with the Tearose Sigil (from Sky Dragon in Mines B2) to reach deeper B1.',
+      'In Iron Maiden B1, defeat the Wraith and two Mummies in Starvation (Kalmia Sigil and Poison Mist), unlock the chests in The Wheel (Djinn Amber and Valens) and The Judas Cradle (Ifrit Carnelian and Prudens), and defeat Wyvern Knight in Spanish Tickler (525 HP, 150 INT, and a Piercing-weak Tail with only 16 Chain Evasion) to earn the Chest Key (Title #14 Hoard-Finder).',
+      'Drop down Bootikens to Burial (defeat Iron Golem for the Columbine Sigil) and loot The Ducking Stool (Marid Aquamarine and Virtus). Then climb back out through Bootikens (7-step Magnetic puzzle), The Pear, The Branks (use the Chest Key for Dao Moonstone and Volare), and Wooden Horse.',
+      'Before heading into Temple of Kiltia, spend a minute using your new Chest Key on The Warrior’s Rest (The Keep), Hidden Resources (Mines B2), and the Stock Sigil return to Wine Cellar — The Gallows (defeat Minotaur Zombie and open the locked Damascus Circle Shield chest — separate from your first-visit Pelta Shield chest!).',
+      'Temple of Kiltia (8 rooms): Cross The Dark Coast (angled jump west, or warp from Quarry — Way Down), defeat Last Crusader in Hall of Prayer (end a chain with Dulling Impact to stop its buffs and earn Clearance), solve the 14-step crate puzzle in Those who Drink the Dark, and defeat Minotaur Lord in The Chapel of Meschaunce (use Silver Edged Light on its Chest; repeat kills drop Hagane Hand of Light at ~3.1% (8/255)!) to loot the Silver Key.',
+      'Right after getting the Silver Key, open the east door in Those who Drink the Dark to clear the 4-room Quarry Silver Key wing (Drowned in Fleeting Joy chest). Then solve the two puzzles in The Resentful Ones (a Faerie Wing skips Puzzle 1), unlock the Silver Key door, defeat Kali (check her 6-limb weakness chart below), and emerge at Plateia Lumitar.',
     ],
     roomRoute: [
-      'Iron Maiden B1 (Enter from The Keep — The Soldier’s Bedding): The Cage (down) → The Cauldron [use Tearose Sigil on S door!] → Wooden Horse [drop S] → Starvation [MINI-BOSS: Wraith + 2× Mummy → Kalmia Sigil + Poison Mist] → The Breast Ripper [E → The Wheel Chest #36 Unlock; W → The Branks Chest #39 once you have Chest Key] (S) → The Pear [drop E → The Judas Cradle Chest #37 Unlock; Cloudstone momentum jump W].',
-      'Iron Maiden B1 Lower Loop: The Whirlygig (N) → Spanish Tickler [BOSS: Wyvern Knight → Chest Key!] (E) → Heretic’s Fork (E) → The Chair of Spikes (E) → Blooding (S) → Bootikens [drop S] → Burial [BOSS: Iron Golem → Columbine Sigil] → Burning [Cloudstone; dodge Terra Thrust trap on landing!] → Cleansing the Soul [N → The Garotte → Hanging Steel Key door for NG+!] (W) → The Ducking Stool [Chest #38].',
-      'Iron Maiden B1 Exit Climb: Backtrack to Bootikens [7-step Blue Magnetic climb] → The Pear [stack 2 crates at NE corner -1 tile S, leap to Cloudstone, climb Roll Stone to pier] → The Breast Ripper [W → The Branks Chest #39 w/ Chest Key!] (N) → Starvation (N) → Wooden Horse [Roll Stone + Crate climb] (N) → The Cauldron → The Cage → The Keep.',
-      'Wine Cellar return: Teleport to Blackmarket of Wines, use the Stock Sigil on the north door, then defeat Minotaur Zombie in The Gallows. Use the Chest Key on the locked Damascus Circle Shield chest.',
-      'Temple of Kiltia (Enter from Limestone Quarry — Tunnel of the Heartless): The Dark Coast [Save & Container; angled W jump] (N) → Hall of Prayer [MINI-BOSS: Last Crusader → Clearance] (E) → Those who Drink the Dark [14-step crate puzzle; E Silver Key door ↔ Quarry 4-room wing] (N) → The Chapel of Meschaunce [MINI-BOSS: Minotaur Lord; Chest #35 Silver Key!].',
-      'Temple of Kiltia Exit: Back to Hall of Prayer [now Water Elemental + Nightstalker] (W) → The Resentful Ones [2 puzzles; use Silver Key] → Those who Fear the Light [Air Elemental + 2× Gremlin; low-HP spawns Gremlins w/ Tabar [D]] (N) → Chamber of Reason [BOSS: Kali] (N) → Exit to City Center [Cloudstone to Town Center East — Plateia Lumitar!].',
+      'Iron Maiden B1 (Enter from The Keep — The Soldier’s Bedding): The Cage (down) → The Cauldron [use Tearose Sigil on S door] → Wooden Horse [drop S] → Starvation [MINI-BOSS: Wraith + 2× Mummy → Kalmia Sigil + Poison Mist] → The Breast Ripper [E → The Wheel Chest #35 Unlock; W → The Branks Chest #38 once you have Chest Key] (S) → The Pear [drop E → The Judas Cradle Chest #36 Unlock; Cloudstone momentum jump W].',
+      'Iron Maiden B1 Lower Loop: The Whirlygig (N) → Spanish Tickler [BOSS: Wyvern Knight → Chest Key] (E) → Heretic’s Fork (E) → The Chair of Spikes (E) → Blooding (S) → Bootikens [drop S] → Burial [BOSS: Iron Golem → Columbine Sigil] → Burning [Cloudstone; dodge Terra Thrust trap on landing] → Cleansing the Soul [N → The Garotte → Hanging Steel Key door for New Game+] (W) → The Ducking Stool [Chest #37].',
+      'Iron Maiden B1 Exit Climb: Backtrack to Bootikens [7-step Blue Magnetic climb] → The Pear [stack 2 crates at NE corner -1 tile S, leap to Cloudstone, climb Roll Stone to pier] → The Breast Ripper [W → The Branks Chest #38 w/ Chest Key] (N) → Starvation (N) → Wooden Horse [Roll Stone + Crate climb] (N) → The Cauldron → The Cage → The Keep.',
+      'Wine Cellar Return: Teleport to Blackmarket of Wines, use the Stock Sigil on the north door, defeat Minotaur Zombie in The Gallows, and use the Chest Key on the locked Damascus Circle Shield chest [Chest #39].',
+      'Temple of Kiltia (Enter from Limestone Quarry — Tunnel of the Heartless): The Dark Coast [Save & Container; angled W jump] (N) → Hall of Prayer [MINI-BOSS: Last Crusader → Clearance] (E) → Those who Drink the Dark [14-step crate puzzle; E Silver Key door ↔ Quarry 4-room wing] (N) → The Chapel of Meschaunce [MINI-BOSS: Minotaur Lord; Chest #34 Silver Key].',
+      'Temple of Kiltia Exit: Back to Hall of Prayer [now Water Elemental + Nightstalker] (W) → The Resentful Ones [2 puzzles; use Silver Key] → Those who Fear the Light [Air Elemental + 2× Gremlin; low-HP spawns Gremlins with Tabar [D]] (N) → Chamber of Reason [BOSS: Kali] (N) → Exit to City Center [Cloudstone to Town Center East — Plateia Lumitar].',
     ],
     puzzles: [
       {
@@ -564,7 +614,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       },
       {
         room: 'Temple of Kiltia — The Resentful Ones (2 Puzzles + Skips)',
-        solution: 'Puzzle 1 (or Faerie Wing straight off Push Crate stack!): Push E Numbered Stone N ×2, W ×1; push other Stone N ×1, E ×1, S ×1; push Frictionless E, N, E (just N of Push Crates); shove top Push Crate onto Frictionless and jump. Puzzle 2 (Quick Skip: roll Numbered Stone N or E of Push Crates, push a Push Crate onto it, and jump to exit ledge; Full Solution: Stone N ×1, W ×3 → S Frictionless W → top Push Crate N ×1 → Stone N ×2 → N Frictionless W → lower Push Crate E ×1, N ×2, W ×1 → upper Push Crate N ×2 onto N Frictionless).',
+        solution: 'Puzzle 1 (or use a Faerie Wing straight off the Push Crate stack!): Push E Numbered Stone N ×2, W ×1; push other Stone N ×1, E ×1, S ×1; push Frictionless E, N, E (just N of Push Crates); shove top Push Crate onto Frictionless and jump. Puzzle 2 (Quick Skip: roll Numbered Stone N or E of Push Crates, push a Push Crate onto it, and jump to exit ledge; Full Solution: Stone N ×1, W ×3 → S Frictionless W → top Push Crate N ×1 → Stone N ×2 → N Frictionless W → lower Push Crate E ×1, N ×2, W ×1 → upper Push Crate N ×2 onto N Frictionless).',
       },
     ],
     chests: [
@@ -583,45 +633,45 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Minotaur Zombie (Stock Sigil Return)',
         zoneAndClass: 'Wine Cellar — The Gallows · Undead · 680 HP / 0 MP',
-        threats: 'Giga Rush; high CEV on limbs.',
+        threats: 'Giga Rush; high Chain Evasion on its limbs.',
         strategy: [
-          'Equip an Edged weapon with Ifrit Carnelian and Salamander Ruby. Cast Prostasia and Herakles, slow the boss with Leadbones, and chain attacks on the body.',
+          'Equip an Edged weapon with Ifrit Carnelian and Salamander Ruby. Cast Prostasia and Herakles, slow the boss with Leadbones, and chain attacks on its Body.',
           'After the fight, use the Chest Key to claim the Damascus Circle Shield.',
         ],
       },
       {
         name: 'Wyvern Knight',
         zoneAndClass: 'Iron Maiden B1 — Spanish Tickler · Dragon · 525 HP / 0 MP · 150 INT',
-        threats: 'Fire Breath; 150 INT blocks magic cheese; Body has 240 CEV.',
+        threats: 'Fire Breath; 150 INT resists magic bursts; Body has 240 Chain Evasion.',
         strategy: [
-          'Disc Type weaknesses: Tail is weakest to Piercing (-25, tiny 16 CEV!), Head is weak to Blunt (-5, 128 CEV), Neck/Body weak to Edged (-5/-10, high 192/240 CEV).',
-          'Best Physical/Fire affinities (40/41): equip Piercing weapon w/ Braveheart + Ifrit Carnelian (or Physical gems), Salamander Ring, cast Spark Fusion + Invigorate + Degenerate/Leadbones, and circle behind to shred the Tail! Drops Chest Key (#14 Hoard-Finder!).',
+          'Weapon-type weaknesses: the Tail is weakest to Piercing (-25 defense, tiny 16 Chain Evasion!), the Head is weak to Blunt (-5, 128 Chain Evasion), and the Neck/Body are weak to Edged (-5/-10, high 192–240 Chain Evasion).',
+          'Equip a Piercing weapon with Braveheart and Ifrit Carnelian (or Physical gems), wear the Salamander Ring, cast Spark Fusion, Invigorate, and Degenerate or Leadbones, and circle behind to shred the Tail. Drops Chest Key (Title #14 Hoard-Finder).',
         ],
       },
       {
         name: 'Iron Golem',
         zoneAndClass: 'Iron Maiden B1 — Burial · Evil · 420 HP / 0 MP',
-        threats: 'Granite Punch; extremely weak to Air (18) + Blunt (-20 on Chest!).',
+        threats: 'Granite Punch; very weak to Air (18) and Blunt (-20 on Chest).',
         strategy: [
-          'Slot both Djinn Ambers into your Blunt weapon, cast Prostasia + Herakles + Degenerate, and chain Chest for 100+ opening hits. Drops Columbine Sigil.',
+          'Slot both Djinn Ambers into your Blunt weapon, cast Prostasia, Herakles, and Degenerate, and chain its Chest for 100+ opening hits. Drops Columbine Sigil.',
         ],
       },
       {
         name: 'Last Crusader & Minotaur Lord',
         zoneAndClass: 'Kiltia Hall of Prayer (Evil, 480 HP) & Chapel of Meschaunce (Beast, 540 HP)',
-        threats: 'Last Crusader chains Herakles/Prostasia/Stun Cloud; Minotaur Lord hits hard with Giga Rush.',
+        threats: 'Last Crusader stacks Herakles, Prostasia, and Stun Cloud; Minotaur Lord hits hard with Giga Rush.',
         strategy: [
-          'Last Crusader: Physical Edged (Titan Malachite + Talos Feldspar + Braveheart), Degenerate, and end an early Arm chain with Dulling Impact to silence buffs. Drops Grimoire Purifier (Clearance).',
-          'Minotaur Lord: Weak to LIGHT (15)! Equip Silver Edged (Sweet Death) + Braveheart, Herakles + Prostasia + Leadbones → chain Chest. Repeat visits farm Hagane Hand of Light (8/255)!',
+          'Last Crusader: Use a Physical Edged weapon (Titan Malachite, Talos Feldspar, and Braveheart), cast Degenerate, and end an early Arm chain with Dulling Impact to shut down its buffs. Drops Grimoire Purifier (Clearance).',
+          'Minotaur Lord: Weak to Light (15)! Equip Silver Edged (Sweet Death) with Braveheart, cast Herakles, Prostasia, and Leadbones, and chain its Chest. Repeat visits drop Hagane Hand of Light at ~3.1% (8/255).',
         ],
       },
       {
         name: 'Kali',
         zoneAndClass: 'Temple of Kiltia — Chamber of Reason · Human · 500 HP / 500 MP',
-        threats: 'Caesar’s Thrust, Heaven’s Tear, Raven Eye, Tyrant’s Mace, Degenerate, Tarnish.',
+        threats: 'Caesar’s Thrust, Heaven’s Tear, Raven Eye, Tyrant’s Mace, Degenerate, and Tarnish.',
         strategy: [
           '6-Limb Weaknesses: R.Arm [Axe] Earth (Edged/Piercing) · R.Arm [Sword] Water (Blunt/Piercing) · L.Arm [Mace] Air (Blunt/Edged) · L.Arm [Spear] Fire (Edged/Piercing) · Head Light · Legs Water/Dark.',
-          'Fastest Cycle 1 kill: slot both Djinn Ambers + Braveheart on your Edged weapon, buff Prostasia + Herakles + Leadbones, and chain her L.Arm [Mace]!',
+          'Fastest first-playthrough win: slot both Djinn Ambers and Braveheart into your Edged weapon, buff with Prostasia, Herakles, and Leadbones, and chain her L.Arm [Mace]!',
         ],
       },
     ],
@@ -635,16 +685,16 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Cathedral B1 (6) · L1 (9) · L2 (11) · L3 (5) · L4 (1)',
     title: 'Great Cathedral B1–L4 — All 9 Bosses, 4 Sigils, Cloudstone Puzzles & Atrium Prep',
     warningNote:
-      'CRITICAL END-OF-RUN WIPE: ALL Misc. Items (Elixirs, Wines, Grimoires) in BOTH Inventory AND Container are DELETED when starting NG+! Consume every single Elixir, Stat Wine (Valens/Prudens/Virtus/Volare/Audentia), and unread Grimoire at L4 The Atrium BEFORE entering the Roof!',
+      'CRITICAL END-OF-RUN WIPE: ALL Misc. Items (Elixirs, Wines, Grimoires) in BOTH Inventory AND Container are DELETED when starting NG+! Consume every single Elixir, Stat Wine (Valens, Prudens, Virtus, Volare, Audentia), and unread Grimoire at L4 The Atrium before stepping onto the Roof!',
     summary:
-      'Before entering: sweep Gharmes Walk, The House Gilgitte, Mines B1 Mining Regrets (White Cargo Voulge [D]), and forge a high-INT Staff (e.g. Sage’s Cane [H]) with max PP! Then clear all 32 Cathedral rooms, 9 bosses, 4 Sigils (Calla, Laurel, Acacia, Palm), 3 chests, and 4 Cloudstone/block puzzles.',
+      'Before entering the Cathedral, loot Gharmes Walk, The House Gilgitte, and Mines B1 Mining Regrets (White Cargo Damascus Voulge), and forge a high-INT Staff (like Sage’s Cane [H]) with full PP. Then clear all 32 Cathedral rooms, 9 bosses, 4 Sigils (Calla, Laurel, Acacia, Palm), 3 chests, and 4 puzzles.',
     steps: [
-      'Pre-Cathedral Prep: Open Gharmes Walk [Chest Key] & The House Gilgitte (north of Plateia Lumitar), warp to Mines B1 Everwant Passage (Silver Key → Mining Regrets for White Cargo Voulge [D]!), and forge your highest-INT Staff at Junction Point/Metal Works with full PP + Lv. 1–2 AoE Warlock spells for the 4 Elemental Daevas.',
-      'B1 Boss Trio & Lifts: Descend from Into Holy Battle → Struggle for the Soul [Heal Trap!] → defeat Marid in Order and Chaos (activates The Victor’s Laurels lift!) → defeat Ifrit in Truth and Lies → defeat Iron Crab in Sanity and Madness (activates Into Holy Battle lift → L2 The Convent Room!).',
-      'L1 Flayed Confessional & L2 Broken Vows: Ride Victor’s Laurels lift → Cracked Pleasures → W via Hieratic Recollections → defeat Djinn in The Flayed Confessional (activates Poisoned Chapel Cloudstone; smash corner crate & push other E ×2 for Fluted Armor/Glove chest!). Ride Cracked Pleasures NW lift → Free from Base Desires → Abasement from Above (W ledge) → defeat Flame Dragon in The Hall of Broken Vows (Blunt Water to Head → Calla Sigil!).',
-      'L2 Lever + Hidden L1 Cloudstone Chest: Go N to Light and Dark Wage War (follow perimeter ledges around to pull NW lever — unlocks upper Heretics’ Story door!) → N to An Arrow into Darkness (Frictionless puzzle → Fluted Leggings/Glove chest) → ride Cloudstone DOWN to L1 Where Darkness Spreads (13-step bridge puzzle → Oval Shield [H|2] + Morlock Jet; leave E-wall Frictionless cube untouched to jump back onto Cloudstone!).',
-      'Monk’s Leap, Maelstrom & Arch Dragon: From Hall of Broken Vows go W → He Screams for Mercy (colonade jump S → The Acolyte’s Weakness → L1 Monk’s Leap: kill Lich for Laurel Sigil + Explosion!; return & loop counter-clockwise N → Maelstrom of Malice: Magic Ward vs Lich Lord → activates upper Heretics’ Story Cloudstone!). Return via Order and Chaos → An Offering of Souls → Sin and Punishment [Save; watch Curse & Eruption traps!] → The Poisoned Chapel [Laurel Sigil] → defeat Arch Dragon in A Light in the Dark (Light affinity! Morlock Jets + Shadow Guard → Acacia Sigil!).',
-      'Convent Room, Dao, Nightmare & L4 Atrium: Ride Into Holy Battle lift to L2 The Convent Room (100% Map room!) → Abasement from Above (Faerie Wing W around pillars) → Free from Base Desires lift → L3 The Wine-Lecher’s Fall → lower The Heretics’ Story (Fixate Cloudstones + ride 3rd Cloudstone fling, use Calla Sigil) → defeat Dao in Hopes of the Idealist (Palm Sigil!). Return to Hall of Broken Vows S (Acacia Sigil) → The Melodics of Madness (4-step puzzle, Palm Sigil) → defeat Nightmare in What Ails You, Kills You → ride lift → L3 Despair of the Fallen → upper The Heretics’ Story → Where the Soul Rots → L4 The Atrium (verify 99% = 359/361 Map in NG+ and drink EVERY Misc. item before the Roof!).',
+      'Pre-Cathedral Prep: Open Gharmes Walk (Chest Key) and The House Gilgitte north of Plateia Lumitar, then Teleport back to Mines B1 — The Dark Tunnel and open the Silver Key door at Everwant Passage to reach Mining Regrets for White Cargo (Damascus Voulge [D] — keep it for forging later!). Forge your highest-INT Staff at Junction Point or Metal Works and fill its PP for the four Elemental Daevas.',
+      'B1 Boss Trio and Lifts: Head down from Into Holy Battle to Struggle for the Soul (watch for the Heal Trap). Defeat Marid in Order and Chaos (turns on The Victor’s Laurels lift), defeat Ifrit in Truth and Lies, and defeat Iron Crab in Sanity and Madness (turns on the Into Holy Battle lift up to L2 The Convent Room).',
+      'L1 Flayed Confessional and L2 Broken Vows: Ride The Victor’s Laurels lift up to Cracked Pleasures, go west through Hieratic Recollections, and defeat Djinn in The Flayed Confessional (turns on the Poisoned Chapel Cloudstone; smash the corner crate and push the other east twice for the Fluted Armor/Glove chest). Take the northwest lift in Cracked Pleasures through Free from Base Desires and Abasement from Above (west ledge) to defeat Flame Dragon in The Hall of Broken Vows (Blunt Water to its Head for the Calla Sigil).',
+      'L2 Lever and Hidden L1 Cloudstone Chest: Go north to Light and Dark Wage War and follow the outer ledges around to pull the northwest lever (unlocks the upper Heretics’ Story door). Continue north to An Arrow into Darkness (solve the Frictionless block puzzle for Fluted Leggings/Glove), then ride the Cloudstone DOWN to L1 Where Darkness Spreads (13-step bridge puzzle for Oval Shield [H|2] and Morlock Jet — leave the east-wall Frictionless cube untouched so you can jump back onto the Cloudstone!).',
+      'Monk’s Leap, Maelstrom, and Arch Dragon: From Hall of Broken Vows go west to He Screams for Mercy. Jump south along the colonnade through The Acolyte’s Weakness down to L1 Monk’s Leap and defeat the Lich for the Laurel Sigil and Explosion. Climb back up, loop counter-clockwise north to Maelstrom of Malice (keep Magic Ward up against Lich Lord to turn on the upper Heretics’ Story Cloudstone), then return via Order and Chaos, An Offering of Souls, and Sin and Punishment (Save Circle; beware Curse and Eruption traps) to The Poisoned Chapel (Laurel Sigil) and defeat Arch Dragon in A Light in the Dark (Light affinity — bring Morlock Jets and Shadow Guard for the Acacia Sigil!).',
+      'Convent Room, Dao, Nightmare, and L4 Atrium: Ride the Into Holy Battle lift to L2 The Convent Room (easy-to-miss 100% Map room!), cross Abasement from Above (use a Faerie Wing to jump west around the pillars), and take the Free from Base Desires lift up to L3 The Wine-Lecher’s Fall and lower The Heretics’ Story (use Fixate on the Cloudstones, ride the third Cloudstone’s momentum across, and use the Calla Sigil) to defeat Dao in Hopes of the Idealist for the Palm Sigil. Return to Hall of Broken Vows south (Acacia Sigil), solve The Melodics of Madness (Palm Sigil), defeat Nightmare in What Ails You, Kills You, and ride up through Despair of the Fallen, upper The Heretics’ Story, and Where the Soul Rots to L4 The Atrium (check for 99% = 359/361 Map on a 100% run, and use every Elixir and Stat Wine plus read every unread Grimoire before going up to the Roof!).',
     ],
     roomRoute: [
       'B1 Loop: L1 Into Holy Battle (stairs down W) → B1 Struggle for the Soul [Heal Panel Trap] → SW: Order and Chaos [BOSS: Marid → activates Victor’s Laurels lift] → back to Struggle → SE: Truth and Lies [BOSS: Ifrit] → NW: Sanity and Madness [BOSS: Iron Crab → activates Into Holy Battle lift] → S → S: The Victor’s Laurels [ride lift up to L1].',
@@ -704,9 +754,9 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Lich Lord',
         zoneAndClass: 'L2 Maelstrom of Malice · Evil · 285 HP / 320 MP',
-        threats: 'Radial Surge Lv. 3, Curse, Drain Mind; teleports frequently.',
+        threats: 'Radial Surge Lv. 3, Curse, and Drain Mind; teleports frequently.',
         strategy: [
-          'Keep Magic Ward active at ALL times (slot Gain Magic if low on MP); chain Arms (low 32 CEV) with Light/Physical weapon. Activates upper Heretics’ Story Cloudstone!',
+          'Keep Magic Ward active at all times (set Gain Magic if you run low on MP) and chain hits on its Arms (low 32 Chain Evasion) with a Light or Physical weapon. Turns on the upper Heretics’ Story Cloudstone!',
         ],
       },
       {
@@ -739,14 +789,14 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     summary:
       'Defeat both forms on Dome & Paling to earn Title #01 (Seeker of Truth), unlock Clear Game Data (New Game+), and automatically activate the Rood Inverse (Blood-Sin) to open all NG+ endgame areas!',
     steps: [
-      'Pre-Roof Loadout (L4 The Atrium): Slot 2× Djinn Amber + Braveheart on your highest-STR Edged/Evil weapon (Form 1 & Form 2 strongly resist Light [80–90] & Dark [80–90]!), slot Nightkiller + Demonia (or 2× Demonia + Dark Queen) on a 1H Shield, equip Agales’ Chain, and set Ward + Shadow Guard + Demonscale on Defense.',
-      'Form 1 (Dome — Evil, 540 HP / 90 MP): Cast Luft Fusion + Herakles + Magic Ward (prevents Dispel & Stun Cloud; use Gain Magic if MP runs dry) and chain Body (lowest CEV 96). Watch for Last Ascension at low HP.',
-      'Form 2 (Paling — Evil, 666 HP / 666 MP): Stand centered and rotate camera until he flashes red (slows to attack); keep Magic Ward up against Apocalypse/Judgment/Curse and execute long chains on Body/Chest (low 32 CEV — avoid Arms, 128 CEV!), then Vera down afterward.',
-      'Bloody Sin Counter (Combo LIGHT + DARK!): Guard with Shadow Guard or Demonscale as the camera zooms in close on Ashley’s face — OR frame-step with L2 while the camera looks down overhead and fire a 1H long-range (L1) Break Art as he passes directly over Ashley to CANCEL Bloody Sin completely! NEVER try this with a Crossbow (2H removes your shield!).',
-      'Save Clear Game Data after the credits to start New Game+: Stats, Equipment, Container Gear/Gems, Learned Magic, Break Arts, Battle Abilities, Titles & Score carry over; Keys, Sigils, Map/Chests & ALL Misc. Items reset!',
+      'Pre-Roof Setup (L4 The Atrium): Slot two Djinn Ambers and Braveheart into your strongest Edged/Evil weapon — both forms strongly resist Light (80–90) and Dark (80–90). Put Nightkiller and Demonia (or two Demonias and Dark Queen) into a one-handed shield, equip Agales’ Chain, and set Ward, Shadow Guard, and Demonscale on Defense.',
+      'Form 1 (Dome — Evil, 540 HP / 90 MP): Cast Luft Fusion, Herakles, and Magic Ward (blocks Dispel and Stun Cloud; use Gain Magic if your MP runs dry) and chain hits on the Body (lowest Chain Evasion at 96). Watch out for Last Ascension when his HP gets low.',
+      'Form 2 (Paling — Evil, 666 HP / 666 MP): Stand near the center and rotate the camera until he flashes red (he slows down right before attacking). Keep Magic Ward active against Apocalypse, Judgment, and Curse, land long chains on his Body or Chest (low 32 Chain Evasion — avoid the Arms at 128 Chain Evasion), and use a Vera item to drop your RISK afterward.',
+      'How to Beat Bloody Sin (Combo Light + Dark): Either block it with Shadow Guard or Demonscale right as the camera zooms in close on Ashley’s face, OR tap L2 to step forward frame by frame while the camera looks straight down and fire a one-handed long-range Break Art right as he flies over Ashley to cancel Bloody Sin completely. Never try this with a Crossbow — two-handed weapons remove your shield!',
+      'Save your Clear Game Data after the credits to start New Game+: your Stats, Equipment, Container gear and gems, learned Magic, Break Arts, Battle Abilities, Titles, and Score all carry over, while Keys, Sigils, Map/Chest progress, and ALL Misc. Items reset.',
     ],
     roomRoute: [
-      'Great Cathedral L4 — The Atrium (ascend stairs) → Dome [Room #360 · Final Boss Form 1] → Paling [Room #361 · Final Boss Form 2 → Save Clear Game Data!].',
+      'Great Cathedral L4 — The Atrium (ascend stairs) → Dome [Room #360 · Final Boss Form 1] → Paling [Room #361 · Final Boss Form 2 → Save Clear Game Data].',
     ],
     pickups: [
       { id: 'pk-10-rood-inverse', name: 'Clear Game Data → Automatic Rood Inverse (Blood-Sin) Active!', location: 'Great Cathedral Roof Clear', category: 'key' },
@@ -754,11 +804,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: '[[SPOILER:Final Boss|Romeo Guildenstern → Dark Angel]]',
       zoneAndClass: 'Dome (540 HP / 90 MP) & Paling (666 HP / 666 MP) · Class: Evil',
-      threats: 'Form 1: Dispel, Stun Cloud, Tarnish, Last Ascension. Form 2: Apocalypse, Judgment, Curse, Fire Storm, Acid Flow, Thunderbolt, and Bloody Sin (combo Light + Dark AoE!).',
+      threats: 'Form 1: Dispel, Stun Cloud, Tarnish, and Last Ascension. Form 2: Apocalypse, Judgment, Curse, Fire Storm, Acid Flow, Thunderbolt, and Bloody Sin (a combo Light + Dark AoE).',
       strategy: [
-        'Form 1: Cast Luft Fusion + Herakles + Magic Ward (never use Light/Dark weapons — 80–90 resistance!); chain Body.',
-        'Form 2: Keep Magic Ward active; chain Chest/Body (32 CEV, avoid 128-CEV Arms) with Heavy Shot/Temper/Raging Ache when he flashes red.',
-        'Bloody Sin is a combo Light + Dark attack: guard with Shadow Guard/Demonscale + Nightkiller & Demonia shield gems (press when camera zooms on Ashley’s face), OR use L2 frame-advance + a 1H long-range Break Art as he passes overhead to cancel it (NEVER use a Crossbow — you need your shield if it lands!).',
+        'Form 1: Cast Luft Fusion, Herakles, and Magic Ward (do not use Light or Dark weapons — he has 80–90 resistance), and chain hits on his Body.',
+        'Form 2: Keep Magic Ward active and chain his Chest or Body (32 Chain Evasion; avoid the Arms at 128 Chain Evasion) with Heavy Shot, Temper, or Raging Ache whenever he flashes red.',
+        'Bloody Sin hits with both Light and Dark: guard with Shadow Guard or Demonscale plus Nightkiller and Demonia shield gems (press right as the camera zooms on Ashley’s face), OR use L2 frame-advance and a one-handed long-range Break Art as he passes overhead to cancel it (never use a Crossbow — you need your shield if it lands!).',
       ],
     },
     storyModeEssential: true,
@@ -770,15 +820,22 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     phaseLabel: 'NG+ Rood Inverse · Doors #1, #2 & Godhands',
     zoneBadge: 'Town West → Undercity West → Escapeway (8) → Godhands',
     title: 'NG+ Rood Inverse — Escapeway, Gold Key & Godhands Workshop',
+    newMechanics: [
+      {
+        name: 'New Game+, Rood Inverse & Godhands',
+        explanation:
+          'Loading your Clear Game save starts New Game+ with your stats, gear, spells, Break Arts, and Battle Abilities intact and automatically activates the Rood Inverse seal to open four hidden doors across Leá Monde. One of those doors leads to Godhands — the only workshop that mixes all seven materials to forge Damascus blades and armor from lower metals.',
+      },
+    ],
     summary:
-      'In NG+ (once you re-earn Iron Key & Silver Key), use the automatic Rood Inverse on Glacialdra Kirk Ruins, Crossroads of Rest, and Bite the Master’s Wounds to clear Escapeway (8 rooms), grab the Gold Key (#13), and unlock Workshop #6: Godhands (ALL 7 materials!).',
+      'In New Game+ (once you reclaim the Iron Key and Silver Key), use the automatic Rood Inverse on Glacialdra Kirk Ruins, Crossroads of Rest, and Bite the Master’s Wounds to clear Escapeway (8 rooms), claim the Gold Key (Title #13), and unlock Workshop #6: Godhands (all 7 materials!).',
     steps: [
-      'Prerequisite in NG+: Keys & Sigils reset on NG+, so progress through Cycle 2 until you reclaim Iron Key (Undercity East) and Silver Key (Temple of Kiltia) — you can enter Glacialdra Kirk Ruins early, but Escapeway & Gold Key require both!',
-      'Rood Inverse Door #1 (Town Center West — Glacialdra Kirk Ruins W gate): Descend into Undercity West NW wing → Path to the Greengrocer (Lich) → Crossroads of Rest (Lich Lord; Gust Trap by lamppost!).',
-      'Rood Inverse Door #2 (Crossroads of Rest E door): Clear Corner of the Wretched (Lich + 2× Dark Skeleton) → Beggars of the Mouthharp (Dullahan) → unlock S Silver Key door to Sewer of Ravenous Rats (100% Map rooms!).',
-      'From Crossroads of Rest, take S Iron Key door → Path of the Children → Escapeway — Shelter from the Quake (8 rooms): clear Fear and Loathing (Ifrit + Marid simultaneously → Flame Sphere & Avalanche!) → Blood and the Beast (dodge Poison trap) → Where Body and Soul Part (Unlock → Bellini [S] Double Blade!).',
-      'Back at Shelter from the Quake, open E Silver Key door → Movement of Fear → Facing Your Illusions (Diablos trap) → The Darkness Drinks → Where Flood Waters Ran → far side of The Crumbling Market (chest ringed by traps — jump straight onto the Gust Trap in front of chest; traps cannot KO you!) → Gold Key (#13 Bearer of the New World!).',
-      'Immediate Gold Key Loot & Godhands: Return to Shelter from the Quake → W Gold Key door to Buried Alive (White Rose Damascus Bec de Corbin [D] + Radial Surge + Meteor!). Then warp to The Crumbling Market → E to Tears from Empty Sockets (S Gold Key door → The Body Fragile Yields) OR Sinner’s Corner → Corner of Prayers (E Gold Key door) → Salvation for the Mother (Poison trap by lamppost) → Bite the Master’s Wounds (2× Death — Magic Ward + Dark/Physical or sprint through!) → Rood Inverse Door #4 (north) → Workshop #6: Godhands!',
+      'New Game+ Prerequisite: Keys and Sigils reset at the start of New Game+, so play through Cycle 2 until you re-earn the Iron Key (Undercity East) and Silver Key (Temple of Kiltia). You can peek past Glacialdra Kirk Ruins early, but Escapeway and the Gold Key need both keys.',
+      'Rood Inverse Door #1 (Town Center West — Glacialdra Kirk Ruins west gate): Head down into northwest Undercity West through Path to the Greengrocer (Lich) to Crossroads of Rest (Lich Lord; watch for the Gust Trap by the lamppost).',
+      'Rood Inverse Door #2 (Crossroads of Rest east door): Clear Corner of the Wretched (Lich and two Dark Skeletons) and Beggars of the Mouthharp (Dullahan), then unlock the south Silver Key door into Sewer of Ravenous Rats so every room counts for 100% map.',
+      'From Crossroads of Rest, take the south Iron Key door through Path of the Children into Escapeway — Shelter from the Quake (8 rooms). Clear Fear and Loathing (Ifrit and Marid together — drops Flame Sphere and Avalanche), dodge the Poison trap in Blood and the Beast, and cast Unlock in Where Body and Soul Part for the Bellini [S] Double Blade.',
+      'Return to Shelter from the Quake and open the east Silver Key door through Movement of Fear, Facing Your Illusions (Diablos trap), The Darkness Drinks, and Where Flood Waters Ran to reach the far ledge of The Crumbling Market. The chest is surrounded by traps, so jump straight onto the Gust Trap in front of it (traps cannot KO you!) and grab the Gold Key (Title #13 Bearer of the New World).',
+      'Gold Key Loot & Godhands: Return to Shelter from the Quake and open the west Gold Key door to Buried Alive for White Rose (Damascus Bec de Corbin [D]), Radial Surge, and Meteor. Then either warp to The Crumbling Market and go east to Tears from Empty Sockets (south Gold Key door to The Body Fragile Yields) OR go from Sinner’s Corner through Corner of Prayers (east Gold Key door) to reach Salvation for the Mother (Poison trap by the lamppost). Push east through Bite the Master’s Wounds (two Deaths — keep Magic Ward up or sprint straight through) and open Rood Inverse Door #4 on the north side to unlock Workshop #6: Godhands!',
     ],
     roomRoute: [
       'Town West → Undercity West NW: Rue Bouquet [Save] (W) → Glacialdra Kirk Ruins [Rood Inverse W gate] → Path to the Greengrocer (S) → Crossroads of Rest [Gust Trap; E Rood Inverse → Corner of the Wretched (S) → Beggars of the Mouthharp (S Silver Key → Sewer of Ravenous Rats); return and go S Iron Key] → Path of the Children (S).',
@@ -822,7 +879,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       'Limestone Quarry Gold Key Chest: Teleport to The Auction Block → E to The Timely Dew of Sleep → E Gold Key door → Companions in Arms (Fire Elemental + Unlock chest → Death Sentence Damascus Executioner [D], Casserole Shield [D|2], Beowulf/Orlandu/Ogmius Gems & Grimoire Fleau / Curse!).',
       'Forgotten Pathway (5 rooms): Go to The Keep — The Soldier’s Bedding → N Gold Key door → Stair to the Sinners → Slaughter of the Innocent: defeat Damascus Golem (Evil, 560 HP — Blunt + Air + Curse!) for Title #05!',
       'Continue N to The Oracle Sins No More (Curse Panel trap at junction!) → W to The Fallen Knight (Kadesh Ring, Orlandu Gem & Steel Key!) → E to Awaiting Retribution (Diadra’s Earring & Ogmius Gem).',
-      '100% Map Treasureless Connectors Audit: Confirm you walked (a) Undercity West — Corner of Prayers (N stairs) → Hope Obstructed → Abandoned Mines B2 Work, Then Die → one-way into Bandits’ Hollow; (b) Undercity West — The Sunless Way (E) → Hall of Poverty → The Washing-Woman’s Way (Silver Key) → Nameless Dark Oblivion → Sinner’s Corner; and (c) Limestone Quarry West Loop (Atone for Eternity through The Rotten Core) + 4-room Auction Block Silver Key wing!',
+      '100% Map Treasureless Connectors Check: Confirm you walked (a) Undercity West — Corner of Prayers (north stairs) through Hope Obstructed and Abandoned Mines B2 Work, Then Die (one-way drop into Bandits’ Hollow); (b) Undercity West — The Sunless Way (east) through Hall of Poverty, The Washing-Woman’s Way (Silver Key), and Nameless Dark Oblivion to Sinner’s Corner; and (c) Limestone Quarry’s West Loop (Atone for Eternity through The Rotten Core) plus the 4-room Auction Block Silver Key wing!',
     ],
     roomRoute: [
       'Snowfly Forest East (3 rooms): City Walls East — Train and Grow Strong [S Rood Inverse door] → Steady the Boar-Spears (S) → The Boar’s Revenge (S) → Nature’s Womb [MINI-BOSS: Damascus Crab → Platinum Key; Chest #46; exit S warps to N end of Boar’s Revenge for quick exit].',
@@ -868,7 +925,7 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     zoneBadge: 'Iron Maiden B1 Deep → Iron Maiden B2 (22 Warping Rooms)',
     title: 'Iron Maiden B1 Deep (Wyvern Queen) & B2 Full 22-Room Map Route',
     warningNote:
-      '100% MAP TRAP IN IRON MAIDEN B2: A Paling disables the map until B3, and taking the "quick route" from The Strappado skips 7–9 rooms! Do NOT rotate the camera (keep South at top of screen) and follow the verified 100% loop from The Strappado: W → W → S → E → N → N → W → S → W!',
+      '100% MAP TRAP IN IRON MAIDEN B2: A Paling hides the map until B3, and taking the "quick route" from The Strappado skips 6 maze rooms (plus 2 side chest rooms off The Spider)! Do NOT rotate the camera (keep South at the top of the screen) and follow the full 100% loop from The Strappado: W → W → S → E → N → N → W → S → W!',
     summary:
       'Use Steel Key (Hanging) & Platinum Key (Impalement) in Iron Maiden B1 to one-shot Wyvern Queen (15 INT!), clear all 4 B2 bosses, loot BOTH B2 Hagane Hoplite chests off The Spider (Lead Sprinkler & Squassation), and walk the complete 22-room warping loop.',
     steps: [
@@ -893,12 +950,12 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     ],
     bosses: [
       {
-        name: 'Wyvern Queen (15 INT Quirk!)',
+        name: 'Wyvern Queen (15 INT Weakness!)',
         zoneAndClass: 'Iron Maiden B1 — Knotting · Dragon · 700 HP / 0 MP · 15 INT!',
-        threats: 'Fire Breath; strong Affinity defenses, high AGL — ruined by 15 INT (likely dev typo for 150)!',
+        threats: 'Fire Breath, strong Elemental defenses, and high AGL — completely undone by her tiny 15 INT stat!',
         strategy: [
-          'Equip Staff + Hellraiser + Polaris/Physical gems, cast Enlighten, and cast Explosion Lv. 4 (Physical AoE) for an effortless 1-shot kill!',
-          'Drops Anemone Sigil + Elixir of Sages.',
+          'Equip your Staff with Hellraiser and Polaris or Physical gems, cast Enlighten, and cast Explosion Lv. 4 (Physical AoE) for an easy one-shot win!',
+          'Drops Anemone Sigil and Elixir of Sages.',
         ],
       },
       {
@@ -921,11 +978,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
       {
         name: 'Death & Ogre Zombie',
         zoneAndClass: 'B2 The Shin-Vice · Evil (350 HP / 500 MP) & Undead (620 HP / 120 MP)',
-        threats: 'Death is IMMUNE to magic, teleports, and casts Acid Flow, Fire Storm, Gravity & Thunderbolt!',
+        threats: 'Death is immune to magic, teleports, and casts Acid Flow, Fire Storm, Gravity, and Thunderbolt.',
         strategy: [
-          'Keep Magic Ward active at ALL times (neutralizes Death completely!).',
-          'In B2, drop Ogre Zombie first: Piercing Fire (2× Ifrit Carnelian + Spark Fusion + Herakles) to Body (32 CEV — limbs have 192–255 CEV!).',
-          'Then switch to Dark/Physical (Morlock Jets — Death is weak to Dark [32], strong to Light [100]!) and chain Death’s Body (tiny 8 CEV!). Drops Azalea Sigil + Title #09.',
+          'Keep Magic Ward active at all times — it completely shuts down Death’s spells.',
+          'In B2, drop Ogre Zombie first with Piercing Fire (two Ifrit Carnelians, Spark Fusion, and Herakles) aimed at its Body (32 Chain Evasion, whereas its limbs have 192–255 Chain Evasion!).',
+          'Then switch to Dark/Physical (Morlock Jets — Death is weak to Dark [32] and resists Light [100]) and chain Death’s Body (only 8 Chain Evasion!). Drops Azalea Sigil and Title #09.',
         ],
       },
     ],
@@ -936,32 +993,32 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     order: 14,
     phaseId: 'iron-maiden',
     phaseLabel: 'NG+ Iron Maiden B2 · <=149 HP Spawns',
-    zoneBadge: 'All 9 Low-HP Iron Maiden B2 Crusader Rooms (<=149 HP)',
-    title: 'Low-HP Farming (<=149 HP) — Holy Win (3/255), Arturos Gem & All 8 Rhomphaia Rooms',
+    zoneBadge: 'All 9 Low-HP Iron Maiden B2 Crusader Rooms (149 HP or less)',
+    title: 'Low-HP Farming (<=149 HP) — Holy Win ~1.2% (3/255), Arturos Gem & All 8 Rhomphaia Rooms',
     summary:
-      'Enter ANY of the 9 specific Iron Maiden B2 rooms with 149 HP or less (<150 HP) to replace normal spawns with Dark Crusaders (8 rooms → Rhomphaias & Spiral Hilts) and the Last Crusader in Tormentum Insomniae (Excalibur = Damascus Holy Win + Arturos Gem at 3/255!).',
+      'Enter ANY of the 9 specific Iron Maiden B2 rooms with 149 HP or less to swap the usual enemies for Dark Crusaders (8 rooms dropping Rhomphaias and Spiral Hilts) and the Last Crusader in Tormentum Insomniae (dropping Excalibur — Damascus Holy Win + Arturos Gem — at ~1.2% (3/255)!).',
     steps: [
-      'Low-HP Setup (<=149 HP): Enter B2 from The Keep via Iron Maiden B3 (Judgement → The Iron Maiden → Tormentum Insomniae) once the B3 boss is cleared so you have a fast 1-door reset right next to Save Circle access! Drop HP to <=149 via Break Arts / Crimson Pain (keep weapon drawn in Battle Mode when walking so HP does not regenerate above 149!).',
-      'Excalibur — Damascus Holy Win + Arturos Gem (Tormentum Insomniae, 3/255 ~1.18%): Last Crusader (400 HP) carries Excalibur (Holy Win [D], 35 base STR + Spiral Hilt [3] + Arturos Gem [+8 STR/+15 INT/+8 AGI/+30 ALL 6 Classes & 7 Affinities] + Berial Blackpearl [Dark +30]). Cycle the N door to B3 The Iron Maiden for instant resets!',
-      'Damascus Rhomphaia Rooms (<=149 HP): Farm Dark Crusader (540 HP) in The Mind Burns ("Pinaka": Rhomphaia [D] + Power Palm [3] + Galerian + Titan Malachite, 10/255) or The Spider ("Ascalon": Rhomphaia [D] + Murderer’s Hilt [2] + Gervin + Dao Moonstone, 8/255).',
-      'Spiral Hilt [3] Rhomphaia Rooms (<=149 HP): Tablillas ("Isolde": Rhomphaia [H] + Spiral Hilt [3] + Tertia + Marid Aquamarine, 5/255) and Brank ("Dainslaif": Rhomphaia [S] + Spiral Hilt [3] + Lancer + Seraphim Diamond, 5/255) sit immediately west and east of Tormentum Insomniae!',
-      'Remaining 4 Low-HP B2 Dark Crusader Rooms (<=149 HP): The Eunics’ Lot ("Brionac" [H] + Power Palm, 13/255), The Oven at Neisse ("Mjolnir" [S] + Power Palm, 13/255), The Rack ("Sarnga" [H] + Murderer’s Hilt, 10/255), and The Cold’s Bridle ("Izanagi" [S] + Murderer’s Hilt, 8/255).',
-      'Fast Crusader Kill Setup: Keep HP <=149 only until you enter the room (heal inside if desired, or nuke fast with Prostasia + Herakles + Degenerate/Curse + Piercing/Physical weapon to Legs [32 CEV] on Dark Crusaders or Arms on Last Crusader; end early chains with Dulling Impact to silence Prostasia/Invigorate!).',
+      'Low-HP Setup (149 HP or less): Once you clear the B3 boss, enter B2 from The Keep via Iron Maiden B3 (Judgement → The Iron Maiden → Tormentum Insomniae) for a fast one-door reset right next to a Save Circle. Lower your HP to 149 or less with Break Arts or Crimson Pain, and keep your weapon drawn in Battle Mode while walking so your HP does not regenerate back above 149.',
+      'Excalibur — Damascus Holy Win + Arturos Gem in Tormentum Insomniae at ~1.2% (3/255): Last Crusader (400 HP) carries Excalibur (Damascus Holy Win with 35 base STR, Spiral Hilt [3], Arturos Gem [+8 STR, +15 INT, +8 AGI, +30 all 6 Classes and 7 Elements], and Berial Blackpearl [+30 Dark]). Step through the north door to B3 The Iron Maiden and back for quick resets.',
+      'Damascus Rhomphaia Rooms (149 HP or less): Farm Dark Crusader (540 HP) in The Mind Burns for "Pinaka" (Damascus Rhomphaia + Power Palm [3] + Galerian + Titan Malachite) at ~3.9% (10/255), or in The Spider for "Ascalon" (Damascus Rhomphaia + Murderer’s Hilt [2] + Gervin + Dao Moonstone) at ~3.1% (8/255).',
+      'Spiral Hilt [3] Rhomphaia Rooms (149 HP or less): Both Tablillas ("Isolde": Hagane Rhomphaia + Spiral Hilt [3] + Tertia + Marid Aquamarine at ~2.0% (5/255)) and Brank ("Dainslaif": Silver Rhomphaia + Spiral Hilt [3] + Lancer + Seraphim Diamond at ~2.0% (5/255)) sit right next to Tormentum Insomniae.',
+      'Remaining 4 Low-HP B2 Dark Crusader Rooms (149 HP or less): The Eunics’ Lot ("Brionac" [H] + Power Palm at ~5.1% (13/255)), The Oven at Neisse ("Mjolnir" [S] + Power Palm at ~5.1% (13/255)), The Rack ("Sarnga" [H] + Murderer’s Hilt at ~3.9% (10/255)), and The Cold’s Bridle ("Izanagi" [S] + Murderer’s Hilt at ~3.1% (8/255)).',
+      'Fast Crusader Win Setup: Your HP only needs to be 149 or less when crossing the doorway (you can heal inside if you want). Buff with Prostasia and Herakles, cast Degenerate or Curse, and chain a Piercing/Physical weapon onto Dark Crusaders’ Legs (32 Chain Evasion) or Last Crusader’s Arms — end an early chain with Dulling Impact to stop them from buffing.',
     ],
     roomRoute: [
-      '1. The Eunics’ Lot (<=149 HP): Dark Crusader → "Brionac" (Rhomphaia [H] + Power Palm [3] + Polaris + Sigguld, 13/255).',
-      '2. The Oven at Neisse (<=149 HP): Dark Crusader → "Mjolnir" (Rhomphaia [S] + Power Palm [3] + Basivalen + Altema, 13/255).',
-      '3. The Mind Burns (<=149 HP): Dark Crusader → "Pinaka" (Rhomphaia [D] + Power Palm [3] + Galerian + Titan Malachite, 10/255 — highest Damascus Rhomphaia odds!).',
-      '4. The Rack (<=149 HP): Dark Crusader → "Sarnga" (Rhomphaia [H] + Murderer’s Hilt [2] + Vedivier + Djinn Amber, 10/255).',
-      '5. The Cold’s Bridle (<=149 HP): Dark Crusader → "Izanagi" (Rhomphaia [S] + Murderer’s Hilt [2] + Berion + Ifrit Carnelian, 8/255).',
-      '6. The Spider (<=149 HP): Dark Crusader → "Ascalon" (Rhomphaia [D] + Murderer’s Hilt [2] + Gervin + Dao Moonstone, 8/255).',
-      '7. Tablillas (<=149 HP): Dark Crusader → "Isolde" (Rhomphaia [H] + Spiral Hilt [3] + Tertia + Marid Aquamarine, 5/255).',
-      '8. Brank (<=149 HP): Dark Crusader → "Dainslaif" (Rhomphaia [S] + Spiral Hilt [3] + Lancer + Seraphim Diamond, 5/255).',
-      '9. Tormentum Insomniae (<=149 HP): Last Crusader → "Excalibur" (Holy Win [D] + Spiral Hilt [3] + Arturos Gem + Berial Blackpearl, 3/255 — cycle N door to B3 The Iron Maiden!).',
+      '1. The Eunics’ Lot (149 HP or less): Dark Crusader → "Brionac" — Rhomphaia [H] + Power Palm [3] + Polaris + Sigguld at ~5.1% (13/255).',
+      '2. The Oven at Neisse (149 HP or less): Dark Crusader → "Mjolnir" — Rhomphaia [S] + Power Palm [3] + Basivalen + Altema at ~5.1% (13/255).',
+      '3. The Mind Burns (149 HP or less): Dark Crusader → "Pinaka" — Rhomphaia [D] + Power Palm [3] + Galerian + Titan Malachite at ~3.9% (10/255), best Damascus Rhomphaia odds!',
+      '4. The Rack (149 HP or less): Dark Crusader → "Sarnga" — Rhomphaia [H] + Murderer’s Hilt [2] + Vedivier + Djinn Amber at ~3.9% (10/255).',
+      '5. The Cold’s Bridle (149 HP or less): Dark Crusader → "Izanagi" — Rhomphaia [S] + Murderer’s Hilt [2] + Berion + Ifrit Carnelian at ~3.1% (8/255).',
+      '6. The Spider (149 HP or less): Dark Crusader → "Ascalon" — Rhomphaia [D] + Murderer’s Hilt [2] + Gervin + Dao Moonstone at ~3.1% (8/255).',
+      '7. Tablillas (149 HP or less): Dark Crusader → "Isolde" — Rhomphaia [H] + Spiral Hilt [3] + Tertia + Marid Aquamarine at ~2.0% (5/255).',
+      '8. Brank (149 HP or less): Dark Crusader → "Dainslaif" — Rhomphaia [S] + Spiral Hilt [3] + Lancer + Seraphim Diamond at ~2.0% (5/255).',
+      '9. Tormentum Insomniae (149 HP or less): Last Crusader → "Excalibur" — Holy Win [D] + Spiral Hilt [3] + Arturos Gem + Berial Blackpearl at ~1.2% (3/255); step through the north door to B3 The Iron Maiden to reset!',
     ],
     pickups: [
-      { id: 'pk-14-holy-win', name: 'Excalibur (Damascus Holy Win + Spiral Hilt [3] + Arturos Gem, 3/255)', location: 'Iron Maiden B2 — Tormentum Insomniae (<=149 HP)', category: 'gear' },
-      { id: 'pk-14-rhomphaia', name: 'All 8 Dark Crusader Rhomphaias (Pinaka 10/255 · Ascalon 8/255 · Isolde/Dainslaif Spiral Hilt 5/255)', location: 'Iron Maiden B2 (8 Rooms, <=149 HP)', category: 'gear' },
+      { id: 'pk-14-holy-win', name: 'Excalibur — Damascus Holy Win + Spiral Hilt [3] + Arturos Gem at ~1.2% (3/255)', location: 'Iron Maiden B2 — Tormentum Insomniae (149 HP or less)', category: 'gear' },
+      { id: 'pk-14-rhomphaia', name: 'All 8 Dark Crusader Rhomphaias — Pinaka ~3.9% (10/255) · Ascalon ~3.1% (8/255) · Spiral Hilt drops ~2.0% (5/255)', location: 'Iron Maiden B2 (8 Rooms, 149 HP or less)', category: 'gear' },
     ],
     storyModeEssential: false,
   },
@@ -974,15 +1031,15 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     title: 'Iron Maiden B3 (4 Rooms) & Ultimate Superboss',
     spoilerTitle: 'Iron Maiden B3 — [[SPOILER:Iron Maiden B3 Superboss|Asura]] (999 HP, Tigertail Sigil)',
     summary:
-      'Defeat the 999-HP B3 Superboss for the Tigertail Sigil and Title #10, then open the final 2 Hagane Hoplite chests in Saint Elmo’s Belt & Dunking the Witch (popping Title #03 Treasure Hunter if all 50 prior chests were opened!) before exiting directly back to The Keep.',
+      'Defeat the 999-HP B3 Superboss for the Tigertail Sigil and Title #10, then open the final two Hagane Hoplite chests in Saint Elmo’s Belt and Dunking the Witch (unlocking Title #03 Treasure Hunter if you opened all 50 earlier chests!) before exiting straight back to The Keep.',
     steps: [
-      'Defeat [[SPOILER:the B3 Superboss|Asura]] (Human, 999 HP / 999 MP) in The Iron Maiden: equip Staff + Hellraiser + 2× Marid Aquamarine, cast Enlighten + Frost Fusion + Leadbones, and blast Avalanche Lv. 2 or Lv. 4 (Water hits BOTH Sword Arm & Legs for weakness!), refilling MP with Mana items.',
-      'AI Loop Trick (Beamup & ZNicholson): [[SPOILER:The B3 Superboss|Asura]] prioritizes Surging Balm above offensive nukes — hitting her with Leadbones or attack spells cancels Surging Balm and traps her in a recast loop! Wounding her Legs also cuts her movement by 50%.',
-      'Claim Tigertail Sigil (unlocks the final 8th Keep Time Trial!) & Title #10, go N to Judgement, and sweep BOTH side rooms (each guarded by a Lich Lord — keep Magic Ward up!) BEFORE taking the N exit back to The Keep — The Soldier’s Bedding.',
-      'Hoplite Material Fact-Check: Iron Maiden B3 chests (Saint Elmo’s Belt & Dunking the Witch) hold HAGANE [H] Hoplite Leggings, Armor & Gloves — and Hoplite Helm [H] / Hoplite Shield [H] are back in B2 (Lead Sprinkler & Squassation), NOT B3! Full Leather Hoplite Armor + Wood Hoplite Shield beats Damascus Dread by +25 INT for Magic Defense, but remember: Leather Hoplite Armor must be forged via Leather slot rules, and Wood Hoplite Shield must be forged purely up from Wood + Wood shields (Wood + Hagane = Hagane!).',
+      'Defeat [[SPOILER:the B3 Superboss|Asura]] (Human, 999 HP / 999 MP) in The Iron Maiden: equip your Staff with Hellraiser and two Marid Aquamarines, cast Enlighten, Frost Fusion, and Leadbones, and cast Avalanche Lv. 2 or Lv. 4 (Water hits both her Sword Arm and Legs for weakness), refilling MP with Mana items.',
+      'Smart Boss Trick: [[SPOILER:The B3 Superboss|Asura]] prioritizes Surging Balm over attack spells — hitting her with Leadbones or attack spells cancels Surging Balm and traps her into trying to recast it! Wounding her Legs also cuts her movement speed in half.',
+      'Claim the Tigertail Sigil (unlocks the 8th and final Keep Time Trial) and Title #10. Walk north to Judgement and clear BOTH side rooms (each has a Lich Lord — keep Magic Ward up!) before taking the north exit back to The Keep — The Soldier’s Bedding.',
+      'Hoplite Armor Note: The two Iron Maiden B3 chests (Saint Elmo’s Belt and Dunking the Witch) contain HAGANE [H] Hoplite Leggings, Armor, and Gloves — while Hoplite Helm [H] and Hoplite Shield [H] are back in B2 (Lead Sprinkler and Squassation). Full Leather Hoplite Armor plus a Wood Hoplite Shield beats Damascus Dread by +25 INT for Magic Defense, but remember that Leather Hoplite Armor must be forged using Leather slot rules and Wood Hoplite Shield must be built purely from Wood + Wood shields (Wood + Hagane produces Hagane).',
     ],
     roomRoute: [
-      '1. The Iron Maiden [BOSS: [[SPOILER:B3 Superboss|Asura]] → Tigertail Sigil + Title #10] (N) → 2. Judgement → W: 3. Saint Elmo’s Belt [Lich Lord; Chest #51] → back E → E: 4. Dunking the Witch [Lich Lord; Chest #52 — Treasure Hunter Title #03!] → back W → Judgement (N exits directly to The Keep — The Soldier’s Bedding!).',
+      '1. The Iron Maiden [BOSS: [[SPOILER:B3 Superboss|Asura]] → Tigertail Sigil + Title #10] (N) → 2. Judgement → W: 3. Saint Elmo’s Belt [Lich Lord; Chest #51] → back E → E: 4. Dunking the Witch [Lich Lord; Chest #52 — Treasure Hunter Title #03] → back W → Judgement (N exits directly to The Keep — The Soldier’s Bedding).',
     ],
     chests: [
       { room: 'Iron Maiden B3 — Saint Elmo’s Belt', lock: 'Unlocked', contents: 'Hoplite Leggings [H], Hoplite Glove [H], Elixir of Kings, Elixir of Queens.' },
@@ -994,10 +1051,10 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     boss: {
       name: '[[SPOILER:Iron Maiden B3 Superboss|Asura]] (999 HP / 999 MP)',
       zoneAndClass: 'Iron Maiden B3 — The Iron Maiden · Class: Human · 220 STR / 200 INT',
-      threats: 'Apocalypse, Judgment (Light AoE — keep Magic Ward up!), Curse, Surging Balm; 50% Chain Evade (128) on EVERY limb.',
+      threats: 'Apocalypse, Judgment (Light AoE — keep Magic Ward up!), Curse, and Surging Balm; 50% Chain Evasion (128) on every limb.',
       strategy: [
         '6-Limb Weaknesses: R.Arm [Axe] Earth (Edged/Piercing) · R.Arm [Sword] Water (Blunt/Piercing) · L.Arm [Mace] Air (Blunt/Edged) · L.Arm [Spear] Fire (Edged/Piercing) · Head Light · Legs Water/Dark.',
-        'Cast Enlighten + Frost Fusion + Leadbones (Leadbones cancels Surging Balm and traps her AI into recasting it!) and spam Avalanche Lv. 2 (44 MP, high accuracy) or Lv. 4 (60 MP, higher damage) to hit both Water-weak Sword Arm & Legs.',
+        'Cast Enlighten, Frost Fusion, and Leadbones (Leadbones cancels Surging Balm and keeps her stuck trying to recast it), then cast Avalanche Lv. 2 (44 MP, high accuracy) or Lv. 4 (60 MP, higher damage) to hit both her Water-weak Sword Arm and Legs.',
       ],
     },
     storyModeEssential: false,
@@ -1006,45 +1063,45 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
     id: 'wt-16-time-trials-gmb',
     order: 16,
     phaseId: 'ngplus-rood',
-    phaseLabel: 'NG+ Summit · Keep Time Trials & GMB',
+    phaseLabel: 'NG+ Summit · Keep Time Trials & Grand Master Breaker',
     zoneBadge: 'The Keep (8 Time Attack Doors) → 361/361 & 52/52 Finale',
-    title: 'All 8 Keep Time Trials, Marlene’s Ring (8/255) & 100% Cycle Finish',
+    title: 'All 8 Keep Time Trials, Marlene’s Ring ~3.1% (8/255) & 100% Cycle Finish',
     warningNote:
-      'NA CODE QUIRK vs. RA #11275: In NA PS1 code, Title #11 (Conqueror of Time) pops on ANY clear of all 8 trials, whereas RetroAchievements #11275 enforces "Excellent!!" (< 30.00s) on all 8! Also remember: finish the final boss at 359/361 (99%) & 52/52 chests to pop Titles #03 & #04!',
+      'NORTH AMERICAN VERSION QUIRK vs. RETROACHIEVEMENTS: In the North American PS1 version, Title #11 (Conqueror of Time) unlocks on ANY clear of all 8 trials, whereas RetroAchievements requires "Excellent!!" (under 30.00 seconds) on all 8! Also remember: defeat the final boss at 359/361 (99%) and 52/52 chests to unlock Titles #03 and #04!',
     summary:
-      'Clear all 8 Keep Time Attack doors (<30.00s for Excellent!!), master the Azalea Death-bait & Tigertail MP-threshold Avalanche tactics to farm Marlene’s Ring (8/255), verify 359/361 rooms + 52/52 chests at L4 Atrium, and beat the Cathedral Roof for 100%!',
+      'Clear all 8 Keep Time Attack doors (under 30.00s for Excellent!!), use the Azalea Death-bait and Tigertail Avalanche tactics to farm Marlene’s Ring at ~3.1% (8/255), verify 359/361 rooms and 52/52 chests at L4 The Atrium, and beat the Cathedral Roof for 100%!',
     steps: [
-      'A Storm of Arrows (North / South): Kalmia → Minotaur (278 HP; Edged Fire to Head; drops Iron Hand of Light [I] at 13/255) · Columbine → Dragon (480 HP; Piercing elemental to Head).',
-      'Urge the Boy On (North / South): Anemone → Earth Dragon (510 HP; Piercing Air to Head) · Verbena → Snow Dragon (720 HP; Edged Fire to Head).',
-      'A Taste of the Spoils (North / South): Schirra → Damascus Golem (560 HP; Blunt Air to Body) · Marigold → Damascus Crab (500 HP; Blunt Fire to Body).',
-      'Wiping Blood from Blades — Azalea (Buffed Death & Ogre Zombie): Both carry accessories boosting stats! Reverse B2 order — slot Morlock Jets on your strongest weapon, cast Prostasia + Herakles + Magic Ward, feint briefly toward Ogre Zombie then retreat to spawn so Death warps right beside you, chain Death’s Body (CEV 8!) first, then drop Ogre Zombie! Drops: Morgan’s Nails (8/255), Bishop’s Crosier [D] (13/255), Nimje Coif (8/255), Bastard Sword [D] + Spiral Hilt [3] (13/255)!',
-      'Wiping Blood from Blades — Tigertail (Buffed [[SPOILER:B3 Superboss|Asura]], hardest fight in Vagrant Story — wears Marlene’s Ring [+20 STR, +25 all Classes/Affinities → 407 physical DEF!]): Equip Staff + Marid Aquamarines, cast Enlighten + Frost Fusion (22 MP) → pop a Mana Root to full MP → if Max MP >= 88, cast Avalanche Lv. 2 (44 MP) TWICE; if < 88 MP, cast Avalanche Lv. 4 (60 MP) + Mana Bulb/Tonic/Potion! Alternative if INT is low: Aqua Blast, Lightning Bolt, or Lv. 3 Double Fang (Dagger) / Swallow Slash (Great Sword) Break Arts. Drops Marlene’s Ring at 8/255!',
-      '100% Cycle & Grand Master Breaker Finale: Verify 52/52 chests & 99% Map (359/361) at Great Cathedral L4 The Atrium, consume EVERY Elixir/Wine/Grimoire, and clear Dome + Paling to hit 361/361 (100% Map → Title #04)! For Rank 16 GMB (100,000,000 Score + ALL 16 of Titles #01–#16), streak-kill the Dragon Dummy (The Boy’s Training Room) or Keep Time Trial Dragons with one Great Sword/Great Axe/Heavy Mace (no magic/items/swaps/hits!).',
+      'A Storm of Arrows (North / South): Kalmia opens Minotaur (278 HP; use Edged Fire on its Head; drops Iron Hand of Light [I] at ~5.1% (13/255)), and Columbine opens Dragon (480 HP; use Piercing elemental hits on its Head).',
+      'Urge the Boy On (North / South): Anemone opens Earth Dragon (510 HP; Piercing Air to Head), and Verbena opens Snow Dragon (720 HP; Edged Fire to Head).',
+      'A Taste of the Spoils (North / South): Schirra opens Damascus Golem (560 HP; Blunt Air to Body), and Marigold opens Damascus Crab (500 HP; Blunt Fire to Body).',
+      'Wiping Blood from Blades — Azalea (Buffed Death & Ogre Zombie): Both bosses wear accessories that boost their stats. Reverse your B2 order: slot Morlock Jets on your strongest weapon, cast Prostasia, Herakles, and Magic Ward, jog briefly toward Ogre Zombie then back to the start so Death warps beside you, chain Death’s Body (only 8 Chain Evasion!) first, and then finish Ogre Zombie. Rare drops: Morgan’s Nails at ~3.1% (8/255), Damascus Bishop’s Crosier at ~5.1% (13/255), Nimje Coif at ~3.1% (8/255), and Damascus Bastard Sword + Spiral Hilt [3] at ~5.1% (13/255).',
+      'Wiping Blood from Blades — Tigertail (Buffed [[SPOILER:B3 Superboss|Asura]], the toughest fight in Vagrant Story — wears Marlene’s Ring for +20 STR and +25 to all Classes and Elements, reaching 407 physical Defense): Equip your Staff with Marid Aquamarines, cast Enlighten and Frost Fusion (22 MP), then use a Mana Root to refill MP. If your Max MP is 88 or higher, cast Avalanche Lv. 2 (44 MP) twice; if below 88 MP, cast Avalanche Lv. 4 (60 MP) plus Mana items. Low-INT backup: Aqua Blast, Lightning Bolt, or Lv. 3 Double Fang (Dagger) / Swallow Slash (Great Sword) Break Arts. Drops Marlene’s Ring at ~3.1% (8/255)!',
+      '100% Run & Grand Master Breaker Finale: Check that you have 52/52 chests and 99% Map (359/361) at Great Cathedral L4 The Atrium, use every remaining Elixir and Stat Wine and read every unread Grimoire, and clear Dome and Paling to hit 361/361 (100% Map → Title #04)! For Rank 16 Grand Master Breaker (100,000,000 Score + ALL 16 of Titles #01–#16), build an unbroken streak on the Dragon Dummy (The Boy’s Training Room) or Keep Time Trial Dragons using one Great Sword, Great Axe, or Heavy Mace — no magic, items, weapon swaps, Break Arts, or enemy hits!',
     ],
     roomRoute: [
       'The Keep West → East: A Storm of Arrows [N Kalmia: Minotaur · S Columbine: Dragon] → Urge the Boy On [N Anemone: Earth Dragon · S Verbena: Snow Dragon] → A Taste of the Spoils [N Schirra: Damascus Golem · S Marigold: Damascus Crab] → Wiping Blood from Blades [N Azalea: Buffed Death & Ogre Zombie · S Tigertail: Buffed [[SPOILER:B3 Superboss|Asura]]] → Save at The Warrior’s Rest → Teleport to Great Cathedral L4 The Atrium → Dome & Paling!',
     ],
     pickups: [
-      { id: 'pk-16-marlene-ring', name: 'Marlene’s Ring (8/255), Morgan’s Nails, Nimje Coif & All 8 Keep Time Trials (<30.00s)', location: 'The Keep — Wiping Blood from Blades', category: 'boss' },
+      { id: 'pk-16-marlene-ring', name: 'Marlene’s Ring ~3.1% (8/255), Morgan’s Nails, Nimje Coif & All 8 Keep Time Trials (<30.00s)', location: 'The Keep — Wiping Blood from Blades', category: 'boss' },
     ],
     bosses: [
       {
         name: 'Time Trial: Buffed Death & Ogre Zombie (Azalea Sigil)',
         zoneAndClass: 'The Keep — Wiping Blood from Blades (N) · Evil (350 HP) & Undead (620 HP)',
-        threats: 'Equipped accessories raise DEF/Affinities; Death casts Acid Flow, Fire Storm, Gravity & Thunderbolt.',
+        threats: 'Equipped accessories raise Defense and Elemental resistance; Death casts Acid Flow, Fire Storm, Gravity, and Thunderbolt.',
         strategy: [
-          'Equip Morlock Jets on strongest weapon, cast Prostasia + Herakles + Magic Ward.',
-          'Bait Death First: jog briefly toward Ogre Zombie, then immediately reverse back to spawn — Death teleports into range right beside you! Chain Death’s Body (CEV 8), then finish Ogre Zombie’s Body (Piercing/Fire).',
+          'Slot Morlock Jets on your strongest weapon and cast Prostasia, Herakles, and Magic Ward.',
+          'Bait Death First: jog briefly toward Ogre Zombie, then immediately reverse back to the start so Death teleports right beside you. Chain Death’s Body (8 Chain Evasion), then finish Ogre Zombie’s Body with Piercing/Fire.',
         ],
       },
       {
         name: 'Time Trial: Buffed [[SPOILER:B3 Superboss|Asura]] (Tigertail Sigil)',
         zoneAndClass: 'The Keep — Wiping Blood from Blades (S) · Human · 999 HP / 999 MP · Wears Marlene’s Ring!',
-        threats: '407 physical DEF + 50% CEV everywhere; Avalanche/Judgment/Apocalypse nukes; hard 30s Excellent!! timer.',
+        threats: '407 physical Defense and 50% Chain Evasion on every limb, Avalanche/Judgment/Apocalypse spells, and a tight 30-second Excellent!! timer.',
         strategy: [
-          'Warlock Magic bypasses Marlene’s Ring’s +25 Class bonus and Type DEF! Slot Marid Aquamarines on Staff, cast Enlighten + Frost Fusion (22 MP), and use Mana Root to refill MP.',
-          'MP-Threshold Rule: if Max MP >= 88, fire Avalanche Lv. 2 (44 MP) TWICE; if < 88 MP, fire Avalanche Lv. 4 (60 MP) + Mana items. Keep Leadbones/spells canceling Surging Balm!',
-          'Low-INT Fallback: single-target Aqua Blast / Lightning Bolt (Fusion-boosted Blunt), or Lv. 3 Break Arts Double Fang (Dagger) / Swallow Slash (Great Sword) — avoid untargetable Lv. 2/4 Break Arts (forced onto Light-weak Head).',
+          'Warlock Magic bypasses Marlene’s Ring’s +25 Class bonus and physical Defense! Slot Marid Aquamarines on your Staff, cast Enlighten and Frost Fusion (22 MP), and use a Mana Root to refill MP.',
+          'MP Rule: if your Max MP is 88 or higher, cast Avalanche Lv. 2 (44 MP) twice; if below 88 MP, cast Avalanche Lv. 4 (60 MP) plus Mana items. Keep Leadbones or spells canceling Surging Balm!',
+          'Low-INT Backup: single-target Aqua Blast or Lightning Bolt (Fusion-boosted Blunt), or Lv. 3 Break Arts Double Fang (Dagger) or Swallow Slash (Great Sword) — skip untargetable Lv. 2 and Lv. 4 Break Arts because they hit her Light-weak Head.',
         ],
       },
     ],
@@ -1053,11 +1110,11 @@ export const WALKTHROUGH_STOPS: WalkthroughStop[] = [
 ];
 
 export const TRICKY_MAP_ROOMS: TrickyRoomEntry[] = [
-  { id: 'rm-01-maiden-b2', zone: 'Iron Maiden B2 (22 rooms)', roomOrCondition: 'Full Loop from The Strappado: W → W → S → E → N → N → W → S → W (plus Lead Sprinkler & Squassation off The Spider)', whyMissed: 'Map disabled until B3; quick route skips 6–9 warping rooms (Thumbscrews through Ordeal by Water) and side Hoplite chests!' },
+  { id: 'rm-01-maiden-b2', zone: 'Iron Maiden B2 (22 rooms)', roomOrCondition: 'Full Loop from The Strappado: W → W → S → E → N → N → W → S → W (plus Lead Sprinkler & Squassation off The Spider)', whyMissed: 'Map is disabled until B3; the quick route skips 6 warping rooms (Thumbscrews through Ordeal by Water) plus the 2 side Hoplite chests off The Spider!' },
   { id: 'rm-02-gallows', zone: 'Wine Cellar (18 rooms)', roomOrCondition: 'The Gallows — first visit and Stock Sigil return', whyMissed: 'Open the Pelta Shield chest on your first visit. Return after earning the Chest Key in Iron Maiden B1 for the locked Circle Shield chest. Both count toward the 52.' },
   { id: 'rm-03-quarry', zone: 'Limestone Quarry (31 rooms)', roomOrCondition: 'Excavated Hollow, West Loop (Atone for Eternity–Rotten Core) & Auction Block 4-room Silver Key wing', whyMissed: 'Excavated Hollow sits physically hidden underneath another room on the 3D map, and many players only take the East fork from The Ore Road.' },
   { id: 'rm-04-cathedral', zone: 'Great Cathedral (34 rooms)', roomOrCondition: 'Convent Room (L2), Where Darkness Spreads (L1 Cloudstone), Flayed Confessional, Monk’s Leap', whyMissed: 'Where Darkness Spreads is reachable ONLY by riding the Cloudstone down from L2 An Arrow into Darkness; Convent Room requires Iron Crab’s lift in Into Holy Battle.' },
   { id: 'rm-05-mines-b2', zone: 'Abandoned Mines B2 (29 rooms) & Undercity West (28)', roomOrCondition: 'Corner of Prayers → Hope Obstructed → Work, Then Die → Bandits’ Hollow (+ Washing-Woman’s Way Silver Key loop)', whyMissed: 'Contains zero treasure chests, making both connectors invisible to chest-only sweeps.' },
-  { id: 'rm-06-catacombs-snowfly', zone: 'Catacombs (18), Sanctum (13) & Snowfly (26)', roomOrCondition: 'Elevated crate door (Rodent-Ridden Chamber), Alchemists’ Lab, Snowfly dead-end clearings', whyMissed: 'Non-Euclidean forest exits (Traces of the Beast, Woodcutter’s Run, Hollow Hills, Silent Hedges) & elevated crate ledges hide several countable rooms.' },
+  { id: 'rm-06-catacombs-snowfly', zone: 'Catacombs (18), Sanctum (13) & Snowfly (26)', roomOrCondition: 'Elevated crate door (Rodent-Ridden Chamber), Alchemists’ Lab, Snowfly dead-end clearings', whyMissed: 'Twisting, looping forest exits (Traces of the Beast, Woodcutter’s Run, Hollow Hills, Silent Hedges) and elevated crate ledges hide several countable rooms.' },
   { id: 'rm-07-roof-99', zone: 'Great Cathedral Roof (2 rooms)', roomOrCondition: 'Dome & Paling (Rooms #360 & #361)', whyMissed: 'Max display at L4 The Atrium save point is 99% (359/361); 100% triggers only upon finishing the Roof!' },
 ];

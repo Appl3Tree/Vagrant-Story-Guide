@@ -52,7 +52,7 @@ export function WorkshopsGearView({ checked, spoilerSafe, onToggleItem }: Worksh
   if (loadErr) {
     return (
       <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
-        <p className="text-[var(--accent-crimson)] font-semibold">Failed to load Workshops & Damascus data chunk.</p>
+        <p className="text-[var(--accent-crimson)] font-semibold">Could not load the Workshops and crafting guide.</p>
         <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
           Retry Load
         </button>
@@ -122,7 +122,7 @@ export function WorkshopsGearView({ checked, spoilerSafe, onToggleItem }: Worksh
 
       <section className="rounded-2xl vs-card p-5 space-y-3">
         <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-          Disc-Extracted Damascus Formulas & Gems Fact-Check
+          Damascus Forging Recipes & Gem Facts
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
           {data.recipes.map((r) => (

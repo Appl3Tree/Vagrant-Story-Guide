@@ -72,6 +72,11 @@ export interface StopChestEntry {
   contents: string;
 }
 
+export interface NewMechanicNote {
+  name: string;
+  explanation: string;
+}
+
 export interface WalkthroughStop {
   id: string;
   order: number;
@@ -81,6 +86,7 @@ export interface WalkthroughStop {
   title: string;
   spoilerTitle?: string;
   warningNote?: string;
+  newMechanics?: NewMechanicNote[];
   summary: string;
   steps: string[];
   roomRoute?: string[];
@@ -142,7 +148,7 @@ export interface TitleEntry {
   id: string;
   number: number;
   name: string;
-  group: 'Core #01–#16 (GMB Required)' | 'Challenge #17–#20 (Single-Cycle)' | 'Mastery #21–#32 (Kills & Attacks)';
+  group: 'Core #01–#16 (Rank 16 Required)' | 'Challenge #17–#20 (Single-Cycle)' | 'Mastery #21–#32 (Kills & Attacks)';
   requirement: string;
   codeNote: string;
 }

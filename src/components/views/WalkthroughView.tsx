@@ -1,8 +1,28 @@
 import { useEffect, useState } from 'react';
-import type { GuideMode, PhaseId } from '../../types/guide';
+import type { GuideMode, PhaseId, StopPickup } from '../../types/guide';
 import { PHASE_META } from '../../data/guideMeta';
 import { TRICKY_MAP_ROOMS, WALKTHROUGH_STOPS } from '../../data/walkthroughData';
 import { SpoilerText } from '../ui/SpoilerText';
+
+const PICKUP_CATEGORY_LABELS: Record<StopPickup['category'], string> = {
+  workshop: 'Workshops',
+  key: 'Keys',
+  sigil: 'Sigils',
+  grimoire: 'Spells',
+  gear: 'Gear',
+  boss: 'Rewards',
+};
+
+function pickupsHeading(pickups: StopPickup[]): string {
+  const seen: string[] = [];
+  for (const pk of pickups) {
+    const label = PICKUP_CATEGORY_LABELS[pk.category];
+    if (!seen.includes(label)) seen.push(label);
+  }
+  if (seen.length === 0) return 'Important Pickups';
+  if (seen.length === 1) return `Important ${seen[0]}`;
+  return `Important ${seen.slice(0, -1).join(', ')} & ${seen[seen.length - 1]}`;
+}
 
 interface WalkthroughViewProps {
   checked: Record<string, boolean>;
@@ -71,10 +91,11 @@ export function WalkthroughView({
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-              Leá Monde Chronological Walkthrough (Cycle 1 & NG+ Rood Inverse)
+              Leá Monde Step-by-Step Walkthrough (First Playthrough & New Game+)
             </h2>
             <p className="text-xs text-[var(--ink-secondary)]">
-              100% Cycle Totals: 361 countable rooms (Atrium shows 99% = 359/361) & 52 chests in one NG+ cycle.
+              For 100% completion in a single New Game+ run, visit all 361 countable rooms (The Atrium shows 99% at
+              359/361 before the roof) and open all 52 chests.
             </p>
           </div>
           <label className="inline-flex items-center gap-2 min-h-8 py-1 px-2 rounded-lg text-xs font-medium text-[var(--ink-secondary)] cursor-pointer hover:bg-[var(--surface-elevated)]">
@@ -178,6 +199,22 @@ export function WalkthroughView({
                 </div>
               )}
 
+              {stop.newMechanics && stop.newMechanics.length > 0 && (
+                <div className="rounded-xl vs-callout-steel p-3.5 space-y-2 text-xs leading-relaxed">
+                  <p className="font-mono font-bold uppercase text-[var(--accent-steel)]">
+                    New Systems Explained Here
+                  </p>
+                  <ul className="space-y-1.5 text-[var(--ink-primary)]">
+                    {stop.newMechanics.map((mech) => (
+                      <li key={mech.name}>
+                        <strong>{mech.name}:</strong>{' '}
+                        <span className="text-[var(--ink-secondary)]">{mech.explanation}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               <p className="text-sm text-[var(--ink-secondary)] leading-relaxed">
                 <SpoilerText text={stop.summary} spoilerSafe={spoilerSafe} />
               </p>
@@ -193,7 +230,7 @@ export function WalkthroughView({
               {stop.roomRoute && stop.roomRoute.length > 0 && (
                 <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
                   <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-steel)]">
-                    Room-by-Room Navigation & Turn-Ins ({stop.roomRoute.length} segments)
+                    Room-by-Room Directions ({stop.roomRoute.length} parts)
                   </summary>
                   <ol className="mt-3 list-decimal list-inside space-y-1.5 text-[var(--ink-secondary)] leading-relaxed">
                     {stop.roomRoute.map((segment, idx) => (
@@ -208,7 +245,7 @@ export function WalkthroughView({
               {stop.puzzles && stop.puzzles.length > 0 && (
                 <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
                   <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-brass)]">
-                    Box, Magnetic & Cloudstone Puzzle Solutions ({stop.puzzles.length})
+                    Room Puzzle Solutions ({stop.puzzles.length})
                   </summary>
                   <div className="mt-3 space-y-2.5">
                     {stop.puzzles.map((pz, idx) => (
@@ -228,7 +265,7 @@ export function WalkthroughView({
               {stop.chests && stop.chests.length > 0 && (
                 <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
                   <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-verdigris)]">
-                    Treasure Chests & Locks in This Stop ({stop.chests.length} of 52)
+                    Treasure Chests in This Stop ({stop.chests.length})
                   </summary>
                   <ul className="mt-3 space-y-2">
                     {stop.chests.map((ch, idx) => (
@@ -237,7 +274,7 @@ export function WalkthroughView({
                           <span className="font-semibold text-[var(--ink-primary)]">
                             • <SpoilerText text={ch.room} spoilerSafe={spoilerSafe} />
                           </span>
-                          {ch.lock && (
+                          {ch.lock && ch.lock !== 'Unlocked' && (
                             <span className="rounded px-1.5 py-0.5 text-[10px] font-mono vs-badge-steel">
                               {ch.lock}
                             </span>
@@ -255,7 +292,7 @@ export function WalkthroughView({
               {stop.pickups.length > 0 && (
                 <div className="rounded-xl bg-[var(--surface-elevated)] p-3.5 space-y-2">
                   <p className="text-[11px] font-mono font-semibold uppercase text-[var(--accent-brass)]">
-                    Key Sigils, Keys, Workshops & Rare Drops
+                    {pickupsHeading(stop.pickups)}
                   </p>
                   <ul className="space-y-1.5 text-xs">
                     {stop.pickups.map((pk) => (
@@ -276,12 +313,12 @@ export function WalkthroughView({
                 <div className="rounded-xl vs-callout-brass p-3.5 space-y-2 text-xs">
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <p className="font-display text-sm font-bold text-[var(--ink-primary)]">
-                      Boss Dossier: <SpoilerText text={stop.boss.name} spoilerSafe={spoilerSafe} />
+                      Boss Guide: <SpoilerText text={stop.boss.name} spoilerSafe={spoilerSafe} />
                     </p>
                     <span className="font-mono text-[11px] text-[var(--accent-brass)]">{stop.boss.zoneAndClass}</span>
                   </div>
                   <p className="text-[var(--ink-secondary)]">
-                    <strong>Threats:</strong> <SpoilerText text={stop.boss.threats} spoilerSafe={spoilerSafe} />
+                    <strong>Watch Out For:</strong> <SpoilerText text={stop.boss.threats} spoilerSafe={spoilerSafe} />
                   </p>
                   <ul className="list-disc list-inside space-y-1 text-[var(--ink-secondary)]">
                     {stop.boss.strategy.map((line, idx) => (
@@ -296,7 +333,7 @@ export function WalkthroughView({
               {stop.bosses && stop.bosses.length > 0 && (
                 <details className="rounded-xl vs-callout-brass p-3.5 text-xs">
                   <summary className="cursor-pointer select-none font-display text-sm font-bold text-[var(--ink-primary)]">
-                    Boss & Mini-Boss Dossiers ({stop.bosses.length})
+                    Boss & Mini-Boss Guides ({stop.bosses.length})
                   </summary>
                   <div className="mt-3 space-y-3">
                     {stop.bosses.map((b, bIdx) => (
@@ -331,10 +368,10 @@ export function WalkthroughView({
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
             <h3 className="font-display text-lg font-bold text-[var(--ink-primary)]">
-              Notorious 100% Map (361 Rooms) & 52-Chest Trap Checklist ({roomsDone} / {TRICKY_MAP_ROOMS.length})
+              Easy-to-Miss Map Rooms (361) & Chests (52) Checklist ({roomsDone} / {TRICKY_MAP_ROOMS.length})
             </h3>
             <p className="text-xs text-[var(--ink-secondary)]">
-              Stuck at 98%–99% Map or 51/52 Chests? Audit these 7 notorious locations first!
+              Stuck at 98%–99% Map or 51/52 Chests? Check these 7 commonly missed spots first!
             </p>
           </div>
           <button
@@ -363,7 +400,7 @@ export function WalkthroughView({
                     type="button"
                     role="checkbox"
                     aria-checked={done}
-                    aria-label={`Mark ${rm.zone} verified`}
+                    aria-label={`Mark ${rm.zone} checked`}
                     onClick={() => onToggleItem(rm.id)}
                     className={`mt-0.5 h-9 w-9 shrink-0 rounded-lg border flex items-center justify-center font-mono text-xs font-bold ${
                       done

@@ -155,10 +155,10 @@ export function AuthSyncModal({
         <div className="flex items-start justify-between gap-3">
           <div>
             <h2 id="vs-auth-modal-title" className="font-display text-lg font-bold text-[var(--ink-primary)]">
-              Cloud Sync & Account
+              Cloud Account & Sync
             </h2>
             <p className="text-xs text-[var(--ink-muted)] mt-0.5">
-              Syncs to Firestore <span className="font-mono">/users/&#123;uid&#125;/guides/vagrant-story</span>
+              Keeps your Vagrant Story checklist and notes synced across your devices.
             </p>
           </div>
           <button
@@ -173,10 +173,10 @@ export function AuthSyncModal({
 
         {!isFirebaseConfigured ? (
           <div className="rounded-xl vs-callout-brass p-4 text-xs space-y-2 text-[var(--ink-secondary)]">
-            <p className="font-semibold text-[var(--accent-brass)]">Local-Only Mode Active</p>
+            <p className="font-semibold text-[var(--accent-brass)]">Saved on This Device</p>
             <p>
-              Firebase keys are not set in this build. Your Vagrant Story progress saves automatically to localStorage
-              and can be exported/imported via JSON in the Riskbreaker’s Journal tab.
+              Cloud accounts are turned off here. Your Vagrant Story progress saves automatically on this device, and
+              you can save or load a backup file anytime in the Riskbreaker’s Journal tab.
             </p>
           </div>
         ) : user ? (
@@ -184,7 +184,20 @@ export function AuthSyncModal({
             <div className="rounded-xl vs-callout-steel p-4 text-sm space-y-1">
               <p className="font-semibold text-[var(--ink-primary)]">{user.email ?? 'Signed-in account'}</p>
               <p className="text-xs text-[var(--ink-secondary)]">
-                Sync Status: <span className="font-mono font-semibold uppercase">{syncStatus}</span>
+                Sync Status:{' '}
+                <span className="font-mono font-semibold uppercase">
+                  {syncStatus === 'syncing'
+                    ? 'Syncing…'
+                    : syncStatus === 'synced'
+                      ? 'Synced'
+                      : syncStatus === 'conflict'
+                        ? 'Needs Review'
+                        : syncStatus === 'error'
+                          ? 'Sync Issue'
+                          : syncStatus === 'local-only'
+                            ? 'Saved on Device'
+                            : 'Ready'}
+                </span>
               </p>
               {syncError && <p role="alert" className="text-xs text-[var(--accent-crimson)]">{syncError}</p>}
             </div>

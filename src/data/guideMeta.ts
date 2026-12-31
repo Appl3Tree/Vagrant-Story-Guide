@@ -18,9 +18,9 @@ export const PHASE_META: {
 }[] = [
   { id: 'act1-infiltration', order: 1, label: 'Act I: Manor, Wine Cellar, Catacombs & Sanctum', shortLabel: 'Act I', scope: 'Work of Art, Minotaur/Dullahan/Dragon, Degenerate/Analyze/Prostasia', highlight: '2 CHESTS IN THE GALLOWS!' },
   { id: 'act2-city', order: 2, label: 'Act II: Town Center, Mines B1, Snowfly & Keep', shortLabel: 'Act II', scope: 'Magic Hammer, Keane’s Crafts, Junction Point, Teleportation (Lich)', highlight: 'TELEPORTATION = LICH BOSS' },
-  { id: 'act3-cathedral', order: 3, label: 'Act III: Quarry, Kiltia, Iron Maiden B1 & Cathedral', shortLabel: 'Act III', scope: 'Metal Works, Chest Key (B1), Banish (13/255), Final Boss', highlight: 'MISC. ITEMS WIPED ON NG+!' },
-  { id: 'ngplus-rood', order: 4, label: 'NG+ Rood Inverse: Godhands, Gold & Platinum Keys', shortLabel: 'NG+ Rood', scope: '3 Rood Inverse Doors, Godhands (All 7 Materials), 8 Keep Time Trials', highlight: '361 ROOMS & 52 CHESTS' },
-  { id: 'iron-maiden', order: 5, label: 'Iron Maiden B2–B3: Damascus Farm & Final Superboss', shortLabel: 'Iron Maiden', scope: 'Last Crusader (Holy Win/Arturos), Dark Crusader <=149 HP, B3 Boss', highlight: 'HOLY WIN & MARLENE’S RING' },
+  { id: 'act3-cathedral', order: 3, label: 'Act III: Quarry, Kiltia, Iron Maiden B1 & Cathedral', shortLabel: 'Act III', scope: 'Metal Works, Chest Key (B1), Banish ~5.1% (13/255), Final Boss', highlight: 'MISC. ITEMS WIPED ON NG+!' },
+  { id: 'ngplus-rood', order: 4, label: 'NG+ Rood Inverse: Godhands, Gold & Platinum Keys', shortLabel: 'NG+ Rood', scope: '4 Rood Inverse Doors, Godhands (All 7 Materials), 8 Keep Time Trials', highlight: '361 ROOMS & 52 CHESTS' },
+  { id: 'iron-maiden', order: 5, label: 'Iron Maiden B2–B3: Damascus Farm & Final Superboss', shortLabel: 'Iron Maiden', scope: 'Last Crusader (Holy Win & Arturos), Low-HP Crusader Farming (149 HP or less), B3 Boss', highlight: 'HOLY WIN & MARLENE’S RING' },
 ];
 
 export const REGION_META: Record<
@@ -32,16 +32,16 @@ export const REGION_META: Record<
   }
 > = {
   'na-ntsc': {
-    label: 'NA NTSC-U (SLUS-01040 · RetroAchievements #11275)',
-    shortLabel: 'NA NTSC-U (RA)',
+    label: 'North America NTSC-U (SLUS-01040 · RetroAchievements)',
+    shortLabel: 'North America',
     summary:
-      'ONLY region supported by RetroAchievements #11275 (200 achievements / 1,290 pts)! 60 Hz full-screen, Alexander O. Smith’s iconic English script; Raging Ache = 10% missing HP, Instill = 10% base dmg.',
+      'Only version supported by RetroAchievements (200 achievements / 1,290 points). Runs at 60 Hz full-screen with Alexander O. Smith’s English script; Raging Ache deals 10% of missing HP and Instill deals 10% of base damage (plus restores weapon PP).',
   },
   'pal-jp': {
-    label: 'PAL 50Hz (SLES-02754/55/56) & JP NTSC-J (SLPS-02377)',
-    shortLabel: 'PAL / JP',
+    label: 'PAL 50Hz (SLES-02754/55/56) & Japanese NTSC-J (SLPS-02377)',
+    shortLabel: 'PAL / Japan',
     summary:
-      'JP features much stronger Raging Ache (20% missing HP) and Instill (10% enemy Max HP!). PAL runs at 50 Hz with borders and grants +2 extra frames on Chain timing windows. Neither PAL nor JP is supported by RA #11275.',
+      'The Japanese version has much stronger Raging Ache (20% of missing HP) and Instill (deals 10% of the enemy’s Max HP). PAL runs at 50 Hz with black borders and gives 2 extra frames on Chain timing windows. Neither PAL nor Japanese discs are supported by RetroAchievements.',
   },
 };
 
@@ -51,13 +51,13 @@ export const NAV_TABS: {
   shortLabel: string;
   description: string;
 }[] = [
-  { id: 'hub', label: 'Riskbreaker Hub', shortLabel: 'Hub', description: '100% progress, 361-room roadmap & Grand Master Breaker gates' },
-  { id: 'walkthrough', label: 'Leá Monde & NG+ Map', shortLabel: 'Walkthrough', description: '16 chronological stops (Cycle 1 + NG+ Rood Inverse) & tricky rooms' },
-  { id: 'workshops-gear', label: '6 Workshops & Damascus', shortLabel: 'Workshops', description: 'All 6 Workshops, 8 Blade/4 Armor Damascus recipes, Holy Win & Arturos' },
-  { id: 'combat-magic', label: 'RISK, 40 Break Arts & Magic', shortLabel: 'Combat/Magic', description: 'Disc-verified RISK/PP math, 28 Battle Abilities, 40 Break Arts & 50 Spells' },
-  { id: 'bosses-versions', label: 'Superbosses & Versions', shortLabel: 'Bosses', description: 'NG+ Iron Maiden B2–B3 bosses, NA/PAL/JP balance & Container I/O quirks' },
-  { id: 'titles-ra', label: '32 Titles, GMB & RA #11275', shortLabel: '32 Titles', description: 'All 32 code-verified Titles, 100M GMB rank & RA #11275 missable traps' },
-  { id: 'notes', label: 'Riskbreaker’s Journal', shortLabel: 'Journal', description: 'Per-account Cycle/Score/Map/Chest telemetry, notes, JSON backup & Cloud Sync' },
+  { id: 'hub', label: 'Riskbreaker Hub', shortLabel: 'Hub', description: '100% progress, 361-room roadmap, and Grand Master Breaker milestones' },
+  { id: 'walkthrough', label: 'Walkthrough & Map', shortLabel: 'Walkthrough', description: '16 step-by-step stops (first playthrough and New Game+) plus tricky map rooms' },
+  { id: 'workshops-gear', label: 'Workshops & Crafting', shortLabel: 'Workshops', description: 'All 6 Workshops, Damascus forging recipes, Holy Win, and top gems' },
+  { id: 'combat-magic', label: 'Combat, Break Arts & Magic', shortLabel: 'Combat/Magic', description: 'RISK and Phantom Points rules, 28 Battle Abilities, 40 Break Arts, and all 51 spells' },
+  { id: 'bosses-versions', label: 'Superbosses & Versions', shortLabel: 'Bosses', description: 'New Game+ Iron Maiden bosses, regional differences, and Container storage rules' },
+  { id: 'titles-ra', label: '32 Titles & Achievements', shortLabel: '32 Titles', description: 'All 32 in-game Titles, Grand Master Breaker rank, and RetroAchievements warnings' },
+  { id: 'notes', label: 'Riskbreaker’s Journal', shortLabel: 'Journal', description: 'Run tracker, personal notes, backup files, and cloud sync' },
 ];
 
 export const RISK_GATES: { id: string; label: string; requiredIds: string[] }[] = [

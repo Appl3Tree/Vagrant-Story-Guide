@@ -2,7 +2,7 @@ export function WorkshopAndDamascusSchematic() {
   return (
     <div className="rounded-2xl vs-card p-4 space-y-2">
       <p className="text-xs font-mono font-semibold uppercase tracking-wider text-[var(--accent-steel)]">
-        Disc-Verified 6-Workshop Material Matrix & Godhands Damascus Rules
+        6-Workshop Material Chart & Godhands Damascus Forging Rules
       </p>
       <div className="w-full overflow-x-auto">
         <svg
@@ -13,7 +13,7 @@ export function WorkshopAndDamascusSchematic() {
         >
           <g aria-hidden="true">
             <text x="20" y="28" className="svg-title" fontSize="13">
-              6 WORKSHOPS OF LEÁ MONDE & DAMASCUS COMBINATION RULES (BLADE/ARMOR/SHIELD.SYD)
+              6 WORKSHOPS OF LEÁ MONDE & DAMASCUS FORGING RULES
             </text>
 
             <rect x="20" y="46" width="406" height="168" rx="12" className="svg-node-bg" strokeWidth="1.5" />
@@ -52,10 +52,10 @@ export function WorkshopAndDamascusSchematic() {
               • Shields: NO lower-metal recipe! Only D+D or Wood+D
             </text>
             <text x="462" y="168" fontSize="10.5" fill="var(--accent-verdigris)" className="font-mono">
-              Magic Def Meta: Hoplite (L)+(W) beats Dread (D) by +25 INT!
+              Best Magic Defense: Hoplite (L)+(W) beats Dread (D) by +25 INT!
             </text>
             <text x="462" y="191" fontSize="10.5" className="svg-sub">
-              Top Gem: Arturos (+30 ALL Classes & Affinities · 3/255 B2)
+              Top Gem: Arturos (+30 ALL Classes & Affinities · ~1.2% (3/255) B2)
             </text>
           </g>
         </svg>

@@ -46,7 +46,7 @@ export function BossesVersionsView({ spoilerSafe }: BossesVersionsViewProps) {
   if (loadErr) {
     return (
       <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
-        <p className="text-[var(--accent-crimson)] font-semibold">Failed to load Superbosses & Versions chunk.</p>
+        <p className="text-[var(--accent-crimson)] font-semibold">Could not load the Superbosses and Versions guide.</p>
         <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
           Retry Load
         </button>
@@ -57,7 +57,7 @@ export function BossesVersionsView({ spoilerSafe }: BossesVersionsViewProps) {
   if (!data) {
     return (
       <div role="status" className="rounded-2xl vs-card p-8 text-center text-sm text-[var(--ink-muted)]">
-        Loading NG+ Superboss Dossiers & NA/PAL/JP Version Matrix…
+        Loading Endgame Boss Guides & Regional Differences…
       </div>
     );
   }
@@ -67,10 +67,10 @@ export function BossesVersionsView({ spoilerSafe }: BossesVersionsViewProps) {
       <section className="rounded-2xl vs-card p-5 space-y-4">
         <div>
           <h2 className="font-display text-xl font-bold text-[var(--ink-primary)]">
-            Endgame & Iron Maiden B2–B3 Superboss Tactics
+            Endgame & Iron Maiden B2–B3 Superboss Guides
           </h2>
           <p className="text-xs text-[var(--ink-secondary)]">
-            Verified HP/MP, Classes, Sigils, Wyvern Queen’s 15-INT quirk, and Keep Time Trial drops.
+            Exact HP/MP, enemy Classes, Sigils, Wyvern Queen’s 15-INT weakness, and Keep Time Trial drops.
           </p>
         </div>
 
