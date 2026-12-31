@@ -1,0 +1,297 @@
+import { useEffect, useState } from 'react';
+import type { GuideMode, PhaseId } from '../../types/guide';
+import { PHASE_META } from '../../data/guideMeta';
+import { TRICKY_MAP_ROOMS, WALKTHROUGH_STOPS } from '../../data/walkthroughData';
+import { SpoilerText } from '../ui/SpoilerText';
+
+interface WalkthroughViewProps {
+  checked: Record<string, boolean>;
+  guideMode: GuideMode;
+  spoilerSafe: boolean;
+  phaseFilter: PhaseId | 'all';
+  showOnlyMissablesAndNGPlus: boolean;
+  focusTarget?: { id: string; seq: number };
+  lastVisitedStopId?: string;
+  onSetPhaseFilter: (f: PhaseId | 'all') => void;
+  onSetShowOnlyMissablesAndNGPlus: (v: boolean) => void;
+  onToggleItem: (id: string) => void;
+  onVisitStop: (stopId: string) => void;
+}
+
+export function WalkthroughView({
+  checked,
+  guideMode,
+  spoilerSafe,
+  phaseFilter,
+  showOnlyMissablesAndNGPlus,
+  focusTarget,
+  lastVisitedStopId,
+  onSetPhaseFilter,
+  onSetShowOnlyMissablesAndNGPlus,
+  onToggleItem,
+  onVisitStop,
+}: WalkthroughViewProps) {
+  const [showTrickyRooms, setShowTrickyRooms] = useState(true);
+
+  useEffect(() => {
+    if (!focusTarget) return;
+    const prefersReduced =
+      typeof window !== 'undefined' &&
+      Boolean(window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches);
+    const behavior: ScrollBehavior = prefersReduced ? 'auto' : 'smooth';
+    if (focusTarget.id.startsWith('rm-')) {
+      setShowTrickyRooms(true);
+      window.requestAnimationFrame(() => {
+        const el = document.getElementById(`room-${focusTarget.id}`);
+        el?.scrollIntoView({ behavior, block: 'start' });
+        el?.focus({ preventScroll: true });
+      });
+      return;
+    }
+    const el = document.getElementById(`stop-${focusTarget.id}`);
+    el?.scrollIntoView({ behavior, block: 'start' });
+    el?.focus({ preventScroll: true });
+  }, [focusTarget]);
+
+  const visibleStops = WALKTHROUGH_STOPS.filter((stop) => {
+    if (focusTarget && stop.id === focusTarget.id) return true;
+    if (phaseFilter !== 'all' && stop.phaseId !== phaseFilter) return false;
+    if (guideMode === 'story' && !stop.storyModeEssential) return false;
+    if (showOnlyMissablesAndNGPlus && !stop.warningNote && stop.phaseId !== 'ngplus-rood' && stop.phaseId !== 'iron-maiden') {
+      return false;
+    }
+    return true;
+  });
+
+  const roomsDone = TRICKY_MAP_ROOMS.filter((r) => checked[r.id]).length;
+
+  return (
+    <div className="space-y-6">
+      <section className="rounded-2xl vs-card p-4 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="font-display text-xl font-bold text-[var(--ink-primary)]">
+              Leá Monde Chronological Walkthrough (Cycle 1 & NG+ Rood Inverse)
+            </h2>
+            <p className="text-xs text-[var(--ink-secondary)]">
+              Decompiled totals: 361 countable rooms (Atrium displays 99% = 359/361) & 52 chests in one NG+ cycle.
+            </p>
+          </div>
+          <label className="inline-flex items-center gap-2 min-h-8 py-1 px-2 rounded-lg text-xs font-medium text-[var(--ink-secondary)] cursor-pointer hover:bg-[var(--surface-elevated)]">
+            <input
+              type="checkbox"
+              checked={showOnlyMissablesAndNGPlus}
+              onChange={(e) => onSetShowOnlyMissablesAndNGPlus(e.target.checked)}
+              className="h-4 w-4 rounded"
+            />
+            <span>Warnings & NG+ Stops Only</span>
+          </label>
+        </div>
+
+        <div className="flex flex-wrap gap-1.5">
+          <button
+            type="button"
+            aria-pressed={phaseFilter === 'all'}
+            onClick={() => onSetPhaseFilter('all')}
+            className={`min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold ${
+              phaseFilter === 'all' ? 'tab-pill-active' : 'btn-secondary'
+            }`}
+          >
+            All Stops ({WALKTHROUGH_STOPS.length})
+          </button>
+          {PHASE_META.map((p) => (
+            <button
+              key={p.id}
+              type="button"
+              aria-pressed={phaseFilter === p.id}
+              onClick={() => onSetPhaseFilter(p.id)}
+              className={`min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold ${
+                phaseFilter === p.id ? 'tab-pill-active' : 'btn-secondary'
+              }`}
+            >
+              {p.shortLabel}
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <div className="space-y-4">
+        {visibleStops.map((stop) => {
+          const isDone = Boolean(checked[stop.id]);
+          const headingText = spoilerSafe ? stop.title : (stop.spoilerTitle ?? stop.title);
+          return (
+            <article
+              key={stop.id}
+              id={`stop-${stop.id}`}
+              tabIndex={-1}
+              className={`scroll-mt-40 sm:scroll-mt-28 rounded-2xl vs-card p-5 space-y-4 transition-all outline-none ${
+                isDone ? 'border-[var(--accent-verdigris-border)]' : ''
+              }`}
+            >
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-start gap-3">
+                  <button
+                    type="button"
+                    role="checkbox"
+                    aria-checked={isDone}
+                    aria-label={`Mark Stop ${stop.order} complete`}
+                    onClick={() => {
+                      onToggleItem(stop.id);
+                      onVisitStop(stop.id);
+                    }}
+                    className={`mt-0.5 h-9 w-9 shrink-0 rounded-lg border flex items-center justify-center font-mono text-xs font-bold transition-all ${
+                      isDone
+                        ? 'vs-badge-verdigris'
+                        : 'bg-[var(--surface-elevated)] border-[var(--border-strong)] text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    {isDone ? '✓' : stop.order}
+                  </button>
+                  <div className="space-y-1">
+                    <div className="flex flex-wrap items-center gap-2 text-[11px] font-mono">
+                      <span className="rounded px-2 py-0.5 font-semibold vs-badge-crimson">{stop.phaseLabel}</span>
+                      <span className="rounded px-2 py-0.5 vs-badge-steel">{stop.zoneBadge}</span>
+                    </div>
+                    <h3 className="font-display text-lg font-bold text-[var(--ink-primary)]">
+                      <SpoilerText text={headingText} spoilerSafe={spoilerSafe} />
+                    </h3>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  aria-pressed={lastVisitedStopId === stop.id}
+                  onClick={() => onVisitStop(stop.id)}
+                  className={`min-h-8 rounded-lg px-2.5 py-1 text-[11px] font-mono shrink-0 ${
+                    lastVisitedStopId === stop.id ? 'vs-badge-brass font-bold' : 'btn-ghost'
+                  }`}
+                >
+                  {lastVisitedStopId === stop.id ? 'Bookmarked' : 'Bookmark'}
+                </button>
+              </div>
+
+              {stop.warningNote && (
+                <div className="rounded-xl vs-callout-crimson p-3.5 text-xs leading-relaxed text-[var(--ink-primary)]">
+                  <span className="font-mono font-bold uppercase text-[var(--accent-crimson)] mr-1.5">
+                    VERIFIED ALERT:
+                  </span>
+                  <SpoilerText text={stop.warningNote} spoilerSafe={spoilerSafe} />
+                </div>
+              )}
+
+              <p className="text-sm text-[var(--ink-secondary)] leading-relaxed">
+                <SpoilerText text={stop.summary} spoilerSafe={spoilerSafe} />
+              </p>
+
+              <ol className="list-decimal list-inside space-y-1.5 text-xs sm:text-sm text-[var(--ink-secondary)]">
+                {stop.steps.map((step, i) => (
+                  <li key={i} className="leading-relaxed">
+                    <SpoilerText text={step} spoilerSafe={spoilerSafe} />
+                  </li>
+                ))}
+              </ol>
+
+              {stop.pickups.length > 0 && (
+                <div className="rounded-xl bg-[var(--surface-elevated)] p-3.5 space-y-2">
+                  <p className="text-[11px] font-mono font-semibold uppercase text-[var(--accent-brass)]">
+                    Key Sigils, Keys, Workshops & Rare Drops
+                  </p>
+                  <ul className="space-y-1.5 text-xs">
+                    {stop.pickups.map((pk) => (
+                      <li key={pk.id} className="flex flex-wrap items-baseline justify-between gap-2">
+                        <span className="font-medium text-[var(--ink-primary)]">
+                          • <SpoilerText text={pk.name} spoilerSafe={spoilerSafe} />
+                        </span>
+                        <span className="text-[11px] font-mono text-[var(--ink-muted)]">
+                          <SpoilerText text={pk.location} spoilerSafe={spoilerSafe} />
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {stop.boss && (
+                <div className="rounded-xl vs-callout-brass p-3.5 space-y-2 text-xs">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="font-display text-sm font-bold text-[var(--ink-primary)]">
+                      Boss Dossier: <SpoilerText text={stop.boss.name} spoilerSafe={spoilerSafe} />
+                    </p>
+                    <span className="font-mono text-[11px] text-[var(--accent-brass)]">{stop.boss.zoneAndClass}</span>
+                  </div>
+                  <p className="text-[var(--ink-secondary)]">
+                    <strong>Threats:</strong> <SpoilerText text={stop.boss.threats} spoilerSafe={spoilerSafe} />
+                  </p>
+                  <ul className="list-disc list-inside space-y-1 text-[var(--ink-secondary)]">
+                    {stop.boss.strategy.map((line, idx) => (
+                      <li key={idx}>
+                        <SpoilerText text={line} spoilerSafe={spoilerSafe} />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </article>
+          );
+        })}
+      </div>
+
+      <section className="rounded-2xl vs-card p-5 space-y-4">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h3 className="font-display text-lg font-bold text-[var(--ink-primary)]">
+              Notorious 100% Map (361 Rooms) & 52-Chest Trap Checklist ({roomsDone} / {TRICKY_MAP_ROOMS.length})
+            </h3>
+            <p className="text-xs text-[var(--ink-secondary)]">
+              Stuck at 98%–99% Map or 51/52 Chests? Audit these 7 notorious locations first!
+            </p>
+          </div>
+          <button
+            type="button"
+            aria-expanded={showTrickyRooms}
+            aria-controls="vs-rooms-grid"
+            onClick={() => setShowTrickyRooms((v) => !v)}
+            className="btn-secondary min-h-9 rounded-lg px-3 py-1.5 text-xs font-semibold"
+          >
+            {showTrickyRooms ? 'Collapse Map Traps' : 'Expand Map Traps'}
+          </button>
+        </div>
+
+        {showTrickyRooms && (
+          <div id="vs-rooms-grid" className="grid grid-cols-1 md:grid-cols-2 gap-3">
+            {TRICKY_MAP_ROOMS.map((rm) => {
+              const done = Boolean(checked[rm.id]);
+              return (
+                <div
+                  key={rm.id}
+                  id={`room-${rm.id}`}
+                  tabIndex={-1}
+                  className="scroll-mt-40 sm:scroll-mt-28 rounded-xl bg-[var(--surface-elevated)] p-3.5 flex items-start gap-3 text-xs outline-none"
+                >
+                  <button
+                    type="button"
+                    role="checkbox"
+                    aria-checked={done}
+                    aria-label={`Mark ${rm.zone} verified`}
+                    onClick={() => onToggleItem(rm.id)}
+                    className={`mt-0.5 h-9 w-9 shrink-0 rounded-lg border flex items-center justify-center font-mono text-xs font-bold ${
+                      done
+                        ? 'vs-badge-verdigris'
+                        : 'bg-[var(--surface-card)] border-[var(--border-strong)] text-[var(--ink-secondary)]'
+                    }`}
+                  >
+                    {done ? '✓' : '★'}
+                  </button>
+                  <div className="space-y-1 min-w-0">
+                    <p className="font-semibold text-sm text-[var(--ink-primary)]">{rm.zone}</p>
+                    <p className="text-[11px] font-mono text-[var(--accent-steel)]">{rm.roomOrCondition}</p>
+                    <p className="text-[var(--ink-secondary)] leading-relaxed">{rm.whyMissed}</p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        )}
+      </section>
+    </div>
+  );
+}

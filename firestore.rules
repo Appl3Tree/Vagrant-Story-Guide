@@ -1,0 +1,93 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owns(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    function validCheckedMap(checked) {
+      return checked is map
+        && checked.size() <= 72
+        && checked.values().hasOnly([true])
+        && checked.keys().hasOnly([
+          'wt-01-prologue-wine-cellar', 'wt-02-catacombs-sanctum', 'wt-03-town-west-mines-b1',
+          'wt-04-undercity-west-snowfly', 'wt-05-keep-town-south-east', 'wt-06-undercity-east-teleport',
+          'wt-07-mines-b2-quarry', 'wt-08-kiltia-iron-maiden-b1', 'wt-09-great-cathedral-puzzles',
+          'wt-10-great-cathedral', 'wt-11-ngplus-godhands', 'wt-12-ngplus-snowfly-golem',
+          'wt-13-iron-maiden-b1-b2-map', 'wt-14-holy-win-farm', 'wt-15-iron-maiden-b3', 'wt-16-time-trials-gmb',
+          'rm-01-maiden-b2', 'rm-02-gallows', 'rm-03-quarry', 'rm-04-cathedral',
+          'rm-05-mines-b2', 'rm-06-catacombs-snowfly', 'rm-07-roof-99',
+          'ws-01-work-of-art', 'ws-02-magic-hammer', 'ws-03-keanes-crafts',
+          'ws-04-junction-point', 'ws-05-metal-works', 'ws-06-godhands',
+          'ug-01-holy-win', 'ug-02-rhomphaia', 'ug-03-brandestoc', 'ug-04-dread-hoplite', 'ug-05-marlene-arturos',
+          'ba-01-dagger', 'ba-02-sword', 'ba-03-gsword', 'ba-04-axe-mace', 'ba-05-gaxe',
+          'ba-06-hmace', 'ba-07-polearm', 'ba-08-staff', 'ba-09-crossbow', 'ba-10-unarmed',
+          'gr-01-banish', 'gr-02-teleport', 'gr-03-core-buffs', 'gr-04-exorcism-eureka-curse', 'gr-05-warlock-singles',
+          'tit-01-seeker', 'tit-02-conqueror-dark', 'tit-03-treasure', 'tit-04-wanderer',
+          'tit-05-gaeus', 'tit-06-snowplains', 'tit-07-wood', 'tit-08-wyrm',
+          'tit-09-death', 'tit-10-asura', 'tit-11-time', 'tit-12-brilliance',
+          'tit-13-new-world', 'tit-14-hoard', 'tit-15-might', 'tit-16-skill',
+          'tit-17-wyrding', 'tit-18-legend', 'tit-19-werreour', 'tit-20-pride',
+          'tit-21-bloodthirsty', 'tit-22-arms', 'tit-23-32-weapons'
+        ]);
+    }
+
+    function validPreferences(prefs) {
+      return prefs is map
+        && prefs.keys().hasAll(['theme', 'regionMode', 'guideMode', 'spoilerSafe'])
+        && prefs.keys().hasOnly(['theme', 'regionMode', 'guideMode', 'spoilerSafe'])
+        && prefs.theme in ['dark', 'light']
+        && prefs.regionMode in ['na-ntsc', 'pal-jp']
+        && prefs.guideMode in ['completionist', 'story']
+        && prefs.spoilerSafe is bool;
+    }
+
+    function validVsDoc(data) {
+      return data is map
+        && data.keys().hasAll([
+          'schemaVersion',
+          'guideSlug',
+          'checked',
+          'preferences',
+          'notes',
+          'lastVisitedStopId',
+          'clientUpdatedAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'schemaVersion',
+          'guideSlug',
+          'checked',
+          'preferences',
+          'notes',
+          'lastVisitedStopId',
+          'clientUpdatedAt',
+          'updatedAt'
+        ])
+        && data.schemaVersion is int
+        && data.schemaVersion == 2
+        && data.guideSlug == 'vagrant-story'
+        && validCheckedMap(data.checked)
+        && validPreferences(data.preferences)
+        && data.notes is string
+        && data.notes.toUtf8().size() <= 16384
+        && data.lastVisitedStopId is string
+        && data.lastVisitedStopId.size() <= 64
+        && data.lastVisitedStopId.matches('^$|^[a-z0-9][a-z0-9_-]{0,63}$')
+        && data.clientUpdatedAt is int
+        && data.clientUpdatedAt >= 0
+        && data.clientUpdatedAt <= 8640000000000000
+        && data.updatedAt == request.time;
+    }
+
+    match /users/{userId}/guides/vagrant-story {
+      allow get, delete: if owns(userId);
+      allow create, update: if owns(userId) && validVsDoc(request.resource.data);
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

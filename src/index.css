@@ -1,0 +1,307 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================================
+   VAGRANT STORY — LEÁ MONDE BLOOD-SIN BURGUNDY & VALENDIA VELLUM THEME
+   Dark: Leá Monde Crypt Stone, Blood-Sin Wax Crimson & Antique Brass
+   Light: Valendia Illuminated Vellum, Wax-Seal Burgundy & Iron-Gall Ink
+   ============================================================================ */
+
+:root {
+  color-scheme: light;
+  --surface-canvas: #f6f1e7;
+  --surface-card: #fffdf9;
+  --surface-elevated: #ebe3d5;
+  --surface-topbar: #f6f1e7;
+  --surface-hero: radial-gradient(circle at 12% 20%, rgba(136, 19, 55, 0.1), transparent 52%),
+    radial-gradient(circle at 88% 82%, rgba(120, 53, 15, 0.1), transparent 52%),
+    #fffdf9;
+
+  --ink-primary: #1a1210;
+  --ink-secondary: #3b2d29;
+  --ink-muted: #5e4b44;
+
+  --border-subtle: #d6c8b6;
+  --border-strong: #64748b;
+
+  --accent-crimson: #881337;
+  --accent-crimson-soft: rgba(136, 19, 55, 0.09);
+  --accent-crimson-border: rgba(136, 19, 55, 0.45);
+
+  --accent-brass: #78350f;
+  --accent-brass-soft: rgba(120, 53, 15, 0.1);
+  --accent-brass-border: rgba(120, 53, 15, 0.46);
+
+  --accent-steel: #1e3a8a;
+  --accent-steel-soft: rgba(30, 58, 138, 0.09);
+  --accent-steel-border: #1e3a8a;
+
+  --accent-verdigris: #065f46;
+  --accent-verdigris-soft: rgba(6, 95, 70, 0.1);
+  --accent-verdigris-border: #065f46;
+
+  --btn-primary-bg: linear-gradient(135deg, #881337, #6b0f2b);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #881337, #6b0f2b);
+  --tab-active-text: #ffffff;
+
+  --svg-node-bg: #f3ecdf;
+  --svg-title: #881337;
+  --svg-label: #1a1210;
+  --svg-sub: #3b2d29;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface-canvas: #110e0e;
+  --surface-card: #1b1515;
+  --surface-elevated: #271f1e;
+  --surface-topbar: #110e0e;
+  --surface-hero: radial-gradient(circle at 14% 20%, rgba(190, 18, 60, 0.15), transparent 52%),
+    radial-gradient(circle at 86% 80%, rgba(229, 184, 105, 0.12), transparent 52%),
+    #1b1515;
+
+  --ink-primary: #f5efe6;
+  --ink-secondary: #d9cdc0;
+  --ink-muted: #ac9c8c;
+
+  --border-subtle: #3d302e;
+  --border-strong: #64748b;
+
+  --accent-crimson: #fda4af;
+  --accent-crimson-soft: rgba(253, 164, 175, 0.13);
+  --accent-crimson-border: rgba(253, 164, 175, 0.45);
+
+  --accent-brass: #e5b869;
+  --accent-brass-soft: rgba(229, 184, 105, 0.13);
+  --accent-brass-border: rgba(229, 184, 105, 0.44);
+
+  --accent-steel: #93c5fd;
+  --accent-steel-soft: rgba(147, 197, 253, 0.13);
+  --accent-steel-border: #93c5fd;
+
+  --accent-verdigris: #34d399;
+  --accent-verdigris-soft: rgba(52, 211, 153, 0.13);
+  --accent-verdigris-border: #34d399;
+
+  --btn-primary-bg: linear-gradient(135deg, #881337, #6b0f2b);
+  --btn-primary-text: #ffffff;
+  --tab-active-bg: linear-gradient(135deg, #881337, #6b0f2b);
+  --tab-active-text: #ffffff;
+
+  --svg-node-bg: #161111;
+  --svg-title: #e5b869;
+  --svg-label: #f5efe6;
+  --svg-sub: #d9cdc0;
+}
+
+@layer base {
+  html {
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--surface-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent-brass);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Cinzel', Georgia, serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .vs-topbar {
+    background-color: var(--surface-topbar);
+  }
+
+  .vs-card {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .vs-hero {
+    background: var(--surface-hero);
+    border: 1px solid var(--border-strong);
+  }
+
+  .vs-skip-link {
+    background: #881337;
+    color: #ffffff;
+  }
+
+  .vs-input {
+    background-color: var(--surface-elevated);
+    border: 1px solid var(--border-strong);
+    color: var(--ink-primary);
+  }
+  .vs-input::placeholder {
+    color: var(--ink-muted);
+  }
+
+  .btn-primary {
+    background: var(--btn-primary-bg);
+    color: var(--btn-primary-text);
+    border: 1px solid var(--accent-crimson-border);
+  }
+  .btn-primary:hover {
+    border-color: var(--accent-brass);
+  }
+
+  .btn-secondary {
+    background-color: var(--surface-elevated);
+    color: var(--ink-primary);
+    border: 1px solid var(--border-strong);
+  }
+  .btn-secondary:hover {
+    border-color: var(--accent-brass);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--ink-secondary);
+    border: 1px solid transparent;
+  }
+  .btn-ghost:hover {
+    background-color: var(--surface-elevated);
+    color: var(--ink-primary);
+  }
+
+  .tab-pill-active {
+    background: var(--tab-active-bg);
+    color: var(--tab-active-text);
+    border: 1px solid var(--accent-crimson-border);
+  }
+
+  .vs-badge-crimson {
+    background-color: var(--accent-crimson-soft);
+    border: 1px solid var(--accent-crimson-border);
+    color: var(--accent-crimson);
+  }
+
+  .vs-badge-brass {
+    background-color: var(--accent-brass-soft);
+    border: 1px solid var(--accent-brass-border);
+    color: var(--accent-brass);
+  }
+
+  .vs-badge-steel {
+    background-color: var(--accent-steel-soft);
+    border: 1px solid var(--accent-steel-border);
+    color: var(--accent-steel);
+  }
+
+  .vs-badge-verdigris {
+    background-color: var(--accent-verdigris-soft);
+    border: 1px solid var(--accent-verdigris-border);
+    color: var(--accent-verdigris);
+  }
+
+  .vs-callout-crimson {
+    background-color: var(--accent-crimson-soft);
+    border: 1px solid var(--accent-crimson-border);
+  }
+
+  .vs-callout-brass {
+    background-color: var(--accent-brass-soft);
+    border: 1px solid var(--accent-brass-border);
+  }
+
+  .vs-callout-steel {
+    background-color: var(--accent-steel-soft);
+    border: 1px solid var(--accent-steel-border);
+  }
+
+  .vs-btn-danger-soft {
+    background-color: var(--accent-crimson-soft);
+    border: 1px solid var(--accent-crimson-border);
+    color: var(--accent-crimson);
+  }
+  .vs-btn-danger-soft:hover {
+    border-color: var(--accent-crimson);
+  }
+
+  .vs-btn-danger-solid {
+    background-color: #881337;
+    color: #ffffff;
+    border: 1px solid #9f1239;
+  }
+  .vs-btn-danger-solid:hover {
+    background-color: #9f1239;
+  }
+
+  .modal-backdrop {
+    background-color: rgba(8, 5, 5, 0.82);
+    backdrop-filter: blur(4px);
+  }
+
+  .vs-progress {
+    appearance: none;
+    border-radius: 9999px;
+    overflow: hidden;
+    background-color: var(--surface-elevated);
+    border: 1px solid var(--border-strong);
+  }
+  .vs-progress::-webkit-progress-bar {
+    background-color: var(--surface-elevated);
+    border-radius: 9999px;
+  }
+  .vs-progress::-webkit-progress-value {
+    background: linear-gradient(90deg, var(--accent-crimson), var(--accent-brass));
+    border-radius: 9999px;
+  }
+  .vs-progress::-moz-progress-bar {
+    background: linear-gradient(90deg, var(--accent-crimson), var(--accent-brass));
+    border-radius: 9999px;
+  }
+
+  .svg-node-bg {
+    fill: var(--svg-node-bg);
+    stroke: var(--border-strong);
+  }
+  .svg-title {
+    fill: var(--svg-title);
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .svg-label {
+    fill: var(--svg-label);
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .svg-sub {
+    fill: var(--svg-sub);
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .svg-interactive-node:hover .svg-node-bg,
+  .svg-interactive-node:focus-visible .svg-node-bg {
+    stroke: var(--accent-brass);
+    stroke-width: 2.5;
+  }
+  .svg-interactive-node:focus-visible {
+    outline: none;
+  }
+}

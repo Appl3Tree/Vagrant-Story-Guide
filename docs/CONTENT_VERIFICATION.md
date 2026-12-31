@@ -1,0 +1,16 @@
+# Content Verification Log — Vagrant Story (`Vagrant-Story-Guide`)
+
+Every room count, chest total, Workshop material list, Damascus combination formula, drop probability, combat formula, Break Art, Grimoire, Title, Riskbreaker Rank threshold, and RetroAchievements #11275 detail has been cross-verified against **>=2 independent authoritative sources**, anchored directly in the **North American PS1 (`SLUS_010.40`) decompilation (`ser-pounce/rood-reverse`)**, **Data Crystal**, disc-extracted FAQs (**JTilton**, **Beamup**), veteran guides (**Spatvark v2.60**, **RandomNumbers**, **SRiesterer**, **ZNicholson**), **TASVideos #9420S**, **DuckStation `achievement_hashlib.yaml`**, and **RetroAchievements #11275**.
+
+## 1. Critical Anti-Hallucination Corrections (ROM / Decompilation Verified)
+- **100% Map = `361` Countable Rooms** (`(visitedCountableRooms * 100) / 361` in `ENDING.PRG/D4.c` & Data Crystal `map_count_calc`), NOT `425`!
+- **100% Chests (`#03 Treasure Hunter`) = `52` Chests** in a single NG+ cycle (`openedChestCount >= 52` in `MENU9.PRG/238.c`), including **2 separate chests** in *Wine Cellar — The Gallows*!
+- **Grand Master Breaker (Rank 16):** Requires **`100,000,000` Score + ALL 16 of the FIRST 16 Titles (`#01–#16`)** — NOT all 32 Titles and NOT 50M! (`MENU9.PRG/238.c` `determineCharacterRank()`; Ranks 14/15/16 = 60M+8 / 75M+12 / 100M+16 of `#01–#16`).
+- **Title `#11 Conqueror of Time` NA Code Quirk:** In-game text claims `"Excellent!!"` (`< 30.00s`) in all 8 Keep Time Trials, but NA `setTitleFlags()` only checks that all 8 trials have **any** recorded clear time (`time != 0x800000`). **Note:** RetroAchievements #11275 *does* enforce `< 30.00s` on all 8!
+- **Attacks vs. Kills:** Title `#21` (*Blood-thirsty Hunter*) requires **5,000 KILLS** per each of the 6 enemy classes (`30,000+`), whereas `#22` (*Master of Arms*, `5,000`) & `#23–#32` (`500`) count **ATTACKS** (not kills!) per each of the 10 weapon types!
+- **Break Arts = `40` (10 Sets × 4):** Axe and Mace share 1 set of 4, and **Bare Hands** holds the 10th set.
+- **No Lower-Metal Damascus Shield Recipe:** Only `Damascus + Damascus` or `Wood + Damascus` creates a Damascus Shield (`SHIELD.SYD`). All 8 Blade & 4 Armor lower-metal Damascus recipes require **Silver** and **Godhands** (NG+). **Hand of Light** is Iron/Hagane ONLY (Damascus/Silver impossible).
+- **2 Gem Hallucinations Caught:** `"Marlboro"` and `"Behemoth"` Gems **DO NOT EXIST** (`0x01`–`0x2F` disc table). Real top gems: **Arturos** (`+8 STR/+15 INT/+8 AGI/+30 all 6 Classes & 7 Affinities`, *Last Crusader* Iron Maiden B2), **Morlock Jet**, **Beowulf**, **Berial Blackpearl**.
+- **No PocketStation Support:** Exists in NO region.
+- **JP vs. NA/PAL Balance Nerf:** JP *Raging Ache* = `20%` sustained HP loss (NA/PAL `10%`); JP *Instill* = `10%` enemy Max HP (NA/PAL `10%` base damage). PAL runs at 50Hz with +2 frames Chain timing.
+- **RetroAchievements #11275:** **200 achievements / 1,290 pts**, **1 supported hash ONLY** (NA `SLUS-01040`, checksum `11bd9ae14acbfc7d0c700710086b412d`). Critical missables: Fresh Cycle 1 challenge runs (`#109626/#109628/#109630/#109632`) and **post-boss stat-wheel Rank skips** (skipping an intermediate Riskbreaker Rank between bosses misses that Rank's achievement on that save!).

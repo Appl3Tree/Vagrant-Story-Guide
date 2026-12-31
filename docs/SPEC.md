@@ -1,0 +1,23 @@
+# Technical & Design Specification — Vagrant Story (`Vagrant-Story-Guide`)
+
+## 1. Visual Identity — Leá Monde Blood-Sin Burgundy & Valendia Vellum Grimoire
+- **Atmosphere:** Evokes Alexander O. Smith & Akihiko Yoshida's iconic *Vagrant Story* illustrated comic-book manuscript & gothic Ivalice wine-cellar aesthetic — Blood-Sin wax-seal burgundy, antique tarnished brass, Damascus steel blue, and warm vellum parchment.
+- **Strict WCAG AA+ Contrast (`>= 5.4:1` text, `>= 3.8:1` non-text borders/inputs/progress/checkboxes):**
+  - **Dark Mode:** `#110e0e` crypt stone, `#1b1515` cards, `#271f1e` elevated, opaque `#110e0e` topbar, Antique Brass (`#e5b869`), Blood-Sin Rose (`#fda4af`), Damascus Ice (`#93c5fd`), Verdigris (`#34d399`), primary buttons `#881337 → #6b0f2b` with `#ffffff` (`8.7:1`+).
+  - **Light Mode:** `#f6f1e7` Valendia vellum, `#fffdf9` cards, `#ebe3d5` elevated, opaque `#f6f1e7` topbar, Wax Burgundy (`#881337`), Burnished Bronze (`#78350f`), Damascus Navy (`#1e3a8a`), Sanctum Viridian (`#065f46`), `--border-strong: #64748b`.
+- **Typography:** Self-hosted `@fontsource/cinzel`, `@fontsource/inter`, `@fontsource/jetbrains-mono`.
+
+## 2. Navigation & Core Completionist Features
+- **7 Sections:**
+  1. `Hub` — Overall 100% progress, Region Lens (`NA NTSC-U SLUS-01040 [RA #11275]` vs `PAL 50Hz / JP NTSC-J`), Playstyle Lens (`True 100% Grand Master Breaker` vs `Playthrough 1 Story`), Critical Gates (Cycle 1 Clear, Rood Inverse NG+, 361 Rooms 100% Map, 52 Chests, 8 Keep Time Trials, Iron Maiden B3 Asura, Grand Master Breaker 100M + #01–#16), and interactive `LeaMondeLoopSchematic` SVG.
+  2. `Leá Monde Walkthrough & NG+` — 16 chronological stops across Playthrough 1 (Prologue → Great Cathedral Finale) AND New Game+ Rood Inverse (3 Rood Inverse doors, Godhands, Snowfly Forest East, Forgotten Pathway, Iron Maiden B2–B3, 8 Keep Time Trials) + notorious 361-room Map & 52-Chest checklists + NG+ Wipe/Carry-over alerts (Misc. Items wiped!).
+  3. `6 Workshops & Damascus Forge` — All **6 Workshops** with exact disc-verified material lists (`Work of Art`, `The Magic Hammer`, `Keane's Crafts`, `Junction Point`, `Metal Works`, `Godhands`), all **8 Blade + 4 Armor Damascus recipes** (`BLADE.SYD`/`ARMOR.SYD` — NO lower-metal Damascus shield recipe!), **Holy Win / Rhomphaia / Dread Shield / Arturos Gem** exact drop rates (debunking fake Marlboro/Behemoth gems!), and `WorkshopAndDamascusSchematic` SVG.
+  4. `Combat, RISK, Break Arts & Magic` — Exact disc-extracted **RISK** & **PP** formulas, **14 Chain + 14 Defense = 28 Battle Abilities**, all **40 Break Arts** (10 sets × 4: Axe/Mace shared + Bare Hands), all **50 Grimoire Spells** across 4 schools (+ automatic **Teleportation** from Undercity East Lich) & rare drops (*Banish* 13/255!), and `CombatRiskAndChainSchematic` SVG.
+  5. `Bosses, Iron Maiden & Versions` — Key story & NG+ superboss tactics (**Guildenstern**, **Damascus Golem**, **Damascus Crab**, **Ravana**, **Dragon Zombie**, **Death & Ogre Zombie**, **Asura** [999 HP, Tigertail Sigil → Marlene's Ring 8/255]), plus NA vs. PAL vs. JP balance deltas (*Raging Ache* 20% vs 10%, *Instill* 10% Max HP vs base dmg) & PS1 Classics Container I/O quirks.
+  6. `32 Titles, GMB & RA #11275` — All **32 NA code-verified Titles** (`MENU9.PRG/238.c`), exact **16 Riskbreaker Ranks** (`100,000,000` pts + `#01–#16` ONLY for Grand Master Breaker!), **#11 Conqueror of Time** NA clear-time quirk vs RA `<30.00s`, **Attacks vs. Kills** clarification (`#21` kills vs `#22–#32` attacks), and **RetroAchievements #11275** (200 achievements / 1,290 pts, NA `SLUS-01040` ONLY, Fresh Cycle 1 & post-boss Rank-skip missable traps!).
+  7. `Riskbreaker’s Journal` — Per-account local telemetry (Cycle #, Score/Rank, Map Rooms `/361`, Chests `/52`), synced notes (`<= 16,384` UTF-8 bytes), validated 512 KiB JSON Export/Import, and lazy Firebase Cloud Sync (`/users/{uid}/guides/vagrant-story`) with exact `firestore.rules` ID allowlist.
+
+## 3. Architecture, Security & Performance Contract
+- 4 lazy-loaded data chunks (`workshops-gear-data`, `combat-grimoires-data`, `titles-ra-data`, `encyclopedia-reference`) with module-scope caches + lazy dynamic `firebase@^13.5.1` (`authHint`-gated `0 B` cold load!).
+- Default **Spoiler-Safe Mode ON** (`[[SPOILER:alias|secret]]` redacting `Guildenstern`'s final transformation, `Sydney`'s Blood-Sin / `Rood Inverse` inheritance, `Asura`, and `Blood-Sin` endgame reveals) with `0` DOM/ARIA/placeholder leaks.
+- Strictly aligned 8-key `firestore.rules` (`serverTimestamp()`, exact trackable ID allowlist), 10-directive parsed CSP, SHA-pinned CI actions, and password-manager-safe non-stacking `inert` modals.
