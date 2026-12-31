@@ -3,7 +3,7 @@ import type { BreakArtSetEntry, RareGrimoireEntry } from '../types/guide';
 export const COMBAT_FORMULAS = [
   {
     title: 'RISK System (0–100) — Accuracy, Defense & Chain Growth',
-    detail: 'As RISK climbs from 0 to 100, your accuracy scales down by RISK% (AGL × (100 − RISK) / 100, rounded down) and your Defense scales as Defense × 100 / (100 + floor(RISK / 2)) — 100% at 0 RISK, falling by one-third (to 2/3) at 100 RISK. Chaining raises RISK slowly at first, then spikes fast: Hits 1–8 add +1 each (total 8); Hit 9 adds +11 (19); Hit 10 +13 (32); Hit 11 +15 (47); Hit 12 +17 (64); Hit 13 +20 (84); Hit 14 +22 (max 100). The upside: high RISK boosts critical hits, healing strength, and Unlock/Analyze success rates!',
+    detail: 'As RISK climbs from 0 to 100, your accuracy scales down by RISK% (AGL × (100 − RISK) / 100, rounded down) and your Defense scales as Defense × 100 / (100 + floor(RISK / 2)) — 100% at 0 RISK, falling by one-third (to 2/3) at 100 RISK. Chaining raises RISK slowly at first, then spikes fast: Hits 1–8 add +1 each (total 8); Hit 9 adds +11 (19); Hit 10 +13 (32); Hit 11 +15 (47); Hit 12 +17 (64); Hit 13 +20 (84); Hit 14 +22 (max 100). The upside: high RISK boosts critical hits, healing strength, and Unlock/Analyze success rates! The Chain input window is about 3 frames (~0.1 s at 30 FPS) and gets tighter after hit 15 or 16 (reported; exact timing for each hit is not confirmed).',
   },
   {
     title: 'Phantom Points (PP) & Damage Bonus',
@@ -25,7 +25,7 @@ export const BREAK_ARTS_DATA: BreakArtSetEntry[] = [
   { id: 'ba-03-gsword', weaponStyle: 'Great Sword (25 / 110 / 260 / 485)', artsAndKills: 'Sunder · Thunderwave · Swallow Slash · Advent Sign', tacticalNote: 'Pair with Damascus Holy Win for massive Light/Physical bursts.' },
   { id: 'ba-04-axe-mace', weaponStyle: 'Axe / Mace — SHARED Set! (18 / 80 / 210 / 420)', artsAndKills: 'Mistral Edge · Glacial Gale · Killer Mantis · Black Nebula', tacticalNote: '1H Axes and 1H Maces share 1 set of 4 Break Arts (making 10 sets total with Bare Hands = 40!).' },
   { id: 'ba-05-gaxe', weaponStyle: 'Great Axe (20 / 100 / 245 / 465)', artsAndKills: 'Bear Claw · Accursed Umbra · Iron Ripper · Emetic Bomb', tacticalNote: 'High-multiplier heavy finishers.' },
-  { id: 'ba-06-hmace', weaponStyle: 'Heavy Mace (20 / 95 / 205 / 385)', artsAndKills: 'Bonecrusher · Quickshock · Ignis Wheel · Hex Flux', tacticalNote: 'Ignis Wheel deals Blunt damage (along with its Fire affinity).' },
+  { id: 'ba-06-hmace', weaponStyle: 'Heavy Mace (20 / 95 / 205 / 385)', artsAndKills: 'Bonecrusher · Quickshock · Ignis Wheel · Hex Flux', tacticalNote: 'Ignis Wheel costs 55 HP and deals Blunt damage with Fire affinity.' },
   { id: 'ba-07-polearm', weaponStyle: 'Polearm (15 / 95 / 220 / 405)', artsAndKills: 'Ruination (25 HP) · Scythe Wind · Giga Tempest · Spiral Scourge', tacticalNote: 'Long reach interrupts distant boss casts cleanly.' },
   { id: 'ba-08-staff', weaponStyle: 'Staff (15 / 90 / 215 / 410)', artsAndKills: 'Sirocco · Riskbreak · Gravis Aether · Trinity Pulse', tacticalNote: 'Riskbreak slashes RISK without spending Vera items; Staff INT also powers endgame AoE Warlock nukes.' },
   { id: 'ba-09-crossbow', weaponStyle: 'Crossbow (20 / 95 / 230 / 430)', artsAndKills: 'Brimstone Hail · Heaven’s Scorn · Death Wail · Sanctus Flare', tacticalNote: 'Safe sniping for Shadows & Imps (remember Crossbow PP% is halved!). NEVER use a Crossbow to cancel Final Boss Bloody Sin — 2H weapons remove your shield; use a 1H long-range L1 Break Art instead!' },
