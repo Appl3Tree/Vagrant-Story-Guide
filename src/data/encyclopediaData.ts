@@ -7,7 +7,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
     spoilerAlias: 'Cathedral Roof Final Boss (2 Forms)',
     location: 'Great Cathedral Roof — Dome & Paling',
     classAndDrops: 'Evil · Form 1: 540 HP / 90 MP · Form 2: 666 HP / 666 MP',
-    tactics: 'Form 1: Maintain Magic Ward against Dispel; chain body with Evil/Edged weapon. Form 2: Equip Shadow Guard / Demonscale; cancel Bloody Sin with a ranged Break Art (L2 shortcut) as he ascends above Ashley!',
+    tactics: 'Form 1: Maintain Magic Ward against Dispel & Stun Cloud; chain Body with Evil/Edged + Luft Fusion & Herakles (avoid Light/Dark weapons). Form 2: Bloody Sin is a combo Light + Dark attack — guard with Shadow Guard / Demonscale + Nightkiller & Demonia shield gems (press as camera zooms on Ashley’s face), or frame-step with L2 and cancel Bloody Sin with a 1H long-range Break Art as he passes directly overhead (NEVER use a Crossbow, which removes your shield!).',
   },
   {
     id: 'vs-sb-02-damascus-duo',
@@ -28,7 +28,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
     name: 'Ravana, Dragon Zombie & Death + Ogre Zombie (Iron Maiden B2)',
     location: 'Iron Maiden B2 — Pressing · The Saw · The Shin-Vice',
     classAndDrops: 'Ravana: Human 750 HP (Schirra, #07) · Dragon Zombie: Undead 500 HP (Marigold, #08) · Death 350 HP & Ogre Zombie 620 HP (Azalea, #09)',
-    tactics: 'Dragon Zombie: Piercing + Light to head. Death & Ogre Zombie: keep Magic Ward active; rush Death’s body (lowest chain evade = 8, Physical/Dark) or chain Ogre Zombie (Piercing/Fire).',
+    tactics: 'Ravana 6-limb weaknesses: Axe Arm Earth (Edged/Piercing), Sword Arm Water (Blunt/Piercing), Mace Arm Air (Blunt/Edged), Spear Arm Fire (Edged/Piercing), Head Light, Legs Water/Dark. Dragon Zombie: Piercing + Light to Head. Death & Ogre Zombie: Death is immune to magic & weak to Dark (Morlock Jets); keep Magic Ward up, drop Ogre Zombie first in B2 (Piercing/Fire to Body, CEV 32), OR in the Azalea Time Trial feint toward Ogre Zombie then retreat to spawn so Death warps close and chain Death’s Body (CEV 8)!',
   },
   {
     id: 'vs-sb-05-asura',
@@ -36,7 +36,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
     spoilerAlias: 'Iron Maiden B3 Superboss (999 HP)',
     location: 'Iron Maiden B3 — The Iron Maiden · Keep — Wiping Blood from Blades (Tigertail)',
     classAndDrops: 'Human · 999 HP / 999 MP · B3: Tigertail Sigil + #10 · Time Trial: Marlene’s Ring (8/255)!',
-    tactics: 'Time Trial version wears Marlene’s Ring (hardest fight in Vagrant Story!). Cast Enlighten + Leadbones + Frost Fusion and unleash Avalanche Lv. 2/4 (Water hits both Sword Arm & Legs for weakness) or Light to Head.',
+    tactics: 'AI exploit: casting Leadbones or attack spells repeatedly cancels Surging Balm and traps her in a recast loop! Time Trial wears Marlene’s Ring (+20 STR, +25 all Classes/Affinities → 407 physical DEF): cast Enlighten + Frost Fusion (22 MP) + pop Mana Root → if Max MP >= 88 cast Avalanche Lv. 2 (44 MP) twice; if < 88 MP cast Avalanche Lv. 4 (60 MP) + Mana items (Water hits Sword Arm & Legs!), or use Aqua Blast / Lightning Bolt / Lv. 3 Double Fang or Swallow Slash.',
   },
 ];
 

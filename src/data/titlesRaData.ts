@@ -28,8 +28,8 @@ export const TITLES_DATA: TitleEntry[] = [
 
 export const RA_AND_GMB_NOTES = [
   {
-    title: 'Grand Master Breaker (Rank 16) — Decompiled NA Formula',
-    detail: 'There is NO "50,000 Mastery Points" title! Score governs 16 Riskbreaker Ranks: Ranks 1–13 (0 → 40M, 0 titles); Rank 14 Radiant Knight = 60M + 8 of #01–#16; Rank 15 Grand Paladin = 75M + 12 of #01–#16; Rank 16 Grand Master Breaker = 100,000,000 points + ALL 16 of Titles #01–#16 (#17–#32 NOT required!).',
+    title: 'Grand Master Breaker (Rank 16) — Decompiled NA Formula & 100M Farming',
+    detail: 'There is NO "50,000 Mastery Points" title! Score governs 16 Riskbreaker Ranks: Ranks 1–13 (0 → 40M, 0 titles); Rank 14 Radiant Knight = 60M + 8 of #01–#16; Rank 15 Grand Paladin = 75M + 12 of #01–#16; Rank 16 Grand Master Breaker = 100,000,000 points + ALL 16 of Titles #01–#16 (#17–#32 NOT required!). Fast 100M method (RandomNumbers): streak-kill the Dragon Dummy (City Walls South — The Boy’s Training Room) or Keep Time Trial Dragons using ONE consistent Great Sword / Great Axe / Heavy Mace (low HP + Raging Ache; ZERO weapon swaps, magic, items, Break Arts, or enemy hits, which reset the streak multiplier!). For #12 Knight of Brilliance (30-chain): watch for the subtle chain-timing speed shift around hit 15–19.',
   },
   {
     title: 'RetroAchievements #11275 — 200 Achievements · 1,290 Points (NA ONLY!)',

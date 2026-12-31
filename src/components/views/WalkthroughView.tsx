@@ -190,6 +190,68 @@ export function WalkthroughView({
                 ))}
               </ol>
 
+              {stop.roomRoute && stop.roomRoute.length > 0 && (
+                <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
+                  <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-steel)]">
+                    Room-by-Room Navigation & Turn-Ins ({stop.roomRoute.length} segments)
+                  </summary>
+                  <ol className="mt-3 list-decimal list-inside space-y-1.5 text-[var(--ink-secondary)] leading-relaxed">
+                    {stop.roomRoute.map((segment, idx) => (
+                      <li key={idx}>
+                        <SpoilerText text={segment} spoilerSafe={spoilerSafe} />
+                      </li>
+                    ))}
+                  </ol>
+                </details>
+              )}
+
+              {stop.puzzles && stop.puzzles.length > 0 && (
+                <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
+                  <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-brass)]">
+                    Box, Magnetic & Cloudstone Puzzle Solutions ({stop.puzzles.length})
+                  </summary>
+                  <div className="mt-3 space-y-2.5">
+                    {stop.puzzles.map((pz, idx) => (
+                      <div key={idx} className="space-y-0.5">
+                        <p className="font-semibold text-[var(--ink-primary)]">
+                          <SpoilerText text={pz.room} spoilerSafe={spoilerSafe} />
+                        </p>
+                        <p className="text-[var(--ink-secondary)] leading-relaxed">
+                          <SpoilerText text={pz.solution} spoilerSafe={spoilerSafe} />
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+              )}
+
+              {stop.chests && stop.chests.length > 0 && (
+                <details className="rounded-xl bg-[var(--surface-elevated)] border border-[var(--border-subtle)] p-3.5 text-xs">
+                  <summary className="cursor-pointer select-none font-mono font-semibold uppercase tracking-wide text-[var(--accent-verdigris)]">
+                    Treasure Chests & Locks in This Stop ({stop.chests.length} of 52)
+                  </summary>
+                  <ul className="mt-3 space-y-2">
+                    {stop.chests.map((ch, idx) => (
+                      <li key={idx} className="flex flex-col gap-0.5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <span className="font-semibold text-[var(--ink-primary)]">
+                            • <SpoilerText text={ch.room} spoilerSafe={spoilerSafe} />
+                          </span>
+                          {ch.lock && (
+                            <span className="rounded px-1.5 py-0.5 text-[10px] font-mono vs-badge-steel">
+                              {ch.lock}
+                            </span>
+                          )}
+                        </div>
+                        <p className="text-[var(--ink-secondary)] pl-3 leading-relaxed">
+                          <SpoilerText text={ch.contents} spoilerSafe={spoilerSafe} />
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </details>
+              )}
+
               {stop.pickups.length > 0 && (
                 <div className="rounded-xl bg-[var(--surface-elevated)] p-3.5 space-y-2">
                   <p className="text-[11px] font-mono font-semibold uppercase text-[var(--accent-brass)]">
@@ -229,6 +291,36 @@ export function WalkthroughView({
                     ))}
                   </ul>
                 </div>
+              )}
+
+              {stop.bosses && stop.bosses.length > 0 && (
+                <details className="rounded-xl vs-callout-brass p-3.5 text-xs">
+                  <summary className="cursor-pointer select-none font-display text-sm font-bold text-[var(--ink-primary)]">
+                    Boss & Mini-Boss Dossiers ({stop.bosses.length})
+                  </summary>
+                  <div className="mt-3 space-y-3">
+                    {stop.bosses.map((b, bIdx) => (
+                      <div key={bIdx} className="rounded-lg bg-[var(--surface-card)]/70 p-3 space-y-1.5">
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <p className="font-display text-sm font-bold text-[var(--ink-primary)]">
+                            <SpoilerText text={b.name} spoilerSafe={spoilerSafe} />
+                          </p>
+                          <span className="font-mono text-[11px] text-[var(--accent-brass)]">{b.zoneAndClass}</span>
+                        </div>
+                        <p className="text-[var(--ink-secondary)]">
+                          <strong>Threats:</strong> <SpoilerText text={b.threats} spoilerSafe={spoilerSafe} />
+                        </p>
+                        <ul className="list-disc list-inside space-y-1 text-[var(--ink-secondary)]">
+                          {b.strategy.map((line, idx) => (
+                            <li key={idx}>
+                              <SpoilerText text={line} spoilerSafe={spoilerSafe} />
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    ))}
+                  </div>
+                </details>
               )}
             </article>
           );

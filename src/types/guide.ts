@@ -61,6 +61,17 @@ export interface BossGuide {
   strategy: string[];
 }
 
+export interface RoomPuzzleNote {
+  room: string;
+  solution: string;
+}
+
+export interface StopChestEntry {
+  room: string;
+  lock?: 'Unlocked' | 'Unlock Spell' | 'Chest Key';
+  contents: string;
+}
+
 export interface WalkthroughStop {
   id: string;
   order: number;
@@ -72,8 +83,12 @@ export interface WalkthroughStop {
   warningNote?: string;
   summary: string;
   steps: string[];
+  roomRoute?: string[];
+  puzzles?: RoomPuzzleNote[];
+  chests?: StopChestEntry[];
   pickups: StopPickup[];
   boss?: BossGuide;
+  bosses?: BossGuide[];
   storyModeEssential: boolean;
 }
 

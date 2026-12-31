@@ -167,7 +167,17 @@ export default function App() {
         category: 'Walkthrough',
         tab: 'walkthrough',
         stopId: stop.id,
-        keywords: `${stop.phaseId} ${stop.warningNote ?? ''} ${stop.steps.join(' ')} ${stop.pickups.map((p) => p.name).join(' ')}`,
+        keywords: [
+          stop.phaseId,
+          stop.warningNote ?? '',
+          stop.steps.join(' '),
+          (stop.roomRoute ?? []).join(' '),
+          (stop.puzzles ?? []).map((pz) => `${pz.room} ${pz.solution}`).join(' '),
+          (stop.chests ?? []).map((ch) => `${ch.room} ${ch.contents}`).join(' '),
+          stop.pickups.map((p) => `${p.name} ${p.location}`).join(' '),
+          stop.boss ? `${stop.boss.name} ${stop.boss.zoneAndClass}` : '',
+          (stop.bosses ?? []).map((b) => `${b.name} ${b.zoneAndClass}`).join(' '),
+        ].join(' '),
       });
     }
     for (const rm of TRICKY_MAP_ROOMS) {
