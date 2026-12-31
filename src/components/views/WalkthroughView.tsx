@@ -74,7 +74,7 @@ export function WalkthroughView({
               Leá Monde Chronological Walkthrough (Cycle 1 & NG+ Rood Inverse)
             </h2>
             <p className="text-xs text-[var(--ink-secondary)]">
-              Decompiled totals: 361 countable rooms (Atrium displays 99% = 359/361) & 52 chests in one NG+ cycle.
+              100% Cycle Totals: 361 countable rooms (Atrium shows 99% = 359/361) & 52 chests in one NG+ cycle.
             </p>
           </div>
           <label className="inline-flex items-center gap-2 min-h-8 py-1 px-2 rounded-lg text-xs font-medium text-[var(--ink-secondary)] cursor-pointer hover:bg-[var(--surface-elevated)]">
@@ -172,7 +172,7 @@ export function WalkthroughView({
               {stop.warningNote && (
                 <div className="rounded-xl vs-callout-crimson p-3.5 text-xs leading-relaxed text-[var(--ink-primary)]">
                   <span className="font-mono font-bold uppercase text-[var(--accent-crimson)] mr-1.5">
-                    VERIFIED ALERT:
+                    IMPORTANT NOTE:
                   </span>
                   <SpoilerText text={stop.warningNote} spoilerSafe={spoilerSafe} />
                 </div>

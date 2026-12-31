@@ -48,7 +48,7 @@ export function HubView({
               Vagrant Story — 100% Riskbreaker’s Grimoire
             </h2>
             <p className="text-sm text-[var(--ink-secondary)] leading-relaxed">
-              Decompilation-verified (NA SLUS-01040) 100% companion for Leá Monde: Playthrough 1 through NG+ Rood
+              Complete NA / PAL / JP 100% companion for Leá Monde: Playthrough 1 through NG+ Rood
               Inverse, all 361 countable rooms & 52 chests, all 6 Workshops & Damascus synthesis, Iron Maiden B2–B3
               (&lt;=149 HP Holy Win & Arturos), 40 Break Arts, 50+1 Spells, all 32 Titles, Grand Master Breaker (100M +
               #01–#16), and RetroAchievements #11275.
