@@ -52,8 +52,8 @@ jobs:
           VITE_GUIDE_SLUG: vagrant-story
         run: npm run build
 
-      - name: Run data, missables & search audits
-        run: npm run audit:all
+      - name: Run data, missables & search audits (with dist bundle checks)
+        run: npm run audit:ci
 
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3

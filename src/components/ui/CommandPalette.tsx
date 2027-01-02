@@ -1,6 +1,10 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { NavTabId } from '../../types/guide';
 import { formatSpoilerText } from '../../lib/spoilerText';
+import {
+  ensureForgeSearchDocsLoaded,
+  getCachedForgeSearchDocs,
+} from '../../lib/searchCatalogLoader';
 
 export interface SearchDoc {
   id: string;
@@ -23,13 +27,37 @@ interface CommandPaletteProps {
 export function CommandPalette({ open, onClose, docs, spoilerSafe, onNavigate }: CommandPaletteProps) {
   const [query, setQuery] = useState('');
   const [activeIndex, setActiveIndex] = useState(0);
+  const [extraDocs, setExtraDocs] = useState<readonly SearchDoc[]>(() =>
+    getCachedForgeSearchDocs(),
+  );
+  const [extraLoadErr, setExtraLoadErr] = useState(false);
+  const [retryTick, setRetryTick] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
   const dialogRef = useRef<HTMLDivElement>(null);
   const navigatedRef = useRef(false);
 
+  useEffect(() => {
+    if (!open) return;
+    let alive = true;
+    setExtraLoadErr(false);
+    ensureForgeSearchDocsLoaded()
+      .then((loaded) => {
+        if (!alive) return;
+        setExtraDocs(loaded);
+      })
+      .catch(() => {
+        if (!alive) return;
+        setExtraLoadErr(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [open, retryTick]);
+
   const results = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const visibleDocs = docs.map((d) => ({
+    const allDocs = extraDocs.length > 0 ? [...docs, ...extraDocs] : docs;
+    const visibleDocs = allDocs.map((d) => ({
       ...d,
       displayTitle: formatSpoilerText(d.title, spoilerSafe),
       displaySubtitle: formatSpoilerText(d.subtitle, spoilerSafe),
@@ -38,7 +66,7 @@ export function CommandPalette({ open, onClose, docs, spoilerSafe, onNavigate }:
     if (!q) return visibleDocs.slice(0, 12);
     const terms = q.split(/\s+/).filter(Boolean);
     return visibleDocs.filter((d) => terms.every((t) => d.searchable.includes(t))).slice(0, 20);
-  }, [docs, query, spoilerSafe]);
+  }, [docs, extraDocs, query, spoilerSafe]);
 
   useEffect(() => {
     setActiveIndex(0);
@@ -138,6 +166,18 @@ export function CommandPalette({ open, onClose, docs, spoilerSafe, onNavigate }:
           </button>
         </div>
 
+        {extraLoadErr && (
+          <div className="flex items-center justify-between gap-2 border-b border-[var(--border-subtle)] px-3 py-1.5 text-[11px] text-[var(--ink-muted)]">
+            <span>Some forge combination search entries did not load.</span>
+            <button
+              type="button"
+              onClick={() => setRetryTick((n) => n + 1)}
+              className="btn-secondary rounded px-2 py-0.5 text-[11px]"
+            >
+              Retry
+            </button>
+          </div>
+        )}
         {results.length === 0 ? (
           <p className="p-6 text-center text-sm text-[var(--ink-muted)]" role="status">
             No matching Vagrant Story entries found.

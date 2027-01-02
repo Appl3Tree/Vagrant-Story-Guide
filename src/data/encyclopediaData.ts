@@ -7,7 +7,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
     spoilerAlias: 'Cathedral Roof Final Boss (2 Forms)',
     location: 'Great Cathedral Roof — Dome & Paling',
     classAndDrops: 'Evil · Form 1: 540 HP / 90 MP · Form 2: 666 HP / 666 MP',
-    tactics: 'Form 1: Maintain Magic Ward against Dispel & Stun Cloud; chain Body with Evil/Edged + Luft Fusion & Herakles (avoid Light/Dark weapons). Form 2: Bloody Sin is a combo Light + Dark attack — guard with Shadow Guard / Demonscale + Nightkiller & Demonia shield gems (press as camera zooms on Ashley’s face), or frame-step with L2 and cancel Bloody Sin with a 1H long-range Break Art as he passes directly overhead (NEVER use a Crossbow, which removes your shield!).',
+    tactics: 'Form 1: Maintain Magic Ward against Dispel & Stun Cloud; chain Body with Evil/Edged + Luft Fusion & Herakles (avoid Light/Dark weapons). Form 2: Bloody Sin is a combo Light + Dark attack — guard with Shadow Guard / Demonscale + Nightkiller & Demonia shield gems (press as camera zooms on Ashley’s face), or tap L2 to step forward frame by frame and cancel Bloody Sin with a one-handed long-range Break Art as he passes directly overhead (NEVER use a Crossbow, which removes your shield!).',
   },
   {
     id: 'vs-sb-02-damascus-duo',
@@ -21,7 +21,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
     name: 'Wyvern Queen (15 INT!) & Dark Dragon',
     location: 'Iron Maiden B1 — Knotting · Iron Maiden B2 — Ordeal by Fire',
     classAndDrops: 'Wyvern Queen: Dragon (700 HP → Anemone Sigil) · Dark Dragon: Dragon (850 HP → Verbena Sigil)',
-    tactics: 'Wyvern Queen only has 15 INT, leaving her wide open to magic — one-shot her with Explosion Lv. 4! Against Dark Dragon, stand under its Head and chain Piercing + Light hits (with Angel Pearl gems).',
+    tactics: 'Wyvern Queen only has 15 INT, leaving her wide open to magic — finish her in one hit with Explosion Lv. 4! Against Dark Dragon, stand under its Head and chain Piercing + Light hits (with Angel Pearl gems).',
   },
   {
     id: 'vs-sb-04-b2-trio',
@@ -32,7 +32,7 @@ export const SUPERBOSSES_DATA: SuperbossEntry[] = [
   },
   {
     id: 'vs-sb-05-asura',
-    name: '[[SPOILER:Iron Maiden B3 Superboss|Asura]] (B3 & Buffed Keep Time Trial)',
+    name: '[[SPOILER:Iron Maiden B3 Superboss|Asura]] (B3 & Powered-Up Keep Time Trial)',
     spoilerAlias: 'Iron Maiden B3 Superboss (999 HP)',
     location: 'Iron Maiden B3 — The Iron Maiden · Keep — Wiping Blood from Blades (Tigertail)',
     classAndDrops: 'Human · 999 HP / 999 MP · B3: Tigertail Sigil + #10 · Time Trial: Marlene’s Ring at ~3.1% (8/255)!',

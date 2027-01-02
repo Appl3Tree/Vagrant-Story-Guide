@@ -19,13 +19,13 @@ export function CombatRiskAndChainSchematic() {
             <rect x="20" y="44" width="840" height="82" rx="12" className="svg-node-bg" strokeWidth="1.5" />
             <rect x="28" y="52" width="824" height="5" rx="2.5" fill="var(--accent-crimson)" />
             <text x="36" y="75" fontSize="12" fontWeight="700" className="svg-label">
-              Chain RISK Spike: Hits 1–8 (+1 ea. = 8) → Hit 9 (+11 = 19) → Hit 10 (+13 = 32) → Hit 12 (64) → Hit 14 (100 CAP!)
+              Chain RISK Spike: Hits 1–8 (+1 each = 8) → Hit 9 (+11 = 19) → Hit 10 (+13 = 32) → Hit 12 (64) → Hit 14 (100 CAP!)
             </text>
             <text x="36" y="96" fontSize="11" className="svg-sub">
               • At 100 RISK: Defense is cut by 1/3 and Acc drops — BUT Crits, Heal potency & Unlock/Analyze hit% surge!
             </text>
             <text x="36" y="114" fontSize="11" className="svg-sub">
-              • Lower RISK: Vera Root (−25), Bulb (−50), Tonic (−150), Staff Break Art Riskbreak, or stand still out of combat.
+              • Lower RISK: Vera Root (−25), Bulb (−50), Tonic (−75), Potion (−100), Staff Break Art Riskbreak, or stand still out of combat.
             </text>
 
             {[

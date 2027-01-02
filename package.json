@@ -12,6 +12,7 @@
     "audit:missables": "node scripts/audit-missables.mjs",
     "audit:search": "node scripts/audit-search.mjs",
     "audit:all": "npm run audit:data && npm run audit:missables && npm run audit:search",
+    "audit:ci": "node scripts/audit-data.mjs --dist && npm run audit:missables && npm run audit:search",
     "build": "tsc -b && vite build && node scripts/postbuild.mjs",
     "preview": "vite preview"
   },

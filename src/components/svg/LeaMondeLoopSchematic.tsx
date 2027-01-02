@@ -1,3 +1,5 @@
+import { formatSpoilerText } from '../../lib/spoilerText';
+
 interface LeaMondeLoopSchematicProps {
   spoilerSafe: boolean;
   checked: Record<string, boolean>;
@@ -42,9 +44,9 @@ export function LeaMondeLoopSchematic({
       h: 112,
       accent: 'var(--accent-steel)',
       tag: 'IRON MAIDEN B2–B3',
-      title: '22-Room Maze & <=149 HP',
+      title: '22-Room Maze & 149 HP or Less',
       sub1: 'Holy Win ~1.2% (3/255) & Arturos',
-      sub2: spoilerSafe ? 'B3 999-HP Boss (Tigertail)' : 'B3 Asura (999 HP, Tigertail)',
+      sub2: formatSpoilerText('B3 [[SPOILER:999-HP Boss|Asura (999 HP)]] (Tigertail)', spoilerSafe),
     },
     {
       id: 'wt-16-time-trials-gmb',
@@ -128,7 +130,7 @@ export function LeaMondeLoopSchematic({
 
           <rect x="20" y="194" width="840" height="30" rx="8" className="svg-node-bg" strokeWidth="1" aria-hidden="true" />
           <text x="34" y="213" fontSize="11" className="svg-sub" aria-hidden="true">
-            Iron Maiden B2 100% Loop from The Strappado: W → W → S → E → N → N → W → S → W (avoids skipping 6 maze rooms!)
+            Iron Maiden B2 100% Loop from The Strappado: W → W → S → E → N → N → W → S → W (avoids skipping 7 maze rooms!)
           </text>
         </svg>
       </div>

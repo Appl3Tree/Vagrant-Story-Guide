@@ -81,7 +81,8 @@ export default defineConfig({
             !dep.includes('workshops-gear-data') &&
             !dep.includes('combat-grimoires-data') &&
             !dep.includes('titles-ra-data') &&
-            !dep.includes('encyclopedia-reference'),
+            !dep.includes('encyclopedia-reference') &&
+            !dep.includes('forge-combination-deep'),
         ),
     },
     rollupOptions: {
@@ -90,10 +91,11 @@ export default defineConfig({
           const id = rawId.replace(/\\/g, '/');
           if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) return 'firebase';
           if (id.includes('node_modules/react') || id.includes('node_modules/scheduler')) return 'vendor';
-          if (id.includes('src/data/workshopsGearData')) return 'workshops-gear-data';
-          if (id.includes('src/data/combatGrimoiresData')) return 'combat-grimoires-data';
-          if (id.includes('src/data/titlesRaData')) return 'titles-ra-data';
-          if (id.includes('src/data/encyclopediaData')) return 'encyclopedia-reference';
+          if (id.endsWith('/src/data/workshopsGearData.ts')) return 'workshops-gear-data';
+          if (id.endsWith('/src/data/combatGrimoiresData.ts')) return 'combat-grimoires-data';
+          if (id.endsWith('/src/data/titlesRaData.ts')) return 'titles-ra-data';
+          if (id.endsWith('/src/data/encyclopediaData.ts')) return 'encyclopedia-reference';
+          if (id.endsWith('/src/data/forgeCombinationDeep.ts')) return 'forge-combination-deep';
           return undefined;
         },
       },

@@ -22,7 +22,7 @@ const STATIC_GEAR_IDS: TrackableItem[] = [
   { id: 'ug-01-holy-win', label: 'Gear: Excalibur — Damascus Holy Win, ~1.2% (3/255) in B2 at 149 HP or less', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-02-rhomphaia', label: 'Gear: Damascus Rhomphaia ("Pinaka" / "Ascalon")', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-03-brandestoc', label: 'Gear: Damascus Brandestoc & Hagane Hand of Light', category: 'gear', tab: 'workshops-gear' },
-  { id: 'ug-04-dread-hoplite', label: 'Gear: Dread Armor (D) & Hoplite (L)/(W) Magic-Def Set', category: 'gear', tab: 'workshops-gear' },
+  { id: 'ug-04-dread-hoplite', label: 'Gear: Dread Armor (Damascus) & Leather/Wood Hoplite Magic-Defense Set', category: 'gear', tab: 'workshops-gear' },
   { id: 'ug-05-marlene-arturos', label: 'Gear: Arturos Gem & Marlene’s Ring — ~3.1% (8/255)', category: 'gear', tab: 'workshops-gear' },
 ];
 

@@ -63,7 +63,7 @@ const STATIC_SEARCH_DOCS: SearchDoc[] = [
   {
     id: 'search-damascus-forge',
     title: 'All 6 Workshops, Damascus Forging Recipes & Gem Facts',
-    subtitle: 'Godhands (all 7 materials), no lower-metal Damascus shield recipe, Arturos (+30 all), Hoplite +25 INT',
+    subtitle: 'Godhands (all 7 materials), no lower-metal Damascus shield recipe, Arturos (+30 all), Hoplite +29 INT',
     category: 'WORKSHOPS',
     tab: 'workshops-gear',
     keywords: 'godhands metal works junction point keanes magic hammer work of art damascus holy win excalibur rhomphaia arturos marlboro behemoth',
@@ -376,6 +376,7 @@ export default function App() {
           <WorkshopsGearView
             checked={state.checked}
             spoilerSafe={state.preferences.spoilerSafe}
+            focusTarget={focusTarget}
             onToggleItem={toggleItem}
           />
         )}

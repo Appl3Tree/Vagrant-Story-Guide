@@ -1,12 +1,22 @@
 import { useEffect, useState } from 'react';
+import type { ComponentType } from 'react';
 import type { UltimateGearEntry, WorkshopEntry } from '../../types/guide';
 import { WorkshopAndDamascusSchematic } from '../svg/WorkshopAndDamascusSchematic';
 import { SpoilerText } from '../ui/SpoilerText';
 import { formatSpoilerText } from '../../lib/spoilerText';
 
+type ForgeDeepPanelComp = ComponentType<{
+  spoilerSafe: boolean;
+  focusTarget?: { id: string; seq: number };
+  layoutReady?: boolean;
+}>;
+
+let cachedDeepPanel: ForgeDeepPanelComp | null = null;
+
 interface WorkshopsGearViewProps {
   checked: Record<string, boolean>;
   spoilerSafe: boolean;
+  focusTarget?: { id: string; seq: number };
   onToggleItem: (id: string) => void;
 }
 
@@ -18,10 +28,40 @@ interface WorkshopBundle {
 
 let cachedWorkshopBundle: WorkshopBundle | null = null;
 
-export function WorkshopsGearView({ checked, spoilerSafe, onToggleItem }: WorkshopsGearViewProps) {
+export function WorkshopsGearView({
+  checked,
+  spoilerSafe,
+  focusTarget,
+  onToggleItem,
+}: WorkshopsGearViewProps) {
   const [data, setData] = useState<WorkshopBundle | null>(cachedWorkshopBundle);
   const [loadErr, setLoadErr] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const [DeepPanel, setDeepPanel] = useState<ForgeDeepPanelComp | null>(() => cachedDeepPanel);
+  const [deepErr, setDeepErr] = useState(false);
+  const [deepAttempt, setDeepAttempt] = useState(0);
+
+  useEffect(() => {
+    if (cachedDeepPanel) {
+      setDeepPanel(() => cachedDeepPanel);
+      return;
+    }
+    let alive = true;
+    setDeepErr(false);
+    void import('./ForgeCombinationDeepPanel')
+      .then((mod) => {
+        cachedDeepPanel = mod.ForgeCombinationDeepPanel;
+        if (!alive) return;
+        setDeepPanel(() => mod.ForgeCombinationDeepPanel);
+      })
+      .catch(() => {
+        if (!alive) return;
+        setDeepErr(true);
+      });
+    return () => {
+      alive = false;
+    };
+  }, [deepAttempt]);
 
   useEffect(() => {
     if (cachedWorkshopBundle) {
@@ -49,39 +89,33 @@ export function WorkshopsGearView({ checked, spoilerSafe, onToggleItem }: Worksh
     };
   }, [attempt]);
 
-  if (loadErr) {
-    return (
-      <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
-        <p className="text-[var(--accent-crimson)] font-semibold">Could not load the Workshops and crafting guide.</p>
-        <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
-          Retry Load
-        </button>
-      </div>
-    );
-  }
-
-  if (!data) {
-    return (
-      <div role="status" className="rounded-2xl vs-card p-8 text-center text-sm text-[var(--ink-muted)]">
-        Loading 6 Workshops, Damascus Recipes & Ultimate Gear…
-      </div>
-    );
-  }
-
-  const wsDone = data.workshops.filter((w) => checked[w.id]).length;
-  const gearDone = data.gear.filter((g) => checked[g.id]).length;
+  const wsDone = data ? data.workshops.filter((w) => checked[w.id]).length : 0;
+  const gearDone = data ? data.gear.filter((g) => checked[g.id]).length : 0;
 
   return (
     <div className="space-y-6">
       <WorkshopAndDamascusSchematic />
 
+      {loadErr ? (
+        <div role="alert" className="rounded-2xl vs-card p-8 text-center space-y-3 text-sm">
+          <p className="text-[var(--accent-crimson)] font-semibold">Could not load the Workshops and crafting guide.</p>
+          <button type="button" onClick={() => setAttempt((n) => n + 1)} className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold">
+            Retry Load
+          </button>
+        </div>
+      ) : !data ? (
+        <div role="status" className="rounded-2xl vs-card p-8 text-center text-sm text-[var(--ink-muted)]">
+          Loading 6 Workshops, Damascus Recipes &amp; Ultimate Gear…
+        </div>
+      ) : (
+        <>
       <section className="rounded-2xl vs-card p-5 space-y-4">
         <div>
           <h2 className="font-display text-lg font-bold text-[var(--ink-primary)]">
             All 6 Workshops of Leá Monde ({wsDone} / 6)
           </h2>
           <p className="text-xs text-[var(--ink-secondary)]">
-            Assemble, Repair & Combine work ONLY inside workshops; Attach Gems, Disassemble & Rename work anywhere.
+            Assemble, Repair &amp; Combine work ONLY inside workshops; Attach Gems, Disassemble &amp; Rename work anywhere. Material tags below: [W] Wood · [L] Leather · [B] Bronze · [I] Iron · [H] Hagane · [S] Silver · [D] Damascus · [0]–[3] Gem Slots.
           </p>
         </div>
 
@@ -172,6 +206,34 @@ export function WorkshopsGearView({ checked, spoilerSafe, onToggleItem }: Worksh
           })}
         </div>
       </section>
+
+        </>
+      )}
+
+      {deepErr ? (
+        <div role="alert" className="rounded-2xl vs-card p-6 text-center space-y-3 text-xs">
+          <p className="text-[var(--accent-crimson)] font-semibold">
+            Could not load the Combination Charts and Iron Maiden reference.
+          </p>
+          <button
+            type="button"
+            onClick={() => setDeepAttempt((n) => n + 1)}
+            className="btn-primary min-h-9 rounded-lg px-4 py-2 text-xs font-semibold"
+          >
+            Retry Load
+          </button>
+        </div>
+      ) : !DeepPanel ? (
+        <div role="status" className="rounded-2xl vs-card p-8 text-center text-xs text-[var(--ink-muted)]">
+          Loading Interactive Damascus &amp; Hagane Combination Charts &amp; Iron Maiden B1–B3 Navigator…
+        </div>
+      ) : (
+        <DeepPanel
+          spoilerSafe={spoilerSafe}
+          focusTarget={focusTarget}
+          layoutReady={Boolean(data) || loadErr}
+        />
+      )}
     </div>
   );
 }

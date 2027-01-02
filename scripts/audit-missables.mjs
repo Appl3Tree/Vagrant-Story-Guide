@@ -22,16 +22,18 @@ const checks = [
 ];
 
 const SPOILER_RE = /\[\[SPOILER:([^|\]]+)\|([^\]]+)\]\]/g;
+function walkSrc(dir) {
+  const out = [];
+  for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, ent.name);
+    if (ent.isDirectory()) out.push(...walkSrc(full));
+    else if (/\.(ts|tsx)$/.test(ent.name)) out.push(path.relative(path.resolve('.'), full).replace(/\\/g, '/'));
+  }
+  return out;
+}
 const scanFiles = [
-  'src/data/guideMeta.ts',
-  'src/data/walkthroughData.ts',
-  'src/data/workshopsGearData.ts',
-  'src/data/combatGrimoiresData.ts',
-  'src/data/titlesRaData.ts',
-  'src/data/encyclopediaData.ts',
-  'src/data/trackables.ts',
-  'src/components/views/HubView.tsx',
-  'src/components/views/NotesView.tsx',
+  ...walkSrc(path.resolve('src')).filter((f) => f !== 'src/lib/spoilerText.ts'),
+  'index.html',
 ];
 const secrets = ['Guildenstern', 'Dark Angel', 'Asura'];
 for (const file of scanFiles) {
